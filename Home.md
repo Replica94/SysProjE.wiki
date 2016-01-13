@@ -1,4 +1,4 @@
-### sysproje esimerkki  2016
+### projektiympäristön esimerkki  2016
 
 Tämä wiki sisältää esimerkin projektityöympäristöstä, jota voidaan käyttää esim. IZP2010-kurssin aikana.
 Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi repositorioonsa/ wikiin.
@@ -7,7 +7,7 @@ Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi reposi
 
 | Mitä | Kuka vastaa | Muuta | Huomiota | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Aikataulut](projektin-aikataulu) | BEEP BOOP | | | |
+| [Aikataulut](projektin-aikataulu) | HessuHopo | | | |
 | [Projektin tilannekatsaus](projektin-status) | MikkiHiiri | Valmiina  | | |
 | [Tyoajan seuranta](tyoajan-seuranta) | Rambo2 | | | |
 | [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
