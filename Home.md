@@ -6,9 +6,9 @@ Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi reposi
 
 | What | Who | Other | ! | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Aikataulut](projektin-aikataulu) | safrd | | | |
-| [Projektin tilannekatsaus](projektin-status) | MikkiHiiri | Valmiina  | | |
-| [Tyoajan seuranta](tyoajan-seuranta) | Rambo2 | | | |
+| [Timetables](project-timetable) | safrd | | | |
+| [Project checklist](project-status) | MikkiHiiri | Ready  | | |
+| [](tyoajan-seuranta) | Rambo2 | | | |
 | [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
 | [Aikataulu & resurssointi](projektin-aikataulu-ja-resurssointi) | HessuHopo | | | |
 | [Projektisuunnitelma](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |
