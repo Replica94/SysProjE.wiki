@@ -6,11 +6,11 @@ Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi reposi
 
 | What | Who | Other | ! | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Timetables](project-timetable) | safrd | | | |
+| [Project timetable](project-timetable) | safrd | | | |
 | [Project checklist](project-status) | MikkiHiiri | Ready  | | |
-| [](tyoajan-seuranta) | Rambo2 | | | |
-| [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
-| [Aikataulu & resurssointi](projektin-aikataulu-ja-resurssointi) | HessuHopo | | | |
+| [working-hours](tyoajan-seuranta) | Rambo2 | | | |
+| [Project group introduction](Project group introduction) | GaruWeikko | | | |
+| [Timetable & Resources](projektin-aikataulu-ja-resurssointi) | HessuHopo | | | |
 | [Projektisuunnitelma](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |
 | [Viestintäsuunnitelma](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/viestintasuunnitelma.md) | | | | |
 | [Projektin riskit](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md) | | | | |
