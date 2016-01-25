@@ -1,6 +1,6 @@
 ### E-Team Project  2016
 
-
+![E-Team](https://raw.githubusercontent.com/Replica94/SysProjE/master/logo.png)
 
 | Mitä | Kuka vastaa | Muuta | Huomiota | 
 |:----:|:----:|:-----:|:-----:|:-----:|
