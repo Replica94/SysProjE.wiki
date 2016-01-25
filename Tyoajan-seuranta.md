@@ -1,6 +1,6 @@
 ## Eppu Heilimo
 
-| Päivä | Aika | Tehtävät |
+| Date | Hours | Tasks |
 |:----:|:----:|:----:|
 | 11.1. | 2 | class |
 | 13.1. | 1 | class |
@@ -14,11 +14,11 @@
 |  |  |  |
 |  |  |  |
 |  |  |  |
-| Tuntikertymä yhteensä |  |  |
+| Hours total |  |  |
 
 ## Risto Karjalainen
 
-| Päivä | Aika | Tehtävät |
+| Date | Hours | Tasks |
 |:----:|:----:|:----:|
 | 11.1. | 2 | class |
 | 13.1. | 1 | class |
@@ -28,11 +28,11 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 2 | project meeting |
-| Tuntikertymä yhteensä |  |  |
+| Hours total |  |  |
 
 ## Lauri Korte
 
-| Päivä | Aika | Tehtävät |
+| Date | Hours | Tasks |
 |:----:|:----:|:----:|
 | 11.1. | 2 | class |
 | 13.1. | 1 | class |
@@ -42,11 +42,11 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 2 | project meeting |
-| Tuntikertymä yhteensä |  |  |
+| Hours total |  |  |
 
 ## Antti Mäkelä
 
-| Päivä | Aika | Tehtävät |
+| Date | Hours | Tasks |
 |:----:|:----:|:----:|
 | 11.1. | 2 | class |
 | 13.1. | 1 | class |
@@ -56,11 +56,11 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 2 | project meeting |
-| Tuntikertymä yhteensä |  |  |
+| Hours total |  |  |
 
 ## Santeri Taponen
 
-| Päivä | Aika | Tehtävät |
+| Date | Hours | Tasks |
 |:----:|:----:|:----:|
 | 11.1. | 2 | class |
 | 13.1. | 1 | class |
@@ -70,4 +70,4 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 2 | project meeting |
-| Tuntikertymä yhteensä |  |  |
+| Hours total |  |  |
