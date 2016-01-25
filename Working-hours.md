@@ -9,7 +9,7 @@
 | 20.1. | 1 | class |
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
-| 25.1. | 2 | project meeting |
+| 25.1. | 3 | project meeting |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -27,7 +27,7 @@
 | 20.1. | 1 | class |
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
-| 25.1. | 2 | project meeting |
+| 25.1. | 3 | project meeting |
 | Hours total |  |  |
 
 ## Lauri Korte
@@ -41,7 +41,7 @@
 | 20.1. | 1 | class |
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
-| 25.1. | 2 | project meeting |
+| 25.1. | 3 | project meeting |
 | Hours total |  |  |
 
 ## Antti Mäkelä
@@ -55,7 +55,7 @@
 | 20.1. | 1 | class |
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
-| 25.1. | 2 | project meeting |
+| 25.1. | 3 | project meeting |
 | Hours total |  |  |
 
 ## Santeri Taponen
@@ -69,5 +69,5 @@
 | 20.1. | 1 | class |
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
-| 25.1. | 2 | project meeting |
+| 25.1. | 3 | project meeting |
 | Hours total |  |  |
