@@ -1,7 +1,6 @@
 ### E-Team Project  2016
 
-Tämä wiki sisältää esimerkin projektityöympäristöstä, jota voidaan käyttää esim. IZP2010-kurssin aikana.
-Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi repositorioonsa/ wikiin.
+
 
 | Mitä | Kuka vastaa | Muuta | Huomiota | 
 |:----:|:----:|:-----:|:-----:|:-----:|
