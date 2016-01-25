@@ -6,7 +6,7 @@
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Aikataulut](projektin-aikataulu) |  | | | |
 | [Projektin tilannekatsaus](projektin-status) |  |   | | |
-| [Tyoajan seuranta](tyoajan-seuranta) |  | | | |
+| [Tyoajan seuranta](working-hours) |  | | | |
 | [Projektiryhmän esittely](projektiryhman-esittely) |  | | | |
 | [Aikataulu & resurssointi](projektin-aikataulu-ja-resurssointi) |  | | | |
 | [Projektisuunnitelma](projektisuunnitelma) |  | | | |
