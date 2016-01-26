@@ -14,7 +14,7 @@
 |  |  |  |
 |  |  |  |
 |  |  |  |
-| Hours total | 13 |  |
+| **Hours total** | **13** |  |
 
 ## Risto Karjalainen
 
@@ -28,7 +28,7 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 3 | project meeting |
-| Hours total | 13 |  |
+| **Hours total** | **13** |  |
 
 ## Lauri Korte
 
@@ -42,7 +42,7 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 3 | project meeting |
-| Hours total | 13 |  |
+| **Hours total** | **13** |  |
 
 ## Antti Mäkelä
 
@@ -56,7 +56,7 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 3 | project meeting |
-| Hours total | 13 |  |
+| **Hours total** | **13** |  |
 
 ## Santeri Taponen
 
@@ -70,4 +70,4 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 3 | project meeting |
-| Hours total | 13 |  |
+| **Hours total** | **13** |  |
