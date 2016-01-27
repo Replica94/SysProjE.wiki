@@ -1,5 +1,8 @@
 # Memos
 
+|Lauri(lauri)|
+|Risto(risto)|
+
 	
 	Muistiinpanoja haastattelusta --> kielenä enklanti(latinankieliset lääkenimet)
 	-----------------------------
