@@ -6,7 +6,7 @@
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Schedule](schedule) |  | | | |
 | [Status](projektin-status) |  |   | | |
-| [Working hours](working-hours) |  | | | |
+| [Working hours](working-hours) | Lauri | | | |
 | [Project team](projektiryhman-esittely) |  | | | |
 | [Resources](projektin-aikataulu-ja-resurssointi) |  | | | |
 | [Project plan](projektisuunnitelma) |  | | | |
