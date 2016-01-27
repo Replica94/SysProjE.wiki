@@ -31,7 +31,7 @@ Ideoita:
 Tietokantavastaavat: Lauri, Hanna, Samuli, Juha
 
 
-== Haastattelu 1, 27.1. ==
+# Haastattelu 1, 27.1.
 
 - Ohjelmassa kuva lääkkeen etiketistä optimaalinen juttu
 - Etiketissä lääkkeen nimi ja vaikuttava aine, ja määrä (milligrammaa jne)
