@@ -28,7 +28,7 @@ Ideoita:
 - Oppii pelaajilta mikä on vaikeaa ja mikä helppoa
 
 
-Tietokantavastaavat: Lauri, Hanna, Samuli, Juha
+Tietokantavastaavat: Lauri, Juha-Matti, Samuli, Juha
 
 
 # Haastattelu 1, 27.1.
