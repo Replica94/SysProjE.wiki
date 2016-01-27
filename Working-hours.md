@@ -29,7 +29,7 @@
 | 26.1. | 1 | Database research |
 | 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
-| **Hours total** | **15** |  |
+| **Hours total** | **16** |  |
 
 ## Lauri Korte
 
