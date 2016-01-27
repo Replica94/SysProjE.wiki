@@ -1,0 +1,86 @@
+Kuka käyttää? 
+- Hoitajat (aloittelevat, vähän tietävät, opintojen loppupäässä (itsenäisestä työtä), valmistunut)
+
+Missä käyttää?
+- Koululla? Kotona? Bussissa? Rannalla?
+
+Millä käyttää?
+- Mobiili (tabletti/puhelin)? Tietokone? Tehokas/tehoton kone?
+
+Mikä on ongelma?
+- Haluttais opetuspeli
+
+
+
+
+Mitä tietoja lääkkeistä?
+- Vaikuttava aine (esim. Burana -> ibuprofeeni)
+- Halvempi versio samasta lääkkeestä (esim. Burana -> Ibumax)
+- Mihin vaivaan auttaa?
+
+
+
+
+
+
+Ideoita:
+- SRS
+- Oppii pelaajilta mikä on vaikeaa ja mikä helppoa
+
+
+Tietokantavastaavat: Lauri, Hanna, Samuli, Juha
+
+
+== Haastattelu 1, 27.1. ==
+
+- Ohjelmassa kuva lääkkeen etiketistä optimaalinen juttu
+- Etiketissä lääkkeen nimi ja vaikuttava aine, ja määrä (milligrammaa jne)
+- Haluaa oikean labelin
+- Antotapa (injektio, IV, peräpuikko, jne)
+- Onko muuta lääkettä joka annetaan muulla antotavalla
+- Löytyykö oikeaa labelia? Vaikeaa (ja tekijänoikeudet)
+- Labeli vaihtuu nopeasti. Kauppanimi voi vaihtua. Vaikuttava aine pysyy samana.
+- Label generoidaan: poistetaan kauppanimi, säilytetään vaikuttava aine, antotapa, vahvuus
+- Tabletin muodon tunnistus ei suositeltavaa
+- Lääkkeiden luokittelu (antibiootit, reumalääkkeet, mielialalääkkeet, jne)
+- Infuusio(?)-lääkkeet jätetään pois? Koska edistyneempää asiaa
+- Mitä voi antaa kotona? Mitä voi antaa sairaalassa?
+- "Myrkyt" pois (morfiini jne)
+- Yleisimmin, eniten käytetyt (olemassa tilastoja)
+- Samalla lääkkeellä voi olla monta eri antotapaa (tabletti, neste, infuusio, peräpuikko jne)
+- Substanssiosaaja voi katsoa tietokannasta mitkä ovat yleisimmät lääkkeet
+- Esimerkki: alkaa yhdellä lääkkeellä, sitten lisää toisen, ja pikkuhiljaa lisää lääkkeitä. Kun kaikki lääkkeet (esim 55 lääkettä) on käyty, niin pidetään "tentti"
+- "Oppikirjamode": lääkkeiden tietoja voi selailla/etsiä pelaamatta
+- Oppimisen näkökulmasta pitäisi tietää yleisimmät lääkkeet, sivuvaikutukset, ...
+- Pelin ydinasia: tunnistaminen (ja toissijaisesti lääkelaskut)
+- Sivuvaikutukset?
+- Lääkettä ei anneta ilman että tunnetaan vahvuus
+- Lääkelaskut oltava 100% oikein (ei pientäkään virhettä)
+- Kirjautuminen toivottavaa (muistaa vanhat pisteet jne)
+- Pelkästään englanniksi (ei lokalisointia suomeksi)
+- Aikaisemmat pelit: pelattu (pakotettuna?). Ollut teknisiä vaikeuksia. Tässä työssä aihe tärkeä, joka voi koukuttaa.
+
+
+Laite:
+- Mobiili, tietokone
+- Selain
+
+- Käyttäjäprofiilit Narsun kautta
+
+Tietokanta:
+
+- Suomalainen tietokanta on hyvä koska siinä on Suomen markkinoilla hyväksytyt lääkkeet
+- Suomeen hyväksymisprosessi
+
+- Kanadalaisessa on sivuvaikutukset, joita ei välttämättä tarvi
+- Kanadalainen on laaja
+
+- Manuaalisesti lääketiedot?
+- Opettajat pystyy sanomaan mitkä on eniten käytetyt/tärkeimmät lääkkeet
+
+- KAUPPANIMET JÄTETÄÄN POIS, koska copyright/trademark jne. Burana -> Ibuprofeeni, Ibumax -> Ibuprofeeni, jne
+- Vaikuttava aine on tärkein seikka
+
+
+http://terveysportti.fi/
+- Lähiverkosta pitäisi päästä suoraan
