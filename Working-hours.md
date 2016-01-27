@@ -10,7 +10,7 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 3 | project meeting |
-| 27.1. | 1 | interview |
+| 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
 | **Hours total** | **15** |  |
 
@@ -26,7 +26,7 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 3 | project meeting |
-| 27.1. | 1 | interview |
+| 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
 | **Hours total** | **15** |  |
 
@@ -42,7 +42,7 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 3 | project meeting |
-| 27.1. | 1 | interview |
+| 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
 | **Hours total** | **15** |  |
 
@@ -58,7 +58,7 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 3 | project meeting |
-| 27.1. | 1 | interview |
+| 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
 | **Hours total** | **15** |  |
 
@@ -74,6 +74,6 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 3 | project meeting |
-| 27.1. | 1 | interview |
+| 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
 | **Hours total** | **15** |  |
