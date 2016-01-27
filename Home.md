@@ -4,7 +4,7 @@
 
 | What | Who to blame | What else | Other things of note | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Schedule](projektin-aikataulu) |  | | | |
+| [Schedule](schedule) |  | | | |
 | [Status](projektin-status) |  |   | | |
 | [Working hours](working-hours) |  | | | |
 | [Project team](projektiryhman-esittely) |  | | | |
