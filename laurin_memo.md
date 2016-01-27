@@ -40,7 +40,8 @@
 		- lääkelaskut vai tunnistaminen?
 			- molemmat tärkeitä
 			- myös lääkelaskut TULEE olla sovelluksessa (ainakin jossain vaiheessa)
-			- lääkevahvuudet tulee tietää, pelkkä tunnistaminen ei riitä, annostus, paikka, potilas, lääke,
+			- lääkevahvuudet tulee tietää, pelkkä tunnistaminen ei riitä, annostus, 
+			  paikka, potilas, lääke,
 					--> Annostus äärimmäisen tärkeää!!! <--
 			- laskut voivat olla joskus hyvinkin haastavia, esim lapsilla
 				- jotkut painoon sidottuja lääkkeitä, useimmat ei
