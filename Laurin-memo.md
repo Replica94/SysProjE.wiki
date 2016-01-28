@@ -1,6 +1,8 @@
 	
-	Muistiinpanoja haastattelusta --> kielenä enklanti(latinankieliset lääkenimet)
+	Muistiinpanoja haastattelusta
 	-----------------------------
+
+        --> kielenä enklanti(latinankieliset lääkenimet)
 	
 		- Labelit? käyttöoikeudet, ei valmistajan nimeä/lääkkeen nimeä
 			- esim. EI Burana, Ibumax jne...
