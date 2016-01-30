@@ -8,7 +8,7 @@
 | [Status](project-status) |  |   | | |
 | [Working hours](working-hours) | Lauri | | | |
 | [Project team](project-team) |  | | | |
-| [Resources](projektin-aikataulu-ja-resurssointi) |  | | | |
+| [Resources](project-schedule-and-resources) |  | | | |
 | [Project plan](projektisuunnitelma) |  | | | |
 | [Communication plan](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/viestintasuunnitelma.md) | | | | |
 | [Risks](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md) | | | | |
