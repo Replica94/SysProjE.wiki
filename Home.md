@@ -12,7 +12,7 @@
 | [Project plan](project-plan) |  | | | |
 | [Communication plan](communication-plan) | | | | |
 | [Risks](risks)| | | | |
-| [Project contract](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/projektisopimuksen-pohja.md) | | | | |
+| [Project contract](project-contract) | | | | |
 | [Requirement specification](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-pohja.md) | | | | |
 | [Technical documentation](suunnittelu-ja-toteutus) | | | | |
 | [User guide](installation-guide) | | | | |
