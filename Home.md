@@ -5,7 +5,7 @@
 | What | Who to blame | What else | Other things of note | 
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Schedule](schedule) |  | | | |
-| [Status](projektin-status) |  |   | | |
+| [Status](project-status) |  |   | | |
 | [Working hours](working-hours) | Lauri | | | |
 | [Project team](projektiryhman-esittely) |  | | | |
 | [Resources](projektin-aikataulu-ja-resurssointi) |  | | | |
