@@ -77,4 +77,5 @@
 | 25.1. | 3 | project meeting |
 | 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
-| **Hours total** | **15** |  |
+| 30.1. | 2 | wiki editing |
+| **Hours total** | **17** |  |
