@@ -7,7 +7,7 @@
 | [Schedule](schedule) |  | | | |
 | [Status](project-status) |  |   | | |
 | [Working hours](working-hours) | Lauri | | | |
-| [Project team](projektiryhman-esittely) |  | | | |
+| [Project team](project-team) |  | | | |
 | [Resources](projektin-aikataulu-ja-resurssointi) |  | | | |
 | [Project plan](projektisuunnitelma) |  | | | |
 | [Communication plan](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/viestintasuunnitelma.md) | | | | |
