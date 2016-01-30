@@ -13,7 +13,7 @@
 | [Communication plan](communication-plan) | | | | |
 | [Risks](risks)| | | | |
 | [Project contract](project-contract) | | | | |
-| [Requirement specification](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-pohja.md) | | | | |
+| [Requirement specification](requirement-specification) | | | | |
 | [Technical documentation](suunnittelu-ja-toteutus) | | | | |
 | [User guide](installation-guide) | | | | |
 | [Checklist](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
