@@ -14,7 +14,7 @@
 | [Risks](risks)| | | | |
 | [Project contract](project-contract) | | | | |
 | [Requirement specification](requirement-specification) | | | | |
-| [Technical documentation](suunnittelu-ja-toteutus) | | | | |
+| [Technical documentation](technical-documentation) | | | | |
 | [User guide](installation-guide) | | | | |
 | [Checklist](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
 | [Memos](memos) | | | | |
