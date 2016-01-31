@@ -43,9 +43,10 @@
 | 20.1. | 1 | project meeting |
 | 25.1. | 2 | class |
 | 25.1. | 3 | project meeting |
+| 26.1. | 1 | Gantt research |
 | 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
-| **Hours total** | **15** |  |
+| **Hours total** | **16** |  |
 
 ## Antti Mäkelä
 
