@@ -12,6 +12,7 @@
 | 25.1. | 3 | project meeting |
 | 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
+| 31.1. | 1 | learning mockup tools |
 | **Hours total** | **15** |  |
 
 ## Risto Karjalainen
