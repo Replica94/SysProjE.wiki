@@ -90,3 +90,5 @@ http://terveysportti.fi/
 
 - Kysy asiakkaalta käykö tekaistut kauppanimet (esim. Purana)
 - Kysy asiakkaalta reseptissä olevista virheistä (esim. Ibuprofeenia määrätty 8000mg, eli lääkärillä tullut yksi nolla liikaa)
+
+[Drug names](http://karelian.ovh/~karelian/drugnames.txt)
