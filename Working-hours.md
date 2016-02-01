@@ -80,3 +80,5 @@
 | 27.1. | 1 | project meeting |
 | 30.1. | 2 | wiki editing |
 | **Hours total** | **17** |  |
+
+[Working hours (Excel)](http://student.labranet.jamk.fi/~H8805/projekti/workinghours)
