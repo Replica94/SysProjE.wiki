@@ -1,4 +1,4 @@
-| RISK ID | Description | Severity | Who to blame | Countermeasures |
+| RISK ID | Description | Severity | Who's to blame | Countermeasures |
 |:----|:----|:----|:----|:----|:----|
 | RIS01 | Secretary not available | V5 | | Appoint substitute |
 | RIS02 | Project manager not available | V4 | | Secretary assumes leadership |
