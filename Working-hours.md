@@ -13,7 +13,9 @@
 | 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
 | 31.1. | 1 | learning mockup tools |
-| **Hours total** | **15** |  |
+| 1.2. | 1 | class |
+| 1.2. | 4 | documentation & planning |
+| **Hours total** | **21** |  |
 
 ## Risto Karjalainen
 
@@ -30,7 +32,9 @@
 | 26.1. | 1 | Database research |
 | 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
-| **Hours total** | **16** |  |
+| 1.2. | 1 | class |
+| 1.2. | 4 | documentation & planning |
+| **Hours total** | **21** |  |
 
 ## Lauri Korte
 
@@ -47,7 +51,9 @@
 | 26.1. | 1 | Gantt research |
 | 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
-| **Hours total** | **16** |  |
+| 1.2. | 1 | class |
+| 1.2. | 4 | documentation & planning |
+| **Hours total** | **21** |  |
 
 ## Antti Mäkelä
 
@@ -64,7 +70,9 @@
 | 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
 | 27.1. | 3 | studying technologies |
-| **Hours total** | **18** |  |
+| 1.2. | 1 | class |
+| 1.2. | 4 | documentation & planning |
+| **Hours total** | **23** |  |
 
 ## Santeri Taponen
 
@@ -81,4 +89,6 @@
 | 27.1. | 1 | 1st interview |
 | 27.1. | 1 | project meeting |
 | 30.1. | 2 | wiki editing |
-| **Hours total** | **17** |  |
+| 1.2. | 1 | class |
+| 1.2. | 4 | documentation & planning |
+| **Hours total** | **22** |  |
