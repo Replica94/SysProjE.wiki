@@ -64,21 +64,12 @@ Sisällysluettelo ?
 
 ### Stakeholders 
 
-* https://en.wikipedia.org/wiki/Stakeholder_analysis
-* [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-* Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
 
-Sidosryhmät (esimerkkejä)
+Stakeholders (esimerkkejä)
 
-* [Linkki sidosryhmän omaan sivuun]()
-* Mungo consulting Oy, Palvelun tarjoaja
-* RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-* RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-* TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-* SuurAsiakasA, NordMan Oy, yritysasiakas
-* SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-* Bad Man, kiusantekijä
-* Snake Consulting Oy, kilpailija
+* Project team (Eppu Heilimo, Risto Karjalainen, Lauri Korte, Antti Mäkelä, Santeri Taponen)
+* Instructors (Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka)
+* Client (Niilo Kuokkanen)
 
 Tunnistetut asiakasprofiilit 
 
