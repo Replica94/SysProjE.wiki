@@ -28,7 +28,8 @@
 			- tilastoja netistä --> eniten käytetyt
 			
 			- aina halvimmat ensin, sitten vasta hintavampia (näin siis pitäisi)
-			- lääkkeet, joissa on sama vaikuttava aine eroavat lisäaineiden perusteella(hinta)
+			- lääkkeet, joissa on sama vaikuttava
+                                - aine eroavat lisäaineiden perusteella(hinta)
 			
 		- millä laitteilla pelataan?
 			- mobiili (tärkein?)
@@ -53,7 +54,8 @@
 			- on 
 			
 		- pelitilit --> käyttäjät
-			- kuinka pitkälle päässyt, tilastot, opettajat pääsisivät katsomaan suoriutumista
+			- kuinka pitkälle päässyt, tilastot
+                        - opettajat pääsisivät katsomaan suoriutumista
 			- heti ei saa käyttöön, samat tunnukset kuin koulussa?
 		
 		- edellisten pelien kiinnostus?
