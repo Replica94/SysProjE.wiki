@@ -2,7 +2,8 @@
 	Muistiinpanoja haastattelusta
 	-----------------------------
 
-        Hannele Tyrväinen ja Niilo Kuokkanen (haastateltavat)
+        Eila Rahunen ja Niilo Kuokkanen (haastateltavat)
+        Hannele Tyrväinen (lääkespesialisti)
 
         --> kielenä enklanti(latinankieliset lääkenimet)
 	
