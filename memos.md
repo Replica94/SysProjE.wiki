@@ -2,5 +2,5 @@
 
 Memos from interview 27.1.2016
 
-* [Risto](riston_memo)
+* [Risto](riston-memo)
 * [Lauri](laurin-memo)
