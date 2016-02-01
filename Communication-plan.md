@@ -13,7 +13,7 @@ This document describes the communication plan for the project.
 ## Project parties can divided in to the following groups:
   1.	The project team (Eppu Heilimo, Risto Karjalainen, Lauri Korte, Antti Mäkelä, Santeri Taponen)
   2.	Instructors (Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka, Tuula Kotikoski)
-  3.	Client (Niilo Kuokkanen)
+  3.	Client (Niilo Kuokkanen, Eila Rahunen)
   4.	Outsiders ()
 This plan details the communication between these parties.
 
@@ -30,18 +30,16 @@ The project group mainly uses Whatsapp to communicate. The group also meets twic
 
 #	Communication with instructors
 
-
-Projektiryhmän ja ohjaajien välisen viestinnän tehtävä on mahdollistaa ohjaajille esteetön ja täydellinen projektin seuranta ja sitä kautta antaa heille riittävät resurssit tukea projektin etenemistä. Keskeisin viestintäkanava tulee olemaan [LN dokumenttitietokanta] sekä [keskiviikkoiset] ohjaajapalaverit [hh]:n kanssa. Projektisihteeri valmistelee ohjaajapalaverien esityslistat ja kirjoittaa niistä muistiot. Edellä mainittujen viestintäkanavien lisäksi tärkein viestintätapa on [sähköposti], muita tapoja käytetään mahdollisuuksien mukaan ja tarvittaessa. Kaikista keskeisistä projektiin liittyvistä tapahtumista tiedotetaan ohjaajille ainakin yhdellä edellä mainituista kanavista.
+Communication with the instructors is mainly done through talking with them. Any questions can also be e-mailed to them.
 
 #	Communication with the client
 
-Projektiryhmän ja toimeksiantajan edustajien välisessä viestinnässä ovat keskeisessä asemassa [erilaiset kokoukset ja tapaamiset]. Näistä säännöllisiä ovat johtoryhmän kokoukset, joihin esityslistan valmistelee projektipäällikkö. Edellisten lisäksi käytetään ensisijaisena viestintäkanavana [sähköpostia] ja toissijaisena [puhelinta]. Kaikista projektia koskevista dokumenteistä lähettää projektisihteeri sähköpostitse kopiot toimeksiantajan edustajille. Juoksevissa asioissa toimeksiantajan puolesta vastaa [nn] ja projektin hallinnosta [yy].
+Communication with the clients is mainly done through the instructors.
 
 #       Communication with outsiders
 
-Viestinnässä ulkopuolisten kanssa käytetään projektiryhmäläisten omaa harkintaa.  Osalle ulkopuolisista sidosryhmistä (muut projektit, osa laitoksen henkilökunnasta) on mahdollisuus viestiä [LN keskustelutietokannan] avulla. Lisäksi ulkopuolisille sidosryhmille on tarjolla informaatiota X projektin www sivustossa.
-
+Outsiders can find information about the project on the Github wiki.
 
 #	Communication monitoring and evaluation
 
-Viestinnän onnistumista arvioidaan projektin aikana jatkuvasti ja erityisesti viikko- ja ohjaajapalavereissä sekä viestintäopintojen yhteydessä.  Mahdollisiin epäkohtiin puututaan välittömästi ja viestintäsuunnitelmaa muutetaan tarpeen niin vaatiessa.
+Communication will be monitored constantly and any faults detected will be corrected. The communication plan will also be adjusted accordingly.
