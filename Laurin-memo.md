@@ -2,6 +2,8 @@
 	Muistiinpanoja haastattelusta
 	-----------------------------
 
+        Hannele Tyrväinen ja Niilo Kuokkanen (haastateltavat)
+
         --> kielenä enklanti(latinankieliset lääkenimet)
 	
 		- Labelit? käyttöoikeudet, ei valmistajan nimeä/lääkkeen nimeä
