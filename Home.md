@@ -17,7 +17,7 @@
 | [Technical documentation](technical-documentation) | | | | |
 | [User guide](installation-guide) | | | | |
 | [Checklist](checklist) | | | | |
-| [Memos](memos) | | | | |
+| [Memos](memos) | Risto & Lauri | | | |
 
 
 
