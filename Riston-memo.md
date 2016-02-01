@@ -84,3 +84,9 @@ Tietokanta:
 
 http://terveysportti.fi/
 - Lähiverkosta pitäisi päästä suoraan
+
+
+# Projektitapaaminen 1.2.2016
+
+- Kysy asiakkaalta käykö tekaistut kauppanimet (esim. Purana)
+- Kysy asiakkaalta reseptissä olevista virheistä (esim. Ibuprofeenia määrätty 8000mg, eli lääkärillä tullut yksi nolla liikaa)
