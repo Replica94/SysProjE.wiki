@@ -3,13 +3,15 @@
 | RIS01 | Secretary not available | V5 | | Appoint substitute |
 | RIS02 | Project manager not available | V4 | | Secretary assumes leadership |
 | RIS03 | Both of the above | V2 | | Vote for new leader and secretary |
-| RIS04 | Database expert AWOL | V3 | | Hope for the best |
+| RIS04 | Database expert AWOL* | V3 | | Hope for the best |
 | RIS05 | School is on fire | V4 | | Do something productive |
 | RIS06 | "Narsuman" is absent | V3 | | Figure it out yourself |
 | RIS07 |  |  | |  |
 | RIS08 |  |  | |  |
 | RIS09 |  |  | |  |
 | RIS10 | Catastrophic data loss | V1 | Service provider | Most of the data in the cloud |
+
+*AWOL = Absent Without Official Leave
 
 | Severity | Description | Additional information |
 |:----:|:----:|:----:|
