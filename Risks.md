@@ -1,15 +1,15 @@
 | RISK ID |	Description | Severity | Who to blame | Countermeasures |
 |:----|:----|:----|:----|:----|:----|
-| RIS01 | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
+| RIS01 | Secretary not available | | | |
+| RIS02 | | | | |
+| RIS03 | | | | |
+| RIS04 | | | | |
+| RIS05 | | | | |
+| RIS06 | | | | |
+| RIS07 | | | | |
+| RIS08 | | | | |
+| RIS09 | | | | |
+| RIS10 | | | | |
 
 | Severity | Description | Additional information |
 |:----:|:----:|:----:|
