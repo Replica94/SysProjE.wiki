@@ -32,7 +32,7 @@ Sisällysluettelo ?
   * Tärkeätä tietää
   * Oleellista lukijalle ?
 
-### Use case
+### Customer story
 
   * Mitä määritetyltä palvelulta odotetaan? lyhyesti
   * Asiakastarina
