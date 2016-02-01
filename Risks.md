@@ -1,6 +1,6 @@
 | RISK ID |	Description | Severity | Who to blame | Countermeasures |
 |:----|:----|:----|:----|:----|:----|
-| RIS01 | Secretary not available | | | |
+| RIS01 | Secretary not available | V4 | | |
 | RIS02 | | | | |
 | RIS03 | | | | |
 | RIS04 | | | | |
@@ -17,7 +17,7 @@
 | V2 | | | 
 | V3 | | | 
 | V4 | | | 
-| V5 | | | 
+| V5 | Minor problem | | 
 
 ## Real life examples
 
