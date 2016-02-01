@@ -6,7 +6,7 @@
 | RIS04 | Database expert AWOL* | V3 | | Hope for the best |
 | RIS05 | School is on fire | V4 | | Do something productive |
 | RIS06 | "Narsuman" is absent | V3 | | Figure it out yourself |
-| RIS07 |  |  | |  |
+| RIS07 | Team member AWOL | V3 | | Try to survive without them |
 | RIS08 |  |  | |  |
 | RIS09 |  |  | |  |
 | RIS10 | Catastrophic data loss | V1 | Service provider | Most of the data in the cloud |
