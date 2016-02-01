@@ -2,7 +2,7 @@
 |:----|:----|:----|:----|:----|:----|
 | RIS01 | Secretary not available | V5 | | Appoint substitute |
 | RIS02 | Project manager not available | V4 | | Secretary assumes leadership |
-| RIS03 | | | | |
+| RIS03 | Both of the above | V2 | | Vote for new leader and secretary |
 | RIS04 | | | | |
 | RIS05 | | | | |
 | RIS06 | | | | |
@@ -14,9 +14,9 @@
 | Severity | Description | Additional information |
 |:----:|:----:|:----:|
 | V1 | Major problem | | 
-| V2 | | | 
-| V3 | | | 
-| V4 | | | 
+| V2 | Severe problem | | 
+| V3 | Problem | | 
+| V4 | Medium problem | | 
 | V5 | Minor problem | | 
 
 ## Real life examples
