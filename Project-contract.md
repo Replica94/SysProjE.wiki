@@ -1,7 +1,7 @@
 
 [Alkuperäinen lähde](https://drive.google.com/open?id=0B-hPgXTXfK9ENkJjRFFDa2N1NVU)
 
-SOPIMUS OPISKELIJAPROJEKTIYHTEISTYÖSTÄ
+Contract of the team project
 
 #1 Contract parties
 
@@ -248,6 +248,6 @@ Toimeksiantaja XYZ  / IT Projekti Y
 
 Etunimi Sukunimi Etunimi Sukunimi Etunimi Sukunimi
 
-Tehtävä/titteli Tehtävä/titteli Projektipäällikkö
+Job/title Job/title Project manager
 
-Muut projektiryhmän jäsenet (nimen selvennöksineen):
+Other team members (with clarification):
