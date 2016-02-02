@@ -1,6 +1,6 @@
 | RISK ID | Description | Severity | Who's to blame | Countermeasures |
 |:----|:----|:----|:----|:----|:----|
-| RIS01 | Secretary not available | V5 | | Appoint substitute |
+| RIS01 | Secretary not available | V4 | | Appoint substitute |
 | RIS02 | Project manager not available | V4 | | Secretary assumes leadership |
 | RIS03 | Both of the above | V2 | | Vote for new leader and secretary |
 | RIS04 | Database expert AWOL* | V3 | | Hope for the best |
