@@ -17,9 +17,9 @@
 |:----:|:----:|:----:|
 | V1 | Major problem | | 
 | V2 | Severe problem | | 
-| V3 | Problem | | 
-| V4 | Medium problem | | 
-| V5 | Minor problem | | 
+| V3 | Medium problem | | 
+| V4 | Minor problem | | 
+| V5 | Petty problem | | 
 
 ## Real life examples
 
