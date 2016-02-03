@@ -25,7 +25,7 @@ Sisällysluettelo ?
 
 ## Introduction
 
-  * This documents job 
+  * This document's job 
      * This document provides the information of E-team's project's scope. 
        Document contains information about what the client 
       
