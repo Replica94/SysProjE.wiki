@@ -15,7 +15,8 @@
 | 31.1. | 1 | learning mockup tools |
 | 1.2. | 1 | class |
 | 1.2. | 4 | documentation & planning |
-| **Hours total** | **21** |  |
+| 3.2. | 2 | documentation & planning |
+| **Hours total** | **23** |  |
 
 ## Risto Karjalainen
 
@@ -34,7 +35,8 @@
 | 27.1. | 1 | project meeting |
 | 1.2. | 1 | class |
 | 1.2. | 4 | documentation & planning |
-| **Hours total** | **21** |  |
+| 3.2. | 2 | documentation & planning |
+| **Hours total** | **23** |  |
 
 ## Lauri Korte
 
@@ -54,7 +56,8 @@
 | 1.2. | 1 | class |
 | 1.2. | 4 | documentation & planning |
 | 3.2. | 2 | contract writing |
-| **Hours total** | **23** |  |
+| 3.2. | 2 | documentation & planning |
+| **Hours total** | **25** |  |
 
 ## Antti Mäkelä
 
@@ -73,7 +76,8 @@
 | 27.1. | 3 | studying technologies |
 | 1.2. | 1 | class |
 | 1.2. | 4 | documentation & planning |
-| **Hours total** | **23** |  |
+| 3.2. | 2 | documentation & planning |
+| **Hours total** | **25** |  |
 
 ## Santeri Taponen
 
@@ -92,4 +96,5 @@
 | 30.1. | 2 | wiki editing |
 | 1.2. | 1 | class |
 | 1.2. | 4 | documentation & planning |
-| **Hours total** | **22** |  |
+| 3.2. | 2 | documentation & planning |
+| **Hours total** | **24** |  |
