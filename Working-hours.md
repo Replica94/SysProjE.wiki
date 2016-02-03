@@ -54,7 +54,7 @@
 | 1.2. | 1 | class |
 | 1.2. | 4 | documentation & planning |
 | 3.2. | 1 | contract writing |
-| **Hours total** | **21** |  |
+| **Hours total** | **22** |  |
 
 ## Antti Mäkelä
 
