@@ -2,7 +2,7 @@
 
 ![E-Team](https://raw.githubusercontent.com/Replica94/SysProjE/master/logo.png)
 
-| What | Who to blame | What else | Other things of note | 
+| What | Who's to blame | What else | Other things of note | 
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Schedule](schedule) |  | | | |
 | [Status](project-status) |  |   | | |
