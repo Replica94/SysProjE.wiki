@@ -46,7 +46,7 @@ Sisällysluettelo ?
   * Kuka on tilaaja, yhteistiedot ?
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
-### Administrator
+### Supplier
 
   * Kuka on toimittaja, yhteistiedot ?
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
@@ -73,7 +73,7 @@ Stakeholders (esimerkkejä)
 
 * Project team (Eppu Heilimo, Risto Karjalainen, Lauri Korte, Antti Mäkelä, Santeri Taponen)
 * Instructors (Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka)
-* Client (Niilo Kuokkanen)
+* Client (Niilo Kuokkanen, Eila Rahunen)
 
 Tunnistetut asiakasprofiilit 
 
