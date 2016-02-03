@@ -8,17 +8,15 @@ tv:NarsuMan
 
 ## Requirement specification
 
-Dokumentin versionumero X.Y
+Document version 0.1
 
 ### Material classification
 
-Salattu/Julkinen
+Public 
 
 ### Rights
 
-Kuka omistaa dokumentin?
-
-
+This document is owned by E-Team members: Eppu Heilimo, Antti Mäkelä, Lauri Korte, Santeri Taponen, Risto Karjalainen
 
 ## Contents
 
@@ -27,10 +25,15 @@ Sisällysluettelo ?
 
 ## Introduction
 
-  * Mikä on tämän dokumentin tehtävä? 
+  * This documents 
+     * This document provides the information of E-team's project's scope.  
+     * 
   * Mihin se liittyy ? 
+
   * Tärkeätä tietää
+  * 
   * Oleellista lukijalle ?
+  * This documentation may contain software engineering vocabulary. 
 
 ### Customer story
 
