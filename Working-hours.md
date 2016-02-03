@@ -53,6 +53,7 @@
 | 27.1. | 1 | project meeting |
 | 1.2. | 1 | class |
 | 1.2. | 4 | documentation & planning |
+| 3.2. | 1 | contract writing |
 | **Hours total** | **21** |  |
 
 ## Antti Mäkelä
