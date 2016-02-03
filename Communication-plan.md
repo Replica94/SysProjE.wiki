@@ -14,7 +14,7 @@ This document describes the communication plan for the project.
   1.	The project team (Eppu Heilimo, Risto Karjalainen, Lauri Korte, Antti Mäkelä, Santeri Taponen)
   2.	Instructors (Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka, Tuula Kotikoski)
   3.	Client (Niilo Kuokkanen, Eila Rahunen)
-  4.	Outsiders ()
+  4.	Outsiders
 This plan details the communication between these parties.
 
 #	Public communication channels
@@ -22,19 +22,19 @@ This plan details the communication between these parties.
 Communication channels used during this project: Whatsapp, E-mail, Speech, Face to face, Trello
  
 # Templates used in written communication
-Markdown in Github.
+Any written documentation in this project will be written in wiki format using the Markdown markup language.
  
 #	Internal communication
 
-The project group mainly uses Whatsapp to communicate. The group also meets twice a week on Mondays and Wednesdays. On mondays the group checks tasks for the week on Trello and decides who does what. Every member also marks time used on the project on the wiki.
+The project group mainly uses Whatsapp to communicate. The group also meets twice a week on Mondays and Wednesdays. On mondays the group checks tasks for the week on Trello and decides who does what. Every member also marks time used on the project on the wiki. Any changes in the schedule or other matters will be announced on Whatsapp.
 
 #	Communication with instructors
 
-Communication with the instructors is mainly done through talking with them. Any questions can also be e-mailed to them.
+Communication between the team and instructors is meant to give the instructors unobstructed and complete monitoring and thus provide resources to support the project. The most important communication channel will be the github wiki and guidance meetings on Wednesdays. E-mail is also an important communication channel. Others channels will also be used when needed.
 
 #	Communication with the client
 
-Communication with the clients is mainly done through the instructors.
+Communication between the team and client is mainly done through meetings. Any questions to the client will be asked through the instructors.
 
 #       Communication with outsiders
 
