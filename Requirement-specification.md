@@ -25,9 +25,10 @@ Sisällysluettelo ?
 
 ## Introduction
 
-  * This documents 
-     * This document provides the information of E-team's project's scope.  
-     * 
+  * This documents job 
+     * This document provides the information of E-team's project's scope. 
+       Document contains information about what the client 
+      
   * Mihin se liittyy ? 
 
   * Tärkeätä tietää
