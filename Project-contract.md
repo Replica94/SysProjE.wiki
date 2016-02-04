@@ -1,6 +1,8 @@
 
 [Alkuperäinen lähde](https://drive.google.com/open?id=0B-hPgXTXfK9ENkJjRFFDa2N1NVU)
 
+[Tuula Kotikosken lähettämä pohja:](englannin-kielinen-mallipohja)
+
 Contract of the team project
 
 #1 Contract parties
