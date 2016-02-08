@@ -17,8 +17,8 @@
 | 1.2. | 4 | documentation & planning |
 | 3.2. | 2 | documentation & planning |
 | 7.2. | 3 | Mockup tools, drawing |
-| 7.2. | 1 | class |
-| 7.2. | 4 | documentation & planning |
+| 8.2. | 1 | class |
+| 8.2. | 4 | documentation & planning |
 | **Hours total** | **31** |  |
 
 ## Risto Karjalainen
@@ -39,8 +39,8 @@
 | 1.2. | 1 | class |
 | 1.2. | 4 | documentation & planning |
 | 3.2. | 2 | documentation & planning |
-| 7.2. | 1 | class |
-| 7.2. | 4 | documentation & planning |
+| 8.2. | 1 | class |
+| 8.2. | 4 | documentation & planning |
 | **Hours total** | **28** |  |
 
 ## Lauri Korte
@@ -62,8 +62,8 @@
 | 1.2. | 4 | documentation & planning |
 | 3.2. | 2 | contract writing |
 | 3.2. | 2 | documentation & planning |
-| 7.2. | 1 | class |
-| 7.2. | 4 | documentation & planning |
+| 8.2. | 1 | class |
+| 8.2. | 4 | documentation & planning |
 | **Hours total** | **28** |  |
 
 ## Antti Mäkelä
@@ -84,8 +84,8 @@
 | 1.2. | 1 | class |
 | 1.2. | 4 | documentation & planning |
 | 3.2. | 2 | documentation & planning |
-| 7.2. | 1 | class |
-| 7.2. | 4 | documentation & planning |
+| 8.2. | 1 | class |
+| 8.2. | 4 | documentation & planning |
 | **Hours total** | **28** |  |
 
 ## Santeri Taponen
