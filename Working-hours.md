@@ -86,7 +86,7 @@
 | 3.2. | 2 | documentation & planning |
 | 8.2. | 1 | class |
 | 8.2. | 4 | documentation & planning |
-| **Hours total** | **28** |  |
+| **Hours total** | **30** |  |
 
 ## Santeri Taponen
 
