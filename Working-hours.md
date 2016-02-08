@@ -17,7 +17,7 @@
 | 1.2. | 4 | documentation & planning |
 | 3.2. | 2 | documentation & planning |
 | 7.2. | 3 | Mockup tools, drawing |
-| **Hours total** | **23** |  |
+| **Hours total** | **26** |  |
 
 ## Risto Karjalainen
 
