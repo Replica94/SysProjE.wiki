@@ -20,7 +20,8 @@
 | 8.2. | 1 | class |
 | 8.2. | 4 | documentation & planning |
 | 9.2. | 3 | documentation, planning & mockup |
-| **Hours total** | **34** |  |
+| 10.2. | 3 | documentation & planning |
+| **Hours total** | **37** |  |
 
 ## Risto Karjalainen
 
@@ -42,7 +43,8 @@
 | 3.2. | 2 | documentation & planning |
 | 8.2. | 1 | class |
 | 8.2. | 4 | documentation & planning |
-| **Hours total** | **28** |  |
+| 10.2. | 3 | documentation & planning |
+| **Hours total** | **31** |  |
 
 ## Lauri Korte
 
@@ -66,7 +68,8 @@
 | 8.2. | 1 | class |
 | 8.2. | 4 | documentation & planning |
 | 9.2. | 3 | documentation & planning|
-| **Hours total** | **33** |  |
+| 10.2. | 3 | documentation & planning |
+| **Hours total** | **36** |  |
 
 ## Antti Mäkelä
 
@@ -89,7 +92,8 @@
 | 8.2. | 1 | class |
 | 8.2. | 4 | documentation & planning |
 | 9.2. | 3 | documentation, planning & drawing hats |
-| **Hours total** | **33** |  |
+| 10.2. | 3 | documentation & planning |
+| **Hours total** | **36** |  |
 
 ## Santeri Taponen
 
@@ -109,4 +113,5 @@
 | 1.2. | 1 | class |
 | 1.2. | 4 | documentation & planning |
 | 3.2. | 2 | documentation & planning |
-| **Hours total** | **24** |  |
+| 10.2. | 3 | documentation & planning |
+| **Hours total** | **27** |  |
