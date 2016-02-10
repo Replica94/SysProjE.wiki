@@ -59,12 +59,19 @@ The client specified the product as a game that could help students with medical
 
 ### Stakeholders 
 
-
-Stakeholders
 * Project team
-** asd
-* Instructors (Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka)
-* Client (Niilo Kuokkanen, Eila Rahunen)
+    * Eppu Heilimo (Manager)
+    * Lauri Korte (Secretary)
+    * Risto Karjalainen (Database Expert)
+    * Antti Mäkelä (Lead Programmer & Artist)
+    * Santeri Taponen (Lead Documenter)
+* Instructors
+    * Marko Rintamäki
+    * Matti Mieskolainen
+    * Paavo Nelimarkka
+* Client
+    * Niilo Kuokkanen
+    * Eila Rahunen
 
 ## Customer Profiles
 
