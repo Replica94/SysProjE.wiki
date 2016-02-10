@@ -69,6 +69,7 @@ Antti Mäkelä
 Santeri Taponen
 Risto Karjalainen
 
+Executive team consist of Eppu Heilimo, Lauri Korte from E-Team and the instructors Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka and the client Niilo Kuokkanen. 
 
 Johtoryhmä
 
@@ -79,6 +80,8 @@ Tukiryhmän tehtävänä on antaa projektiryhmälle sisällöllistä opastusta t
 ## 2.2 Responsibilities and decision making process
 
 Tähän kirjataan kaikkien projektiorganisaatioon kuuluvien (esim. johtoryhmä, projektipäällikkö, sihteeri, ryhmä, ohjaajat) vastuut sekä päätöksentekoprosessi (esim. projektipäällikkö valmistelee ja esittää johtoryhmän päätettäväksi…).
+
+
 
 # 3. Project schedule	
 
