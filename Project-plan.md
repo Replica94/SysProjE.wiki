@@ -44,13 +44,17 @@ Määritellään työn keskeisin sisältö tässä projektissa; projektin tehtä
 < Kenelle tulos tuotetaan?>
 ”Projektiryhmän tehtävänä on pitää eri tahot tietoisina projektin tilanteesta. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jonka avulla johtoryhmälle tiedotetaan projektin edistymisestä.”
 
-The client Niilo Kuokkanen specified the product as a game which will educate nursing students in medical calculations and in recognizing drugs and their effective agents. The target 
+The client Niilo Kuokkanen specified the product as a game which will educate nursing students in medical calculations and in recognizing drugs and their effective agents. The vision of how the game looks like and works is [here](https://ninjamock.com/s/XL6KS). The main target group of the product is nursing students at the JAMK University of applied sciences.
 
 ## 1.3 Project definition and tasks
 
 Täsmennetään projektin tehtävää rajaamalla ulkopuolelle jäävät osat kohteena olevasta järjestelmästä tai kokonaishankkeesta. Erikseen on syytä kuvata myös tehtävän suorittamista merkittävästi rajoittavat ulkoiset tekijät.
 Tässä myös täsmennetään ne tehtäväkokonaisuudet, jotka nyt tehtävään osioon tulevat vielä todennäköisesti jossain vaiheessa liittymään, mutta joita ei tämän projektin puitteissa kuitenkaan tulla toteuttamaan. Tyypillisiä tällaisia tehtäviä voisivat olla mm. käyttöympäristön rakentaminen ja koulutus. Muina rajauksina voisi olla esim. ohjelmiston käyttöliittymässä käytettävä kieli.
 Huom.: Projektiopintojakson aikana toteutettavalla projektilla ei saisi olla tiukkoja aikataulullisia liittymiä muihin toimeksiantajan projekteihin
+
+Features which will be excluded from project are injection drugs, Finnish translations, advanced art design, advanced sounds (The project team doesn't have any artists). The client specified that injection based drugs are excluded from the game. The game's language will be English because the school of health and social studies nursing courses have English speaking students. 
+
+The course lecturer Marko Rintamäki imposed that the game has to work in heroku and the execution programming language is PHP. These two specifications might affect the end product as PHP is not designed for interactive and graphical games. 
 
 ## 1.4 Rights
 
