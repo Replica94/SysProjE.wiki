@@ -72,9 +72,14 @@ The client specified the product as a game that could help students with medical
 
 * School of Health and Social Studies
   * 1st year students
-    * new to school, does not know anything about drugs or healthcare in 
+    * new to school, does not know anything about drugs or healthcare in general
+    * can learn some basic stuff with the product
   * 2nd year students
+    * has some kind of knowledge about healthcare
+    * can learn more advanced stuff with the product
   * 3rd year students
+    * has higher knowledge about healthcare
+    * can use the product to educate one even further
 
 ## Stakeholder map
 
