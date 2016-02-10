@@ -44,7 +44,8 @@
 | 8.2. | 1 | class |
 | 8.2. | 4 | documentation & planning |
 | 10.2. | 3 | documentation & planning |
-| **Hours total** | **31** |  |
+| 11.2. | 1 | Programming (order-2 name generator) |
+| **Hours total** | **32** |  |
 
 ## Lauri Korte
 
