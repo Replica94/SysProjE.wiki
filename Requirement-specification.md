@@ -111,7 +111,7 @@ Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 ohjelmiston osa-alueita/lohkoja?
 
   * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
+  * Tietokanta-palvelut ?  Main database on Digital Ocean and a database on Heroku
   * Käyttöliittymät ?
   * Autentikointi ?
   * Laskutus ?
