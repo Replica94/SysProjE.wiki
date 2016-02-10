@@ -38,19 +38,9 @@ JAMK University of applied sciences, IT - institute information technology's cou
 
 ## 1.2 Goals and tasks
 
-Määritellään työn keskeisin sisältö tässä projektissa; projektin tehtävä liittyy projektin kohteessa kuvattuun kokonaisuuteen. 
-< Mitä aiotaan tehdä?> / < Mitä toimintaa aiotaan kehittää ja miten?>
-< Visio tulevasta tilasta> / < Mikä on tuotettava lopputulos (konkreettinen)?> / < Mitkä ovat osa- tai välitulokset?>
-< Kenelle tulos tuotetaan?>
-”Projektiryhmän tehtävänä on pitää eri tahot tietoisina projektin tilanteesta. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jonka avulla johtoryhmälle tiedotetaan projektin edistymisestä.”
-
 The client Niilo Kuokkanen specified the product as a game which will educate nursing students in medical calculations and in recognizing drugs and their effective agents. The vision of how the game looks like and works is [here](https://ninjamock.com/s/XL6KS). The main target group of the product is nursing students at the JAMK University of applied sciences.
 
 ## 1.3 Project definition and tasks
-
-Täsmennetään projektin tehtävää rajaamalla ulkopuolelle jäävät osat kohteena olevasta järjestelmästä tai kokonaishankkeesta. Erikseen on syytä kuvata myös tehtävän suorittamista merkittävästi rajoittavat ulkoiset tekijät.
-Tässä myös täsmennetään ne tehtäväkokonaisuudet, jotka nyt tehtävään osioon tulevat vielä todennäköisesti jossain vaiheessa liittymään, mutta joita ei tämän projektin puitteissa kuitenkaan tulla toteuttamaan. Tyypillisiä tällaisia tehtäviä voisivat olla mm. käyttöympäristön rakentaminen ja koulutus. Muina rajauksina voisi olla esim. ohjelmiston käyttöliittymässä käytettävä kieli.
-Huom.: Projektiopintojakson aikana toteutettavalla projektilla ei saisi olla tiukkoja aikataulullisia liittymiä muihin toimeksiantajan projekteihin
 
 Features which will be excluded from project are injection drugs, Finnish translations, advanced art design, advanced sounds (The project team doesn't have any artists). The client specified that injection based drugs are excluded from the game. The game's language will be English because the school of health and social studies nursing courses have English speaking students. 
 
@@ -58,21 +48,27 @@ The course lecturer Marko Rintamäki imposed that the game has to work in heroku
 
 ## 1.4 Rights
 
-”Eri osapuolten oikeudet on määritelty projektisopimuksessa.” Ellei erillisessä sopimuksessa ole kerrottu oikeuksista työn tuloksiin, tulee ne ilmaista esim. tässä projektisuunnitelmassa. 
+The project contract is [here](https://github.com/Replica94/SysProjE/wiki/Project-contract). The rights are described in the contract.
 
 ## 1.5 Terms and expressions
 
 Tässä kappaleessa esitellään projektisuunnitelmassa esiintyvät määritelmät, termit ja lyhenteet. Esimerkiksi eri projekteissa saattaa sanoilla "tarkastus" ja "katselmointi" olla eri merkitys ja tämä voi aiheuttaa väärinkäsityksiä. Joskus saattaa olla paikallaan sopia eri nimityksiä ryhmän tarkastuksille (oma sisäinen, asiakkaan kanssa, opintojakson suuntaan). Lyhenteet kannattaa avata alkuperäiskielelle ja lisätä lyhyt kuvaus suomeksi. Esimerkiksi CASE = Computer aided software engineering, tietokoneavusteinen systeemityö.
 
+The plan might contain software engineering terminology. 
+
 # 2. Project organisation
 
 ## 2.1 The organisation
 
-”Projektin organisaation kuuluu” <kolme> ”Jyväskylän ammattikorkeakoulun IT-instituutin opiskelijaa, projektiryhmän ohjaajat sekä toimeksiantajan edustajat. Organisaatiokaavio on esitetty liitteessä 1.”
-Projektiryhmä
+The project organization includes five students from software engineering sector. Group has a secretary and manager (chairman) and three team members. The manager and secretary are assigned indefinitely. If the group wishes they can be reassigned. 
 
-Tässä kappaleessa esitellään varsinaisen projektiryhmän jäsenet ja yhteystiedot liitteenä (esimerkiksi sähköposti ja puhelinnumero) sekä projektipäällikön ja sihteerin toimikaudet.
-”Projektiryhmä suorittaa johtoryhmän projektille asettamat tehtävät käytettävissä olevien resurssien puitteissa. Projektin aikana ryhmän päällikön ja sihteerin roolit kiertävät ryhmän sisällä siten, että jokainen ryhmän jäsen toimii kerran kummassakin roolissa.”
+The group members are:
+Eppu Heilimo - Manager
+Lauri Korte - Secretary
+Antti Mäkelä
+Santeri Taponen
+Risto Karjalainen
+
 
 Johtoryhmä
 
