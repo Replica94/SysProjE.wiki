@@ -19,7 +19,8 @@
 | 7.2. | 3 | Mockup tools, drawing |
 | 8.2. | 1 | class |
 | 8.2. | 4 | documentation & planning |
-| **Hours total** | **31** |  |
+| 9.2. | 3 | documentation, planning & mockup |
+| **Hours total** | **34** |  |
 
 ## Risto Karjalainen
 
@@ -64,7 +65,8 @@
 | 3.2. | 2 | documentation & planning |
 | 8.2. | 1 | class |
 | 8.2. | 4 | documentation & planning |
-| **Hours total** | **30** |  |
+| 9.2. | 3 | documentation & planning|
+| **Hours total** | **33** |  |
 
 ## Antti Mäkelä
 
@@ -86,7 +88,8 @@
 | 3.2. | 2 | documentation & planning |
 | 8.2. | 1 | class |
 | 8.2. | 4 | documentation & planning |
-| **Hours total** | **30** |  |
+| 9.2. | 3 | documentation, planning & drawing hats |
+| **Hours total** | **33** |  |
 
 ## Santeri Taponen
 
