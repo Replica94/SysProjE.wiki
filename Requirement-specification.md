@@ -60,11 +60,11 @@ The client specified the product as a game that could help students with medical
 ### Stakeholders 
 
 * Project team
-    * Eppu Heilimo (Manager)
-    * Lauri Korte (Secretary)
-    * Risto Karjalainen (Database Expert)
-    * Antti Mäkelä (Lead Programmer & Artist)
-    * Santeri Taponen (Lead Documenter)
+    * Eppu Heilimo
+    * Lauri Korte
+    * Risto Karjalainen
+    * Antti Mäkelä
+    * Santeri Taponen
 * Instructors
     * Marko Rintamäki
     * Matti Mieskolainen
