@@ -29,7 +29,8 @@ luovutus, käyttöönotto, ylläpito, projektin aineiston taltiointi, arkistoint
 
 ## 1 Project and the end product
 
-”Tässä dokumentissa kuvataan X-projektin taustaa, tavoitteita, tehtäviä, vaihejakoa, resursseja ja organisaatiota. Vaihejaon yhteydessä on kuvattu jokainen vaihe erikseen lyhyesti.”
+This document illustrates E-team's system projects background, objectives, phasing, resources and organization.
+Phasing part includes a short description of all the phases.
 
 ## 1.1 Background and basis
 
@@ -37,6 +38,8 @@ luovutus, käyttöönotto, ylläpito, projektin aineiston taltiointi, arkistoint
 ”Projektin lähtökohtana on Yritys Oy:n tarve kehittää” < kohdetta>… ”Projekti toteutetaan Jyväskylän ammattikorkeakoulun informaatioteknologian instituutin järjestämän <ZZPP0100 Työelämäosaajaksi kasvu> ‑opintojakson puitteissa. ”
 Kohde on usein laajempi käsite kuin varsinainen projektille määriteltävä tehtävä. Kohde kuvaa selkeällä tavalla, usein graafiseen esitykseen tukeutuen, millaisesta järjestelmäkokonaisuudesta tai toiminnasta on kyse, johon ollaan tekemässä nyt projektissa jotain osakokonaisuutta/täydennystä. 
 Tässä siis kuvataan nykyjärjestelmää ja asiakkaan nykyistä toimintatapaa.
+
+JAMK University of applied sciences, IT - institute information technology's course IIZP2010 system project. The course participants are divided to groups which will execute client's wishes as their own project. The client is Niilo Kuokkanen from School of health and social studies, JAMK University of applied sciences. The projects requirements specification is [here](https://github.com/Replica94/SysProjE/wiki/requirement-specification).
 
 ## 1.2 Goals and tasks
 
