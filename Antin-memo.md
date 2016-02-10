@@ -1,1 +1,1 @@
-[One Page Teaser](teaser.docx)
+[One Page Teaser](http://student.labranet.jamk.fi/~H9115/teaser.docx)
