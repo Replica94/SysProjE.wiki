@@ -61,8 +61,8 @@ The client specified the product as a game that could help students with medical
 
 * Project team
     * Eppu Heilimo
-    * Lauri Korte
     * Risto Karjalainen
+    * Lauri Korte
     * Antti Mäkelä
     * Santeri Taponen
 * Instructors
