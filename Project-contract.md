@@ -1,7 +1,7 @@
 
-[Alkuperäinen lähde](https://drive.google.com/open?id=0B-hPgXTXfK9ENkJjRFFDa2N1NVU)
+[Original source](https://drive.google.com/open?id=0B-hPgXTXfK9ENkJjRFFDa2N1NVU)
 
-[Tuula Kotikosken lähettämä pohja](contract-example-(english))
+[English version](contract-example-(english))
 
 Contract for the student team project
 #1 Contracting parties
