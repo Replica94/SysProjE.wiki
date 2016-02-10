@@ -48,7 +48,7 @@ The client specified the product as a game that could help students with medical
 ### Supplier
 
   E-Team (See below for the members of the team)
-  Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  
 
 ### Schedule
 
