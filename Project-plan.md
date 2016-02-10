@@ -34,12 +34,7 @@ Phasing part includes a short description of all the phases.
 
 ## 1.1 Background and basis
 
-<Missä ja mitä on lähdetty kehittämään?>
-”Projektin lähtökohtana on Yritys Oy:n tarve kehittää” < kohdetta>… ”Projekti toteutetaan Jyväskylän ammattikorkeakoulun informaatioteknologian instituutin järjestämän <ZZPP0100 Työelämäosaajaksi kasvu> ‑opintojakson puitteissa. ”
-Kohde on usein laajempi käsite kuin varsinainen projektille määriteltävä tehtävä. Kohde kuvaa selkeällä tavalla, usein graafiseen esitykseen tukeutuen, millaisesta järjestelmäkokonaisuudesta tai toiminnasta on kyse, johon ollaan tekemässä nyt projektissa jotain osakokonaisuutta/täydennystä. 
-Tässä siis kuvataan nykyjärjestelmää ja asiakkaan nykyistä toimintatapaa.
-
-JAMK University of applied sciences, IT - institute information technology's course IIZP2010 system project. The course participants are divided to groups which will execute client's wishes as their own project. The client is Niilo Kuokkanen from School of health and social studies, JAMK University of applied sciences. The projects requirements specification is [here](https://github.com/Replica94/SysProjE/wiki/requirement-specification).
+JAMK University of applied sciences, IT - institute information technology's course IIZP2010 system project. The course participants are divided to groups which will execute client's wishes as their own project. The client is Niilo Kuokkanen from School of health and social studies, JAMK University of applied sciences. 
 
 ## 1.2 Goals and tasks
 
@@ -48,6 +43,8 @@ Määritellään työn keskeisin sisältö tässä projektissa; projektin tehtä
 < Visio tulevasta tilasta> / < Mikä on tuotettava lopputulos (konkreettinen)?> / < Mitkä ovat osa- tai välitulokset?>
 < Kenelle tulos tuotetaan?>
 ”Projektiryhmän tehtävänä on pitää eri tahot tietoisina projektin tilanteesta. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jonka avulla johtoryhmälle tiedotetaan projektin edistymisestä.”
+
+The client Niilo Kuokkanen specified the product as a game which will educate nursing students in medical calculations and in recognizing drugs and their effective agents. The target 
 
 ## 1.3 Project definition and tasks
 
