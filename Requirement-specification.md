@@ -20,9 +20,9 @@ This document is owned by E-Team members: Eppu Heilimo, Antti Mäkelä, Lauri Ko
 
 ## Introduction
 
-  * This document's job 
+  * Purpose of the document 
      * This document provides the information of E-team's project's scope. 
-       Document contains information about what the client wants.
+       Document contains information about what the client demands.
       
   * Mihin se liittyy ? 
 
