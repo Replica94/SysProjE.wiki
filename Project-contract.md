@@ -3,253 +3,73 @@
 
 [Tuula Kotikosken lähettämä pohja](contract-example-(english))
 
-Contract of the team project
-
-#1 Contract parties
-
-Tämä projektisopimus (jäljempänä Sopimus) on tehty X Oy:n (jäljempänä 
-
-Toimeksiantaja) ja Jyväskylän ammattikorkeakoulun teknologiayksikön IT-instituutin 
-
-(jäljempänä IT) välillä. Kukin projektiryhmän (jäljempänä Ryhmä) jäsen vastaa 
-
-sopimuksen velvoitteiden täyttämisestä omasta puolestaan (tehdään tarvittaessa 
-
-erillinen sopimus). 
-
-#2 Contract target
-
-Sopimuksella sovitaan IT:n ohjelmistonkehitysprojekteista (jäljempänä Projekti), joissa on 
-
-mukana opiskelijoita. Kunkin projektin tavoitteet määritellään erillisessä 
-
-projektisuunnitelmassa.
-
-#3 Responsibilities of contract parties
-
+Contract for the student team project
+#1 Contracting parties
+This project contract (later referred as Contract) is established between the School of Health and Social Studies (later Client) and the Institute of Information Technology (later IT) of JAMK. Each member of the project team (later Team) is personally responsible for fulfilling the obligations of the contract.
+#2 Contracting target
+The Contract shall concern the development project also called the Team Project (hereafter Project). The objectives of the project will be described in a separate Project plan (Attachment 1) for each team.
+#3 Responsibilities of contracting parties
 ##3.1 Client
-
-Yrityksen velvollisuutena on tarkentaa yhdessä IT:n ja Ryhmän kanssa 
-
-projektisuunnitelmaa yksityiskohtien osalta, luovuttaa projektin ajaksi Ryhmän käyttöön 
-
-ne erikoislaitteet, ohjelmistot tai muut välineet ja tarvikkeet, joita tarvitaan ko. 
-
-projektitehtävän suorittamiseksi ja jotka eivät sisälly IT:n Ryhmälle osoittamiin välineisiin, 
-
-antaa Ryhmälle sen tarvitsemat aineistot sekä tarjota sille sisällöllistä opastusta ja 
-
-koulutusta projektin tavoitteiden saavuttamiseksi. Yrityksen velvollisuutena on myös 
-
-maksaa sille kuuluvat maksut erillisen sopimuksen mukaisesti.
-
-IT:n velvollisuutena on tarjota Projektille työtila, olemassa olevia tietokonelaitteita, 
-
-ohjelmistoja sekä muita Projektia varten varattuja välineitä ja tarvikkeita. IT tarjoaa myös 
-
-Ryhmälle projektiprosessin läpivientiä tukevaa ohjausta ja koulutusta Projektin aikana. 
-
-Jos Projekti kuuluu IT:n opetusohjelmaan ja sillä on IT:n näkökulmasta opetukselliset 
-
-tavoitteet, niin IT ei vastaa Projektin sisällöllisistä tavoitteista eikä niiden saavuttamisesta.
-
-Ryhmän tehtävänä on toteuttaa Projekti projektisuunnitelman ja siihen myöhemmin 
-
-johtoryhmässä tehtyjen tarkennusten ja sovittujen mahdollisten muutosten mukaisesti. 
-
-Lisäksi kunkin ryhmän jäsenen velvollisuus on osallistua IT:n järjestämään Projektia 
-
-tukevaan koulutukseen.
-
-#4 Rights of the contract parties
-
+Clients duty is to clarify the project plans details together with the IT and Team, provide any needed equipment or software, which are required to accomplish the project tasks, and which are not included in the equipment bestowed upon the Team by the IT. It is also expected that the Client will provide any needed material and, if necessary, special education and/or guidance for the Team. Client will also take care of the payments designated to them according to a separate contract, if necessary.
+##3.2 IT
+IT will provide working spaces, computers, any needed software and other tools reserved for the Project. IT will also provide education and guidance for the Team if necessary. If the project is part of the IT curriculum IT will take no responsibility, should the project not meet the expectations of the Project and dissatisfy the Client.
+##3.3 Team
+Team executes the Project according to the project plan and its possible additions from the executive committee from a separate meeting. Furthermore, each Team member is obliged to take part in education sorted by IT for project work.
+#4 Rights of the contracting parties
 ##4.1 Client
-
-
-Toimeksiantaja saa kaikki oikeudet sisältäen muuntelu- ja edelleenluovutusoikeudet 
-
-Projektin projektisuunnitelmassa määriteltyihin tuloksiin mukaan lukien omistusoikeuden 
-
-Ryhmän Toimeksiantajalle Projektin tuloksina luovuttamiin raportteihin, muihin 
-
-dokumentteihin ja aineistoihin, ellei erikseen toisin sovita.
-
-IT on oikeus käyttää projektin tuotoksia rajoitetusti opetustarkoituksiin. Yrityksellä on 
-
-kuitenkin halutessaan oikeus ennen sopimuksen päättymistä tarkastaa ja rajata IT:lle 
-
-jäävä materiaali. IT:llä on oikeus käyttää Projektia referenssinään.
-
-Ryhmään kuuluvalla opiskelijalla on oikeus halutessaan käyttää Projektia referenssinään. 
-
-Kussakin Projektissa sovitaan erikseen, millä tavoin opiskelija voi hyödyntää projektissa 
-
-tekemiään tuotoksia omissa projekteissaan.
-
-# 5 Immaterial rights
-
-Projektissa mahdollisesti syntyvät keksinnöt, tekijänoikeuden suojaamat teokset tai 
-
-muiden aineettomien oikeuksien suojaamat aineettomat oikeudet kuuluvat yksinomaan 
-
-Toimeksiantajalle pois lukien kohdassa 4 olevat poikkeukset. Mikäli Projektin aikana 
-
-syntyy siihen liittyviä keksintöjä, maksaa Toimeksiantaja niistä Ryhmän jäsenille 
-
-kohtuullisen korvauksen; tämä korvaus sovitaan erikseen Ryhmän ja Toimeksiantajan 
-
-kesken tehtävällä kirjallisella sopimuksella. 
-
-# 6 Rights for the material
-
-Projektin materiaalin ja aineiston omistus-, tekijän- ja muut oikeudet siirtyvät 
-
-Toimeksiantajalle kohdan 4 mukaisella tavalla, kun Projekti on päättynyt ja 
-
-Toimeksiantaja on maksanut kaikki sille erillisen sopimuksen mukaan kuuluvat maksut. 
-
-Projektia varten hankitut laitteet, ohjelmistot ja muut välineet saa haltuunsa se osapuoli, 
-
-joka on hankinnan tehnyt.
-
-# 7 Payments and payment schedule
-
-Maksut ja niiden aikataulu sovitaan erikseen. 
-
-# 8 Changes to the contract
-
-Tätä Sopimusta voidaan muuttaa vain kirjallisella sopimuksella, joka on Sopimuksen 
-
-kaikkien osapuolten allekirjoitettava. 
-
-# 9 Reporting
-
-Ryhmä raportoi projektisuunnitelman mukaisesti Projektin edistymisestä Projektin 
-
-johtoryhmälle.
-
-
-# 10 Porject management team and its assignments
-
-Projektin johtoryhmän kokoonpano määritellään erikseen. Johtoryhmä valvoo, hyväksyy 
-
-ja päättää valmisteltujen esittelyjen pohjalta Projektin sisältöön liittyvistä keskeisistä 
-
-valinnoista, Ryhmän käytössä olevista resursseista sekä Projektin laskutuksen 
-
-toimeenpanosta.
-
-Johtoryhmän yksimielisellä päätöksellä voidaan projektisuunnitelmaa muuttaa, mikäli 
-
-muutokset eivät vaikuta varsinaiseen Sopimuksen eivätkä muiden liitteiden sisältöön. 
-
-Muutokset on dokumentoitava sellaisinaan johtoryhmän kokouksen pöytäkirjaan tai sen 
-
-liitteeseen, joka voi myös olla projektisuunnitelman uusi versio.
-
-Johtoryhmän kokous on laillinen, kun kutsu kokoukseen on toimitettu johtoryhmän 
-
-jäsenille vähintään viikkoa ennen kokousta ja päätösvaltainen silloin, kun kaikkien 
-
-osapuolten (oletusarvoisesti Toimeksiantajan, IT:n sekä Ryhmän) vähintään yksi edustaja 
-
-on paikalla. Sopimuksen osapuolien edustajilla on oikeus kutsua johtoryhmän 
-
-kokoukseen kuultavaksi asiantuntijoita.
-
-# 11 Guarantee and upkeep
-
-IT ja Ryhmä eivät anna tuloksille takuuta eivätkä sitoudu millään tavalla ylläpitämään 
-
-tuloksia, ellei niistä erikseen sovita. Sen sijaan Projektin aikana tuloksissa havaitut virheet 
-
-korjataan, mikäli Projektille määritellyt resurssit sen sallivat.
-
-# 12 Reparations and responsibility restrictions 
-
-Projektin tulosten käyttö tapahtuu Toimeksiantajan vastuulla. Sopimuksen osapuolet 
-
-eivät ole vastuussa mistään välillisistä vahingoista toisilleen. Mahdollisista 
-
-vahingonkorvauksista ulkopuolisille sopimuksen osapuolet vastaavat itsenäisesti. 
-
-Sopimuksen tulkinnasta aiheutuvat erimielisyydet ratkaistaan ensisijaisesti neuvotteluin. 
-
-Mikäli näin ei päästä ratkaisuun, Sopimusta koskevat ristiriitaisuudet käsitellään 
-
-Jyväskylän/ käräjäoikeudessa.
-
-# 13 Confidentiality
-
-Sopimuksen osapuolet sitoutuvat pitämään salassa luottamukselliset tiedot siten, kuin 
-
-erikseen laadittavassa ja allekirjoitettavassa luottamuksellisuussopimuksessa sovitaan. 
-
-Sopimuksen osapuolet pitävät huolta siitä, että heidän työntekijänsä sekä mahdolliset 
-
-alihankkijansa tai yhteistyökumppaninsa pitävät salassa luottamukselliset tiedot.
-
-# 14 Statements
-
-Toimeksiantajalla ja IT:n henkilöstöllä ei ole oikeutta Projektin aikana eikä sen jälkeen 
-
-antaa ulkopuolisille tahoille lausuntoa yksittäisen opiskelijan tai Ryhmän Projektissa 
-
-tapahtuvasta työskentelystä ilman opiskelijan erillistä lupaa. Poikkeuksena tähän on IT:n 
-
-opintojakson arvioinnin yhteydessä opintosuoritusrekisteriin kirjattava opiskelijan 
-
-henkilökohtainen arvosana.
-
-
-# 15 Hiring and recompensing
-
-Toimeksiantaja sitoutuu siihen, että se ei palkkaa Ryhmään kuuluvia henkilöitä 
-
-palvelukseensa Projektiin liittyviin työtehtäviin Sopimuksen voimassaoloaikana. 
-
-Toimeksiantaja voi halutessaan Projektin päättymisen jälkeen palkata Ryhmään kuuluvia 
-
-henkilöitä. Toimeksiantaja voi halutessaan palkita Projektin päättymisen jälkeen antaa 
-
-Ryhmän jäseniä haluamallaan tavalla. Projektin aikana tavanomaisen vieraanvaraisuuden 
-
-suhteen ei ole rajoituksia.
-
-# 16 Contract transfer
-
-Sopimusta ei saa siirtää ilman Sopimuksen muiden osapuolten etukäteen antamaa 
-
-kirjallista lupaa.
-
-# 17 Contract conclusion
-
-Sopimus päättyy, kun projektisuunnitelmassa kuvattu projektitehtävä on johtoryhmän 
-
-päätöksellä todettu päättyneeksi tai erillisellä sopimuksella. Sopimus voidaan purkaa jo 
-
-aiemmin Sopimuksen osapuolten kirjallisella sopimuksella, mikäli Projektin jatkaminen 
-
-osoittautuu epätarkoituksenmukaiseksi. Sopimuksen purkautuessa ei Sopimuksen 
-
-osapuolille synny vahingonkorvausvelvollisuutta toisilleen eikä aiheutuneiden 
-
-kustannusten takaisinmaksuvelvollisuutta.
-
-# 18 Signatures and date
-
-Tämä Sopimus tulee voimaan, kun kaikki Sopimuksen osapuolet ovat sen 
-
-allekirjoittaneet. Sopimuksesta on tehty kolme samasanaista kappaletta, yksi kullekin 
-
-osapuolelle.
-
-Xlässä _._.2014 
-
-Toimeksiantaja XYZ  / IT Projekti Y
-
-Etunimi Sukunimi Etunimi Sukunimi Etunimi Sukunimi
-
-Job/title Job/title Project manager
-
-Other team members (with clarification):
+Client has all rights concerning changes and redistribution of the Project, including the outcome of the project plan, reports, documentations and other material, unless agreed otherwise separately.
+##4.2 IT
+IT has limited rights to use the outcome of the Project for educational purposes. Client can inspect and mark out the material, which is left for IT at the end of the Project. IT has the right to use the Project as a reference for own purposes.
+##4.3 Team
+Every Team member as a student has the right to use the Project as a reference. It is separately agreed in what ways student can use the produced material is one’s own projects.
+#5 Intangible rights
+The possible inventions/discoveries, copyrighted production or intangible rights protected by other intangible rights, belong solely to the Client, excluding the exceptions described in the 4th chapter. Should the Team produce relevant inventions during the Project, the IT shall pay the Team members a reasonable compensation for them. If needed, the compensation will be agreed in a separate contract between the Team and the IT. 
+#6 Rights to material and data
+After termination of the Project and when the Client has paid all dues given to them in a possible separate contract, the proprietary rights, copyrights and other rights to the materials and data of the Project shall be transferred to the Client in the way specified in chapter 4. All provided working devices, software and other tools are returned to the original owner party.
+#7 Payments and payment schedule
+Payments and the payment schedule will be separately agreed, if necessary.
+#8 Changes to the contract
+Contract can only be modified with a new official contract that all parties must endorse.
+#9 Reporting
+Project Team shall report to the Project Management Team on the progress of the Project according to the Project plan.
+#10 Project Management Team and its duties
+The composition of the Project Management Team is specified separately, if this is deemed necessary. Based on prepared presentations, the Project Management Team shall supervise, accept and make the central choices regarding the content of the Project, as well as the resources which are at the disposal of the Team. 
+By the unanimous decision of the Project Management Team, (Attachment 1) may be amended, provided that the amendments do not affect the actual content of the Project contract (without the Attachments) and the content of the other Attachments. The amendments are to be documented as such in the minutes of the meeting of the Project Management Team, or in its attachment, which may also be a new version of the project plan (Attachment 1).
+The meeting of the Project Management Team shall be legal if the members of the Project Management Team have been provided notice of the meeting not later than one week prior to the meeting. The meeting shall have a quorum if one representative of the assigners, tutors and Team members is present. The representatives of the Contracting Parties have the right to invite experts to be heard at the meeting of the Project Management Team.
+#11 Guarantee and maintenance
+Project Team and the IT will not guarantee the results of the Project and are not obliged to maintain the outcome in any way, unless agreed otherwise. Errors noticed in the outcome during the project are repaired, should the resources of the Project allow it.
+#12 Reparation and responsibility restriction
+The Client shall be responsible for the use of the results of the Project. The Contracting Parties shall not be responsible to one another for any indirect damage. The Contracting Parties shall be independently responsible for potential damages to outsiders. Disagreements over the interpretation of the Agreement shall be primarily resolved through negotiation. Should negotiation not resolve the dispute, the matter shall be handled in the District Court of Jyväskylä.
+#13 Confidentiality and secrecy
+The Contracting Parties shall be obliged to maintain secrecy in respect of confidential information. The Contracting Parties shall ensure that the employees and possible subcontractors or associates shall maintain secrecy in respect of confidential information. 
+#14 Statements
+The IT or the Client shall have no right to give statements to external parties, during or after the Project, regarding the work of an individual student or the Team in the Project, without a separate permission from the student. An exception to this shall be the individual grade of each student, entered in the record of credits in connection with the course assessment of the IT.
+#15 Hiring and recompensing
+The Client shan’t employ any members of the Team for tasks related to the Project during the period of validity of the contract. The Client may employ any of the Team members after the conclusion of the Project. The Client may reward the Team members after the conclusion of the Project in a way the Client deems appropriate.
+#16 Transfer of the Agreement 
+The Agreement may not be transferred without a prior written permission from the other Contracting Parties.
+#17 Termination of the Agreement
+The Agreement shall terminate when the project assignment, described in (Attachment 1), has been stated as completed through the decision by the Project Management Team. The Agreement may be dissolved earlier by the written agreement of the Contracting Parties, if continuing the Project proves to be inexpedient. In such a case, the Contracting Parties shall have no liability for damages to one another, and they shall have no repayment obligation for costs incurred. 
+#18 Signatures and date
+This Agreement shall become effective upon signing by all Contracting Parties. Three identical copies of the Agreement have been made, one for each Contracting Party.
+JAMK University of Applied Sciences
+Institute of Information Technology
+Jyväskylä ____.2.2016
+
+School of Health and Social Studies
+_____________________________
+Niilo Kuokkanen, Senior Lecturer
+
+Institute of Information Technology
+_____________________________
+Marko Rintamäki, Specialist
+
+Project Team
+_____________________________	_____________________________
+Eppu Heilimo, Manager		Lauri Korte, Secretary
+
+_____________________________	_____________________________
+Risto Karjalainen, Database Expert	Antti Mäkelä, Lead Programmer
+
+_____________________________
+Santeri Taponen, Lead Documentator
