@@ -1,11 +1,11 @@
 # Team members:
 
-Eppu Heilimo - manager
+Eppu Heilimo - Team manager and lead designer
 
-Risto Karjalainen - database expert
+Risto Karjalainen - Database expert, general expert
 
-Lauri Korte - secretary
+Lauri Korte - Secretary
 
-Antti Mäkelä - the code guy
+Antti Mäkelä - Lead programmer
 
-Santeri Taponen - documentation and wiki administrator
+Santeri Taponen - Lead documentator, wiki master
