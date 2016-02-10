@@ -92,3 +92,7 @@ http://terveysportti.fi/
 - Kysy asiakkaalta reseptissä olevista virheistä (esim. Ibuprofeenia määrätty 8000mg, eli lääkärillä tullut yksi nolla liikaa)
 
 [Drug names](http://karelian.ovh/~karelian/drugnames.txt)
+
+# DB Schema
+
+ER diagram of project specific database: http://student.labranet.jamk.fi/~H9132/druq/schema.png
