@@ -100,6 +100,7 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
+The product will be available on Heroku. This means that a desktop version is available and if Heroku works on a mobile device then also a mobile version is available.
 Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
   * Työpöytäversio ?
