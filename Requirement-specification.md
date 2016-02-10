@@ -61,13 +61,10 @@ Sisällysluettelo ?
 ### Stakeholders 
 
 
-Stakeholders (esimerkkejä)
-
+Stakeholders
 * Project team (Eppu Heilimo, Risto Karjalainen, Lauri Korte, Antti Mäkelä, Santeri Taponen)
 * Instructors (Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka)
 * Client (Niilo Kuokkanen, Eila Rahunen)
-
-Tunnistetut asiakasprofiilit 
 
 ## Customer Profiles
 
