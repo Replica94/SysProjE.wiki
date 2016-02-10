@@ -60,30 +60,26 @@ The client specified the product as a game that could help students with medical
 ### Stakeholders 
 
 * Project team
-    * Eppu Heilimo
-    * Risto Karjalainen
-    * Lauri Korte
-    * Antti Mäkelä
-    * Santeri Taponen
+  * Eppu Heilimo
+  * Risto Karjalainen
+  * Lauri Korte
+  * Antti Mäkelä
+  * Santeri Taponen
 * Instructors
-    * Marko Rintamäki
-    * Matti Mieskolainen
-    * Paavo Nelimarkka
+  * Marko Rintamäki
+  * Matti Mieskolainen
+  * Paavo Nelimarkka
 * Client
-    * Niilo Kuokkanen
-    * Eila Rahunen
+  * Niilo Kuokkanen
+  * Eila Rahunen
 
 ## Customer Profiles
 
-Esimerkkejä! korvatkaa
-
-  * Customer 1, 
-  * Customer 2, 
-  * Customer 3, 
-  * Customer 4, 
-
-
-
+* School of Health and Social Studies
+  * 1st year students
+    *
+  * 2nd year students
+  * 3rd year students
 
 ## Stakeholder map
 
