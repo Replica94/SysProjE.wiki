@@ -12,16 +12,11 @@ Document version 0.1
 
 ### Material classification
 
-Public 
+Material is public
 
 ### Rights
 
 This document is owned by E-Team members: Eppu Heilimo, Antti Mäkelä, Lauri Korte, Santeri Taponen, Risto Karjalainen
-
-## Contents
-
-Sisällysluettelo ?
-
 
 ## Introduction
 
