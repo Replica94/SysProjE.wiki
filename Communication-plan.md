@@ -15,6 +15,7 @@ This document describes the communication plan for the project.
   2.	Instructors (Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka, Tuula Kotikoski)
   3.	Client (Niilo Kuokkanen, Eila Rahunen)
   4.	Outsiders
+
 This plan details the communication between these parties.
 
 #	Public communication channels
