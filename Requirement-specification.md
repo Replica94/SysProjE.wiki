@@ -27,7 +27,7 @@ Sisällysluettelo ?
 
   * This document's job 
      * This document provides the information of E-team's project's scope. 
-       Document contains information about what the client 
+       Document contains information about what the client wants.
       
   * Mihin se liittyy ? 
 
@@ -38,17 +38,16 @@ Sisällysluettelo ?
 
 ### Customer story
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+The client specified the product as a game that could help students with medical calculations and drug recognition
 
 ### Client
 
-  * Kuka on tilaaja, yhteistiedot ?
+  * Niilo Kuokkanen (Senior Lecturer, School of Health and Social Studies)
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Supplier
 
-  * Kuka on toimittaja, yhteistiedot ?
+  * E-Team (See below for the members of the team)
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Schedule
@@ -70,10 +69,10 @@ Stakeholders
 
 Esimerkkejä! korvatkaa
 
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
+  * Asiakas 1, 
+  * Asiakas 2, 
+  * Asiakas 3, 
+  * Asiakas 4, 
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
