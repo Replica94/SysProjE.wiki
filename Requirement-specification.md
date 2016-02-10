@@ -53,7 +53,7 @@ Sisällysluettelo ?
 
 ### Schedule
 
-  The schedule can be found 
+  The schedule can be found [here](https://github.com/Replica94/SysProjE/wiki/schedule).
 
 ## Stakeholders and customers 
 
