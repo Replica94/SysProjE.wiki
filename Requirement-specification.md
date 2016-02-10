@@ -77,7 +77,7 @@ The client specified the product as a game that could help students with medical
 
 ## Stakeholder map
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
+![](http://student.labranet.jamk.fi/~H8652/Projectcourse/Stakeholdermap.ucase.violet.html)
 
 ## General Customer Journey
 
