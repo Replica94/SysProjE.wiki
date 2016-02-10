@@ -77,7 +77,6 @@ The client specified the product as a game that could help students with medical
 
 * School of Health and Social Studies
   * 1st year students
-    *
   * 2nd year students
   * 3rd year students
 
