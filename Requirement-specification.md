@@ -70,7 +70,7 @@ The client specified the product as a game that could help students with medical
 
 ## Customer Profiles
 
-* School of Health and Social Studies
+* **School of Health and Social Studies**
   * 1st year students
     * new to school, does not know anything about drugs or healthcare in general
     * can learn some basic stuff with the product
