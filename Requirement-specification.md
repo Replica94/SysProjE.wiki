@@ -73,7 +73,7 @@ The client specified the product as a game that could help students with medical
 * **School of Health and Social Studies**
   * 1st year students
     * new to school, knows very little if anything about drugs or healthcare in general
-    * can learn some basic stuff with the product, for example basic medical calculations
+    * can learn some basic stuff with the product, for example basic medical calculations and drug recognition
   * 2nd year students
     * has some kind of knowledge about healthcare
     * can learn more advanced stuff with the product, medical calculations and drug recognition
@@ -81,6 +81,11 @@ The client specified the product as a game that could help students with medical
     * has higher knowledge about healthcare
     * can use the product to educate one even further
     * can train for exams
+  * 4th year student
+    * can continue educating one with this program, same as above
+
+* **Others**
+    This game might also provide some nice information and knowledge for those who would like to know more about healthcare and drug handling
 
 ## Stakeholder map
 
