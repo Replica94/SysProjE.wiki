@@ -145,11 +145,10 @@ The product will be working on Heroku. Should this be enough for it to work on e
 
 ## Features
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
+Here are the most important features of the program. These features are the ones described by the Client in the first meeting and from what we started to work on our program.
+  * [MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Feature 1
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
