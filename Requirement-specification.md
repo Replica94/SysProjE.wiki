@@ -108,10 +108,15 @@ The product will be available on Heroku. This means that a desktop version is av
 **Are there any different versions of the product?**
 
 The product will be working on Heroku. Should this be enough for it to work on every modern platform, there is no need for specific versions for different platforms. Heroku is designed to work on every device, one must only have internet connection and a browser which can run the application. 
-<!--* Työpöytäversio ?* Mobiiliversio ?* Kenttäversio -->
-ohjelmiston osa-alueita/lohkoja?
+
+<!--* Työpöytäversio ?* Mobiiliversio ?* Kenttäversio-->
+
+<!--ohjelmiston osa-alueita/lohkoja?-->
+**Other things of note in our program**
 
   * Hallintapaneeli ?
+  * Dashboard
+    * Dashboard will be simple, functional and pleasing to the eye. We try to make it as easy to use as possible.
   * Tietokanta-palvelut ?  Main database on Digital Ocean and a database on Heroku
   * Käyttöliittymät ?
   * Autentikointi ?
