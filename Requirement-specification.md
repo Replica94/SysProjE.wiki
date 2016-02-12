@@ -84,9 +84,6 @@ The client specified the product as a game that could help students with medical
   * 4th year student
     * can continue educating one with this program, same as above
 
-* **Others**
-  * This game might also provide some nice information and knowledge for those who would like to know more about healthcare and drug handling. Our intension
-
 ## Stakeholder map
 
 ![](http://student.labranet.jamk.fi/~H8652/Projectcourse/Stakeholdermap.png)
@@ -104,12 +101,13 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Service Domain areas
 
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
+**What kind of sub-regions does the program have?**
 
 The product will be available on Heroku. This means that a desktop version is available and if Heroku works on a mobile device then also a mobile version is available.
 
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+**Are there any different versions of the product?**
 
+The product will be working on Heroku. Should this be enough for it to work on every modern platform, there is no need for specific versions for different platforms. Heroku is designed to work on every device, one must only have internet connection and a browser which can run the application. 
   * Työpöytäversio ?
   * Mobiiliversio ?
   * Kenttäversio  
