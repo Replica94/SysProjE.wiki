@@ -68,7 +68,7 @@ The client specified the product as a game that could help students with medical
   * Niilo Kuokkanen
   * Eila Rahunen
 
-## Customer Profiles
+## Customer Profiles -Lauri
 
 * **School of Health and Social Studies**
   * 1st year students
@@ -99,7 +99,7 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
   *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
 
-## Service Domain areas
+## Service Domain areas -Lauri
 
 **What kind of sub-regions does the program have?**
 
@@ -143,7 +143,7 @@ The product will be working on Heroku. Should this be enough for it to work on e
 * Blue Print-kuva ?
 
 
-## Features
+## Features -Lauri
 
 Here are the most important features of the program. These features are the ones described by the Client in the first meeting and from what we started to work on our program.
   * [MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
