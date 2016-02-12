@@ -109,20 +109,18 @@ The product will be available on Heroku. This means that a desktop version is av
 
 The product will be working on Heroku. Should this be enough for it to work on every modern platform, there is no need for specific versions for different platforms. Heroku is designed to work on every device, one must only have internet connection and a browser which can run the application. 
 
-<!--* Työpöytäversio ?* Mobiiliversio ?* Kenttäversio-->
-
-<!--ohjelmiston osa-alueita/lohkoja?-->
 **Other things of note in our program**
 
-<!--* Hallintapaneeli ?-->
   * Dashboard
     * Dashboard will be simple, functional and pleasing to the eye. We try to make it as easy to use as possible.
-<!--* Tietokanta palvelut-->
   * Database
     * Main database will be stationed on Digital Ocean and a database on Heroku. This will make data easier to use for our project.
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+  * User interface
+    * Graphic user interface
+  * Authenticity
+    * Not sure what this means?
+  * Billing
+    * Program shall be free of charge for all students of the School of Health and Social Studies. Use outside this instance can be billable but this shall be agreed separately with the Client.
 
 ## Customer Journey Maps
 
