@@ -114,10 +114,12 @@ The product will be working on Heroku. Should this be enough for it to work on e
 <!--ohjelmiston osa-alueita/lohkoja?-->
 **Other things of note in our program**
 
-  * Hallintapaneeli ?
+<!--* Hallintapaneeli ?-->
   * Dashboard
     * Dashboard will be simple, functional and pleasing to the eye. We try to make it as easy to use as possible.
-  * Tietokanta-palvelut ?  Main database on Digital Ocean and a database on Heroku
+<!--* Tietokanta-palvelut ? -->
+  * Database
+    * Main database will be stationed on Digital Ocean and a database on Heroku. This will make data easier to use for our project.
   * Käyttöliittymät ?
   * Autentikointi ?
   * Laskutus ?
