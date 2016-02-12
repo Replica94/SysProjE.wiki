@@ -85,7 +85,7 @@ The client specified the product as a game that could help students with medical
     * can continue educating one with this program, same as above
 
 * **Others**
-  * This game might also provide some nice information and knowledge for those who would like to know more about healthcare and drug handling
+  * This game might also provide some nice information and knowledge for those who would like to know more about healthcare and drug handling. Our intension
 
 ## Stakeholder map
 
