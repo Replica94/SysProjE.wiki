@@ -248,6 +248,8 @@ Here are the most important features of the program. These features are the ones
 
 ### Usability
 
+
+
   * Mitä on otettava huomioon ?
   * Asiakkaan toiveet ?
   * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
