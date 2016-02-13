@@ -259,7 +259,7 @@ Here are the most important features of the program. These features are the ones
 
 ### Prototyypin esittely
 
-   * Linkit prototyyppi ympäristöön
+   [https://ninjamock.com/s/XL6KS](https://ninjamock.com/s/XL6KS)
    * Tarvittavat tiedot prototyypin tarkasteluun
 
 
