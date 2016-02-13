@@ -162,7 +162,7 @@ Here are the most important features of the program. These features are the ones
 ### Feature 2
 
   * Description
-    * **Drug calculations**; while this was not supposed to be the most important feature of the program, the Client insists that this will be on the program. Therefore this feature has become the 2nd important feature of the game. Drug calculations are very important for the students and they must be done right, otherwise there will be serious consequences.
+    * **Drug calculations**; while this was not supposed to be one of the most important features of the program, the Client insists that this will be on the program. Therefore this feature has become the 2nd important feature of the game. Drug calculations are very important for the students and they must be done right, otherwise there will be serious consequences.
   * Requirements
     * The database described before will be needed here as well. In addition some careful mathematics is required from us to work out the right answers. And these answers must be right, errors shall be forbidden.
   * UI view
