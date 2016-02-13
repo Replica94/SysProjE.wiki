@@ -150,17 +150,18 @@ Here are the most important features of the program. These features are the ones
 
 ### Feature 1
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Description
+  * Requirements
+  * UI view
+  * Note while testing
+  <!-- * Kuvaus* Ominaisuuteen liittyvät vaatimukset ?* UI-Näkymä ?* Testauksessa huomioitavaa -->
 
 ### Ominaisuus 2
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Description
+  * Requirements
+  * UI view
+  * Note while testing
 
 ### Ominaisuus 3
 
