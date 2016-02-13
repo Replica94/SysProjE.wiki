@@ -154,7 +154,7 @@ Here are the most important features of the program. These features are the ones
   * Requirements
   * UI view
   * Note while testing
-  <!-- * Kuvaus* Ominaisuuteen liittyvät vaatimukset ?* UI-Näkymä ?* Testauksessa huomioitavaa -->
+  <!-- Kuvaus Ominaisuuteen liittyvät vaatimukset UI-Näkymä Testauksessa huomioitavaa -->
 
 ### Ominaisuus 2
 
