@@ -70,7 +70,8 @@
 | 8.2. | 4 | documentation & planning |
 | 9.2. | 3 | documentation & planning|
 | 10.2. | 3 | documentation & planning |
-| **Hours total** | **36** |  |
+| 13.2. | 2 | requirement specifications |
+| **Hours total** | **38** |  |
 
 ## Antti Mäkelä
 
