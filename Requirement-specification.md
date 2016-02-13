@@ -145,13 +145,15 @@ The product will be working on Heroku. Should this be enough for it to work on e
 
 ## Features -Lauri
 
-Here are the most important features of the program. These features are the ones described by the Client in the first meeting and from what we started to work on our program.
+Here are the most important features of the program. These features are the ones described by the Client in the first meeting and from what we started to plan our own program.
   * [MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 ### Feature 1
 
   * Description
+    * **Drug recognition**; students need to be able to recognize a good few drugs in order to be graduated from the school. This is crucial, for wrong dosages can be disastrous.
   * Requirements
+    * We shall use fake labels on our drugs, but the effective substance
   * UI view
   * Note while testing
 
