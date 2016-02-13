@@ -1,9 +1,5 @@
-
-[Original source](https://drive.google.com/open?id=0B-hPgXTXfK9ENkJjRFFDa2N1NVU)
-
-[English version](contract-example-(english))
-
 Contract for the student team project
+
 #1 Contracting parties
 This project contract (later referred as Contract) is established between the School of Health and Social Studies (later Client) and the Institute of Information Technology (later IT) of JAMK. Each member of the project team (later Team) is personally responsible for fulfilling the obligations of the contract.
 #2 Contracting target
