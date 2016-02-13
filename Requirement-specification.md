@@ -257,13 +257,13 @@ Here are the most important features of the program. These features are the ones
 # User interface prototype
 
 
-### Prototyypin esittely
+### Prototype
 
   Product protptype on Ninjamock: [https://ninjamock.com/s/XL6KS](https://ninjamock.com/s/XL6KS)
    * Tarvittavat tiedot prototyypin tarkasteluun
 
 
-## Palvelun/ohjelmiston arkkitehtuuri
+## Service/software architecture
 
   * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
   * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
