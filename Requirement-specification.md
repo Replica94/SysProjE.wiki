@@ -153,9 +153,11 @@ Here are the most important features of the program. These features are the ones
   * Description
     * **Drug recognition**; students need to be able to recognize a good few drugs in order to be graduated from the school. This is crucial, for wrong dosages can be disastrous.
   * Requirements
-    * We shall use fake labels on our drugs, but the effective substance
+    * We shall use fake labels on our drugs, but the effective substances must be real and they must be right. Because of this we shall use specifically made database for our program, which contains all needed data.
   * UI view
+    * We shall show a fake labeled drug to the student who then needs to recognize this drug based on the effective substance written on the side of the box.
   * Note while testing
+    * The recognition of the effective substances must be right, there is no room for errors here.
 
 ### Feature 2
 
