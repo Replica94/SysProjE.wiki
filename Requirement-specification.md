@@ -213,15 +213,15 @@ Other features shall be added when this is deemed necessary. These two are most 
 
 | ID | Description | Type | Sector | Who's responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|GRE0001| Service has to work on mobile | Technical |  | P1 |
-|GRE0002| Service has to work on multiple web-browsers | Technical |   | P1 |
+|GRE0001| Service has to work on mobile | Technical |  | | P1 |
+|GRE0002| Service has to work on multiple web-browsers | Technical |  |  | P1 |
 |GRE0003|  |  |   |  |
 
 ## Functional Requirements
 
 | ID | Description | Type | Sector | Who's responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|FRE0001| User has to change password | Functional |  | P5 |
+|FRE0001| User has to change password | Functional |  | |P5 |
 |FRE0002|  |  |  |  |
 |FRE0003|  |  |  |  |
 
@@ -234,9 +234,9 @@ Other features shall be added when this is deemed necessary. These two are most 
 
 | ID | Description | Type | Sector | Who's responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|NFR0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|NFR0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|NFR0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|NFR0201|  |  |  |  |  |
+|NFR0202|  |  |   |  |  |
+|NFR0203|  |  |   |  |  |
 
   * P1 = Very important, P3 = Relevant, P5 = Trivial
 
