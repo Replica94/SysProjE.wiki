@@ -214,8 +214,8 @@ Here are the most important features of the program. These features are the ones
 | ID | Description | Type | Sector | Who's responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |RISK001| Heroku is down | Functional |  |  | P1 |
-|RISK002| Palvelun käytettävyys heikkenee kovan kuormituksen aikana | Toiminnnallinen |  | P5 |
-|RISK003| Heikon verkkoyhteyden vaikutus palvelun käyttöön | Toiminnnallinen | - | P3 |
+|RISK002|  |  |  |  | |
+|RISK003|  |  |  |  | |
 
   * P1 = Very important, P3 = Relevant, P5 = Trivial
 
@@ -225,17 +225,17 @@ Here are the most important features of the program. These features are the ones
 
 | ID | Description | Type | Sector | Who's responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|GRE0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|GRE0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
-|GRE0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
+|GRE0001| Service has to work on mobile | Technical |  | P1 |
+|GRE0002| Service has to work on multiple web-browsers | Technical |   | P1 |
+|GRE0003|  |  |   |  |
 
 ## Functional Requirements
 
 | ID | Description | Type | Sector | Who's responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|FRE0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|FRE0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|FRE0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|FRE0001| User has to change password | Functional |  | P5 |
+|FRE0002|  |  |  |  |
+|FRE0003|  |  |  |  |
 
   * P1 = Very important, P3 = Relevant, P5 = Trivial
 
@@ -253,8 +253,6 @@ Here are the most important features of the program. These features are the ones
   * P1 = Very important, P3 = Relevant, P5 = Trivial
 
 ### Usability
-
-
 
   * Mitä on otettava huomioon ?
   * Asiakkaan toiveet ?
