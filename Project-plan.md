@@ -30,11 +30,11 @@ luovutus, käyttöönotto, ylläpito, projektin aineiston taltiointi, arkistoint
 ## 1 Project and the end product
 
 This document illustrates E-team's system projects background, objectives, phasing, resources and organization.
-Phasing part includes a short description of all the phases.
+The phasing part includes a short description of all the phases.
 
 ## 1.1 Background and basis
 
-JAMK University of applied sciences, IT - institute information technology's course IIZP2010 system project. The course participants are divided to groups which will execute client's wishes as their own project. The client is Niilo Kuokkanen from School of health and social studies, JAMK University of applied sciences. 
+JAMK University of applied sciences, IT - institute information technology's course IIZP2010 system project. The course participants are divided into groups which will execute client's wishes as their own project. The client is Niilo Kuokkanen from School of health and social studies, JAMK University of applied sciences. 
 
 ## 1.2 Goals and tasks
 
@@ -42,9 +42,9 @@ The client Niilo Kuokkanen specified the product as a game which will educate nu
 
 ## 1.3 Project definition and tasks
 
-Features which will be excluded from project are injection drugs, Finnish translations, advanced art design, advanced sounds (The project team doesn't have any artists). The client specified that injection based drugs are excluded from the game. The game's language will be English because the school of health and social studies nursing courses have English speaking students. 
+Features which will be excluded from the project are injection drugs, Finnish translations, advanced art design, advanced sounds (The project team doesn't have any artists). The client specified that injection based drugs are excluded from the game. The game's language will be English because the school of health and social studies nursing courses have English speaking students. 
 
-The course lecturer Marko Rintamäki imposed that the game has to work in heroku and the execution programming language is PHP. These two specifications might affect the end product as PHP is not designed for interactive and graphical games. 
+The course lecturer Marko Rintamäki imposed that the game has to work in Heroku and the execution programming language is PHP. These two specifications might affect the end product as PHP is not designed for interactive and graphical games. 
 
 ## 1.4 Rights
 
@@ -60,7 +60,7 @@ The plan might contain software engineering terminology.
 
 ## 2.1 The organisation
 
-The project organization includes five students from software engineering sector. Group has a secretary and manager (chairman) and three team members. The manager and secretary are assigned indefinitely. If the group wishes they can be reassigned. 
+The project organization includes five students from software engineering sector.  The group has a secretary and manager (chairman) and three team members. The manager and secretary are assigned indefinitely. If the group wishes they can be reassigned. 
 
 The group members are:
 Eppu Heilimo - Manager
@@ -69,23 +69,19 @@ Antti Mäkelä
 Santeri Taponen
 Risto Karjalainen
 
-Executive team consist of Eppu Heilimo, Lauri Korte from E-Team and the instructors Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka and the client Niilo Kuokkanen. 
-
-Johtoryhmä
-
-”Johtoryhmän muodostavat siihen valitut projektiryhmän, ohjaajien ja toimeksiantajan edustajat. Johtoryhmän kokouksiin voidaan tarvittaessa kutsua myös muita henkilöitä, esim. asiantuntijoita. Johtoryhmän kokoonpano on esitelty projektisopimuksen liitteessä <X>.” 
-Tukiryhmä
-Tukiryhmän tehtävänä on antaa projektiryhmälle sisällöllistä opastusta tehtävän suorittamiseksi. Kappaleessa tulee esitellä projektin muut sidosryhmät (asiakas, ulkopuoliset konsultit, jne.) henkilötasolla. Asiakkaan mukana olevista henkilöistä tulee mainita ainakin nimi, yhteystiedot, toimenkuva sekä rooli projektissa.
+The management team consist of Eppu Heilimo, Lauri Korte from E-Team and the instructors Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka and the client Niilo Kuokkanen. Management meetings might include other people, for example, specialists or experts. The management team's duties are written on project contract [here](https://github.com/Replica94/SysProjE/wiki/project-contract).
 
 ## 2.2 Responsibilities and decision making process
 
-Tähän kirjataan kaikkien projektiorganisaatioon kuuluvien (esim. johtoryhmä, projektipäällikkö, sihteeri, ryhmä, ohjaajat) vastuut sekä päätöksentekoprosessi (esim. projektipäällikkö valmistelee ja esittää johtoryhmän päätettäväksi…).
+The responsibilities in E-team are divided to the team members. The team member who has been named to be responsible for a specific area will oversee that the task revolving the area will be completed. 
 
-
+E-Team is ultimately democratic organization thus decisions will be made by discussing the subject. The final word inside the team comes from the manager. Outside the E-Team the client and instructors have the power to change the groups decision. 
 
 # 3. Project schedule	
 
 ## 3.1 Partitioning and phasing
+
+
 
 Projektin osittamisella tarkoitetaan projektin jakamista selkeisiin osakokonaisuuksiin ja niitä vastaaviin toteutuskokonaisuuksiin (osaprojekteihin, vaiheisiin, tehtäväkokonaisuuksiin ja tehtäviin). Tutkimus- ja kehitysprojektien etenemiselle on tyypillistä lopputuloksen muodostuminen ja tavoitteen tarkentuminen vaihe vaiheelta. Projektin osituksen tulee perustua tähän lähtökohtaan (koskee myös IT-instituutin opiskelijaprojekteja). 
 Projektin elinkaari jaetaan erityyppisiin vaiheisiin. Kussakin vaiheessa tuotetaan määrätyt tuotteet, kuten selvitys, suunnitelmat, prototyyppi, laite jne. Kunkin vaiheen loppuun sovitaan arviointi, hyväksyntä tai katselmointi ennen seuraavaan vaiheeseen etenemistä.
