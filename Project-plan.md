@@ -4,8 +4,11 @@
 Contents of the plan
 
 1. Commission
-
-tausta ja lähtökohdat, tavoitteet ja tehtävät, rajaus ja liittymät, tulos
+ 1.1 Backgound and the basis
+ 1.2 Goals and tasks
+ 1.3 Project definition and tasks
+ 1.4 Rights
+ 1.5 Terms and expressions
 
 2. Project organisation
 
