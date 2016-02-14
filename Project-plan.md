@@ -38,30 +38,30 @@ Contents of the plan
      6.5 Project report
 
 
-## 1. Project and the end product
+# 1. Project and the end product
 
 This document illustrates E-team's system projects background, objectives, phasing, resources and organization.
 The phasing part includes a short description of all the phases.
 
-### 1.1 Background and basis
+## 1.1 Background and basis
 
 JAMK University of applied sciences, IT - institute information technology's course IIZP2010 system project. The course participants are divided into groups which will execute client's wishes as their own project. The client is Niilo Kuokkanen from School of health and social studies, JAMK University of applied sciences. 
 
-### 1.2 Goals and tasks
+## 1.2 Goals and tasks
 
 The client Niilo Kuokkanen specified the product as a game which will educate nursing students in medical calculations and in recognizing drugs and their effective agents. The vision of how the game looks like and works is [here](https://ninjamock.com/s/XL6KS). The main target group of the product is nursing students at the JAMK University of applied sciences.
 
-### 1.3 Project definition and tasks
+## 1.3 Project definition and tasks
 
 Features which will be excluded from the project are injection drugs, Finnish translations, advanced art design, advanced sounds (The project team doesn't have any artists). The client specified that injection based drugs are excluded from the game. The game's language will be English because the school of health and social studies nursing courses have English speaking students. 
 
 The course lecturer Marko Rintamäki imposed that the game has to work in Heroku and the execution programming language is PHP. These two specifications might affect the end product as PHP is not designed for interactive and graphical games. 
 
-### 1.4 Rights
+## 1.4 Rights
 
 The project contract is [here](https://github.com/Replica94/SysProjE/wiki/Project-contract). The rights are described in the contract.
 
-### 1.5 Terms and expressions
+## 1.5 Terms and expressions
 
 Tässä kappaleessa esitellään projektisuunnitelmassa esiintyvät määritelmät, termit ja lyhenteet. Esimerkiksi eri projekteissa saattaa sanoilla "tarkastus" ja "katselmointi" olla eri merkitys ja tämä voi aiheuttaa väärinkäsityksiä. Joskus saattaa olla paikallaan sopia eri nimityksiä ryhmän tarkastuksille (oma sisäinen, asiakkaan kanssa, opintojakson suuntaan). Lyhenteet kannattaa avata alkuperäiskielelle ja lisätä lyhyt kuvaus suomeksi. Esimerkiksi CASE = Computer aided software engineering, tietokoneavusteinen systeemityö.
 
@@ -69,7 +69,7 @@ The plan might contain software engineering terminology.
 
 # 2. Project organisation
 
-### 2.1 The organisation
+## 2.1 The organisation
 
 The project organization includes five students from software engineering sector.  The group has a secretary and manager (chairman) and three team members. The manager and secretary are assigned indefinitely. If the group wishes they can be reassigned. 
 
@@ -82,7 +82,7 @@ Risto Karjalainen
 
 The management team consists of Eppu Heilimo, Lauri Korte from E-Team and the instructors Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka and the client Niilo Kuokkanen. Management meetings might include other people, for example, specialists or experts. The management team's duties are written on project contract [here](https://github.com/Replica94/SysProjE/wiki/project-contract).
 
-### 2.2 Responsibilities and decision-making process
+## 2.2 Responsibilities and decision-making process
 
 The responsibilities in E-team are divided to the team members. The team member who has been named to be responsible for a specific area will oversee that the task revolving the area will be completed. 
 
@@ -90,7 +90,7 @@ E-Team is ultimately democratic organization thus decisions will be made by disc
 
 # 3. Project schedule	
 
-### 3.1 Partitioning and phasing
+## 3.1 Partitioning and phasing
 
 The project has four partitions. Documentation, design, execution, testing. 
 The project starts with design, documentation, and testing as the product has to be sketched and approved by the client.
@@ -127,11 +127,11 @@ Tässä kappaleessa luetellaan kaikki käytettävät menetelmät, työkalut ja s
 Opintojakso asettaa siis tietyt vaatimukset projektin seurantatyökaluille ja raportoinnille, jotka tulee ottaa huomioon. Opintojaksolla ei kuitenkaan pakoteta tiettyä tapaa käyttää työkaluja, joten niiden käytöstä on syytä tehdä suunnitelma tähän kohtaan.
 Projektin tiedon- ja versionhallinnan perusteet tulee selvittää, jotta kaikki projektin sidosryhmät tietävät dokumenttien uusimpien versioiden sijainnin. Projektisuunnitelmasta ja kaikista muistakin projektin keskeisistä dokumenteista tulee useita versioita, joihin pitää lisätä versiohistoria, jotta projektin kehityksen seuraaminen jälkikäteen on mahdollista. Mikäli jokin yksittäinen laite tai ohjelmisto nousee projektin toteutuksen kannalta kriittiseen asemaan, on tälle hyvä nimetä vastuuhenkilö, joka tuntee ko. laitteen tai ohjelmiston ryhmästä parhaiten. Ohessa on lista asioista, jotka kannattaa suunnitella ja dokumentoida: 
 
-### 4.1 Intermediate and end result acceptance
+## 4.1 Intermediate and end result acceptance
 
 Tähän kirjataan se hyväksymismenettely, mikä projektissa on sovittu.
 
-### 4.2 Change management
+## 4.2 Change management
 
 Kuvataan muutosten hallintaproseduuri projektinkäytäntöihin tai projektin tuloksiin liittyvien muutosten osalta. 
 
@@ -139,7 +139,7 @@ Kuvataan muutosten hallintaproseduuri projektinkäytäntöihin tai projektin tul
 
 Kirjataan minne dokumentit tallennetaan/arkistoidaan, miten ne jaetaan ja kuka on vastuussa eri dokumenteista.
 
-### 4.4 Risk management
+## 4.4 Risk management
 
 Listataan riskit, arvioidaan niiden vakavuus ja todennäköisyys ja koetetaan miettiä toimenpiteet kuinka vakavimmat/todennäköisimmät riskit voitaisiin ehkäistä jo ennalta. Lisäksi olisi hyvä olla suunnitelma kuinka toimitaan, jos riski toteutuu.
 
