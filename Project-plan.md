@@ -38,20 +38,20 @@ Contents of the plan
      6.5 Project report
 
 
-## 1 Project and the end product
+## 1. Project and the end product
 
 This document illustrates E-team's system projects background, objectives, phasing, resources and organization.
 The phasing part includes a short description of all the phases.
 
-## 1.1 Background and basis
+### 1.1 Background and basis
 
 JAMK University of applied sciences, IT - institute information technology's course IIZP2010 system project. The course participants are divided into groups which will execute client's wishes as their own project. The client is Niilo Kuokkanen from School of health and social studies, JAMK University of applied sciences. 
 
-## 1.2 Goals and tasks
+### 1.2 Goals and tasks
 
 The client Niilo Kuokkanen specified the product as a game which will educate nursing students in medical calculations and in recognizing drugs and their effective agents. The vision of how the game looks like and works is [here](https://ninjamock.com/s/XL6KS). The main target group of the product is nursing students at the JAMK University of applied sciences.
 
-## 1.3 Project definition and tasks
+### 1.3 Project definition and tasks
 
 Features which will be excluded from the project are injection drugs, Finnish translations, advanced art design, advanced sounds (The project team doesn't have any artists). The client specified that injection based drugs are excluded from the game. The game's language will be English because the school of health and social studies nursing courses have English speaking students. 
 
