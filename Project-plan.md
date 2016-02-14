@@ -6,13 +6,9 @@ Contents of the plan
 ### 1. Commission
 
      1.1 Background and the basis
-
      1.2 Goals and tasks
-
      1.3 Project definition and tasks
-
      1.4 Rights
-
      1.5 Terms and expressions
 
 ### 2. Project organisation
@@ -20,7 +16,7 @@ Contents of the plan
      2.2 Responsibilities and decision-making process
 
 ###3. Project stages and financial goals
-   3.1 Partitioning and phasing
+     3.1 Partitioning and phasing
 
 ###4. Quality assurance
      4.1 Intermediate and end result acceptance
