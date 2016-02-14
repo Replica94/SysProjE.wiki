@@ -3,7 +3,7 @@
   
 Contents of the plan
 
-1. Commission
+### 1. Commission
 
      1.1 Background and the basis
 
