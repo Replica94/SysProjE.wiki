@@ -20,8 +20,7 @@ Contents of the plan
      2.2 Responsibilities and decision-making process
 
 ###3. Project stages and financial goals
-     3.1 Partitioning and phasing
-     tehtäväkokonaisuudet, osittelu ja vaiheistus, välitulokset, aikataulut ja resurssissuunnitelmat, budjetti
+   3.1 Partitioning and phasing
 
 ###4. Quality assurance
      4.1 Intermediate and end result acceptance
