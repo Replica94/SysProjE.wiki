@@ -16,31 +16,31 @@ Contents of the plan
      1.5 Terms and expressions
 
 ### 2. Project organisation
-2.1 The organisation
-2.2 Responsibilities and decision-making process
+     2.1 The organisation
+     2.2 Responsibilities and decision-making process
 
-3. Project stages and financial goals
-3.1 Partitioning and phasing
-tehtäväkokonaisuudet, osittelu ja vaiheistus, välitulokset, aikataulut ja resurssissuunnitelmat, budjetti
+###3. Project stages and financial goals
+     3.1 Partitioning and phasing
+     tehtäväkokonaisuudet, osittelu ja vaiheistus, välitulokset, aikataulut ja resurssissuunnitelmat, budjetti
 
-4. Quality assurance
-4.1 Intermediate and end result acceptance
-4.2 Change management
-4.3 Documentation
-4.4 Risk management
-4.5 Review policy
-4.6 Plans that supplementthe project plan
-4.7 Plan review and schedule checks
-4.8 Project suspension criteria
+###4. Quality assurance
+     4.1 Intermediate and end result acceptance
+     4.2 Change management
+     4.3 Documentation
+     4.4 Risk management
+     4.5 Review policy
+     4.6 Plans that supplementthe project plan
+     4.7 Plan review and schedule checks
+     4.8 Project suspension criteria
 
-5. Communication and project monitoring
+###5. Communication and project monitoring
 
-6. Project ending
-6.1 Handover and deployment
-6.2 Project material recording, archiving and preservation
-6.3 Official conclusion
-6.4 Conclusion event
-6.5 Project report
+###6. Project ending
+     6.1 Handover and deployment
+     6.2 Project material recording, archiving and preservation
+     6.3 Official conclusion
+     6.4 Conclusion event
+     6.5 Project report
 
 
 ## 1 Project and the end product
