@@ -15,7 +15,7 @@ Contents of the plan
 
      1.5 Terms and expressions
 
-2. Project organisation
+### 2. Project organisation
 2.1 The organisation
 2.2 Responsibilities and decision-making process
 
