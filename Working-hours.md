@@ -117,4 +117,4 @@
 | 3.2. | 2 | documentation & planning |
 | 10.2. | 3 | documentation & planning |
 | 14.2. | 2 | requirement specifications |
-| **Hours total** | **30** |  |
+| **Hours total** | **29** |  |
