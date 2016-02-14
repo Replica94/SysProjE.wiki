@@ -4,11 +4,11 @@
 Contents of the plan
 
 1. Commission
-1.1 Background and the basis
-1.2 Goals and tasks
-1.3 Project definition and tasks
-1.4 Rights
-1.5 Terms and expressions
+.1 Background and the basis
+.2 Goals and tasks
+.3 Project definition and tasks
+.4 Rights
+.5 Terms and expressions
 
 2. Project organisation
 2.1 The organisation
