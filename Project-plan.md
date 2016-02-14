@@ -69,18 +69,29 @@ Antti Mäkelä
 Santeri Taponen
 Risto Karjalainen
 
-The management team consist of Eppu Heilimo, Lauri Korte from E-Team and the instructors Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka and the client Niilo Kuokkanen. Management meetings might include other people, for example, specialists or experts. The management team's duties are written on project contract [here](https://github.com/Replica94/SysProjE/wiki/project-contract).
+The management team consists of Eppu Heilimo, Lauri Korte from E-Team and the instructors Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka and the client Niilo Kuokkanen. Management meetings might include other people, for example, specialists or experts. The management team's duties are written on project contract [here](https://github.com/Replica94/SysProjE/wiki/project-contract).
 
-## 2.2 Responsibilities and decision making process
+## 2.2 Responsibilities and decision-making process
 
 The responsibilities in E-team are divided to the team members. The team member who has been named to be responsible for a specific area will oversee that the task revolving the area will be completed. 
 
-E-Team is ultimately democratic organization thus decisions will be made by discussing the subject. The final word inside the team comes from the manager. Outside the E-Team the client and instructors have the power to change the groups decision. 
+E-Team is ultimately democratic organization thus decisions will be made by discussing the subject. The final word inside the team comes from the manager. Outside the E-Team, the client and instructors have the power to change the group's decision. 
 
 # 3. Project schedule	
 
 ## 3.1 Partitioning and phasing
 
+The project has four partitions. Documentation, design, execution, testing. 
+The project starts with design, documentation, and testing as the product has to be sketched and approved by the client.
+After the client approves the design and the project contract has been signed, the execution part starts. After execution starts, all four partitions are ongoing indefinitely. 
+
+The project has been phased into 4 waypoints by the instructors from JAMK university of applied sciences. 
+Waypoint 0 ends on 21.01.2016 as the teams are assembled and they have set their project environments. 
+Waypoint 1 ends on 22.02.2016 as the project contract will be signed. 
+Waypoint 2 ends approximately on 11.04.2016 as the product moves to testing.
+Waypoint 3 ends 25.04.2016 as the product will be delivered to the client.
+
+E-Team also has made their own schedule and it can be found [here](https://github.com/Replica94/SysProjE/wiki/schedule).
 
 
 Projektin osittamisella tarkoitetaan projektin jakamista selkeisiin osakokonaisuuksiin ja niitä vastaaviin toteutuskokonaisuuksiin (osaprojekteihin, vaiheisiin, tehtäväkokonaisuuksiin ja tehtäviin). Tutkimus- ja kehitysprojektien etenemiselle on tyypillistä lopputuloksen muodostuminen ja tavoitteen tarkentuminen vaihe vaiheelta. Projektin osituksen tulee perustua tähän lähtökohtaan (koskee myös IT-instituutin opiskelijaprojekteja). 
