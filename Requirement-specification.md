@@ -170,19 +170,7 @@ Here are the most important features of the program. These features are the ones
   * Note while testing
     * Calculations must be right, errors shan't happen.
 
-### Feature 3
-
-  * Description
-  * Requirements
-  * UI view
-  * Note while testing
-
-### Feature 4
-
-  * Description
-  * Requirements
-  * UI view
-  * Note while testing
+Other features shall be added when this is deemed necessary. These two are most important described by the Client and the program should at least contain the one's showed above.
 
 ## Use cases
 
