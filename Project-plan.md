@@ -86,6 +86,8 @@ The management team consists of Eppu Heilimo, Lauri Korte from E-Team and the in
 
 The responsibilities in E-team are divided to the team members. The team member who has been named to be responsible for a specific area will oversee that the task revolving the area will be completed. 
 
+Assigned areas: Eppu Heilimo - Design, Santeri Taponen - Documentation, Antti Mäkelä - Programming, Risto Karjalainen - Databases. 
+
 E-Team is ultimately democratic organization thus decisions will be made by discussing the subject. The final word inside the team comes from the manager. Outside the E-Team, the client and instructors have the power to change the group's decision. 
 
 # 3. Project schedule	
