@@ -12,7 +12,7 @@ Document version 0.1
 
 ### Material classification
 
-Material is public
+All material produced during this course is public.
 
 ### Rights
 
