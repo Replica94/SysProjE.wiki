@@ -78,7 +78,7 @@ The client specified the product as a game that could help students with medical
 
 ## Stakeholder map
 
-![](http://student.labranet.jamk.fi/~H8652/Projectcourse/Stakeholdermap.png)
+![](http://student.labranet.jamk.fi/~H8652/Projectcourse/Stakeholdermap2.png)
 
 ## General Customer Journey
 
@@ -172,7 +172,7 @@ Other features shall be added when it is deemed necessary. These are the most im
 
 ### Tärkeimmät käyttötapaukset kuvana
 
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
+![](http://student.labranet.jamk.fi/~H8652/Projectcourse/Usecase.png)
 
 ### Käyttötapaus 1
 
