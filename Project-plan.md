@@ -74,11 +74,11 @@ The plan might contain software engineering terminology.
 The project organization includes five students from software engineering sector.  The group has a secretary and manager (chairman) and three team members. The manager and secretary are assigned indefinitely. If the group wishes they can be reassigned. 
 
 The group members are:
-*Eppu Heilimo (Manager),
-*Lauri Korte (Secretary),
-*Antti Mäkelä,
-*Santeri Taponen,
-*Risto Karjalainen
+* Eppu Heilimo (Manager),
+* Lauri Korte (Secretary),
+* Antti Mäkelä,
+* Santeri Taponen,
+* Risto Karjalainen
 
 The management team consists of Eppu Heilimo, Lauri Korte from E-Team and the instructors Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka and the client Niilo Kuokkanen. Management meetings might include other people, for example, specialists or experts. The management team's duties are written on the project contract [here](https://github.com/Replica94/SysProjE/wiki/project-contract).
 
