@@ -96,3 +96,25 @@ http://terveysportti.fi/
 # DB Schema
 
 ER diagram of project specific database: http://student.labranet.jamk.fi/~H9132/druq/schema.png
+
+# Mockup presentation 15/2/2016
+
+* klikkailee joka paikkaan (-> klikattavat objektit erottumaan selvästi + ehkä highlight?)
+* setting / graphics are great
+* might be repetitive
+* want interaction with patients
+  * speech bubbles (thanks for treatment, complain for long queues, etc)
+* inhalable medicine calculations are difficult
+* different settings/backgrounds -> children's ward, emergency ward, etc... (perhaps connected to difficulty?)
+* add female characters
+* practice mode (untimed, no rush)
+* what to do when a drug isn't available? -> alternative drugs?
+* phramacists vs nurses
+* difficulty names connected to level of students? (freshman, sophomore, etc)
+* choose the best package for the given prescription
+* hospital: drugs in a cup
+  * multiple drugs per patient, put them in a cup
+* triage (evaluation of severity of problem, priorization of patients)
+* get content from teachers
+* cooperation with medical students for content!
+* emphasis on drug recognition and dilution
