@@ -3,7 +3,7 @@
 [DA PIC](http://student.labranet.jamk.fi/~H9115/cdiagram.PNG)
 
 Account Database Helper
-  - Handles connection to the account database. Performs authentication and provides account information.
+  * Handles connection to the account database. Performs authentication and provides account information.
 
 Drug Database Helper
   - Abstracts queries to the database into more usable format.
