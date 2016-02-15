@@ -278,9 +278,9 @@ A new user registers their username and password which are then registered to a 
 ### Class Diagram
 
 ![](http://student.labranet.jamk.fi/~H9115/cdiagram.PNG)
-Account Database Helper
-  * Handles connection to the account database. Performs authentication and provides account information.
-
+* Account Database Helper
+  * Handles connection to the account database. 
+  * Performs authentication and provides account information.
 * Drug Database Helper
   * Abstracts queries to the database into more usable format.
 * Game User Interface
