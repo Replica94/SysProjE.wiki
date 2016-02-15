@@ -102,8 +102,8 @@ The product will be running on Heroku. Should this be enough for it to work on e
     * Main database will be stationed on Digital Ocean and then used on Heroku. This will make data easier to use for our project.
   * User interface
     * Graphic user interface
-  * Authenticity
-    * Not sure what this means?
+  * Authentication
+    * Users shall be authenticated in order for one to use this program.
   * Billing
     * Program shall be free of charge for all students of the School of Health and Social Studies. Use outside this instance can be billable but this shall be agreed separately with the Client.
 
@@ -154,6 +154,17 @@ Here are the most important features of the program. These features are the ones
     * The view may be the same as in the 1st feature, but it will take the student to calculation site, where one must figure out the right dosage for the character in the game.
   * Note while testing
     * Calculations must be right, errors shan't happen.
+
+### Feature 3
+
+  * Description
+    * **Side effects**; our program shall also include the side effects of the drugs, if this is possible with our database. Side effects are important; the wrong drug can be harmful for the wrong patient.
+  * Requirements
+    * The database must have the knowledge of the side effects for the drugs, otherwise this feature shan't be possible.
+  * UI view
+    * The view may be the same as in the 1st feature, but the student must recognize possible side effects of the drug.
+  * Note while testing
+    * The side effects must be correct, no room for errors.
 
 Other features shall be added when it is deemed necessary. These two are most important described by the Client and the program should at least contain the one's showed above.
 
