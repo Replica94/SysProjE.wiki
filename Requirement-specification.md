@@ -166,7 +166,7 @@ Here are the most important features of the program. These features are the ones
   * Note while testing
     * The side effects must be correct, no room for errors.
 
-Other features shall be added when it is deemed necessary. These two are most important described by the Client and the program should at least contain the one's showed above.
+Other features shall be added when it is deemed necessary. These are the most important described by the Client and the program should at least contain the one's showed above.
 
 ## Use cases
 
