@@ -4,8 +4,8 @@ Our (preliminary) Gantt-chart can be found below:
 
 [![](http://student.labranet.jamk.fi/~H8805/projekti/gantt.png)](http://student.labranet.jamk.fi/~H8805/projekti/gantter.png)
 
-
-Specific dates for various project milestones:
-
-* 15.2.2016 Mockup test
-* 22.2.2016 Project contract signing
+**Specific dates for various project milestones:**
+| Date | Milestones | Notes |
+|:----:|:----:|:----:|
+| 15.2. | Mockup test |  |
+| 22.2. | Project contract signing |  |
