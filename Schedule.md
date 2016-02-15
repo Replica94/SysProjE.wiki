@@ -3,3 +3,6 @@
 Our (preliminary) Gantt-chart can be found below:
 
 [![](http://student.labranet.jamk.fi/~H8805/projekti/gantt.png)](http://student.labranet.jamk.fi/~H8805/projekti/gantt.png)
+
+
+*15.2.2016 Mockup test
