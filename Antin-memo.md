@@ -1,7 +1,7 @@
 [One Page Teaser](http://student.labranet.jamk.fi/~H8805/projekti/teaser2.docx)
 
 [DA PIC](http://student.labranet.jamk.fi/~H9115/cdiagram.PNG)
-
+<!--
 Account Database Helper
   * Handles connection to the account database. Performs authentication and provides account information.
 
@@ -22,3 +22,4 @@ Account Management System
 
 Account User Interface
   - Sign In and Sign Up screens.
+-->
