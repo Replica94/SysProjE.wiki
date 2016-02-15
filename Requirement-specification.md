@@ -306,7 +306,7 @@ A new user registers their username and password which are then registered to a 
   * Miten ohjelmisto/palvelu tulee karkeasti toimimaan osana vanhaa totetutusta..
   * Miten olemassa oleva järjestelmä tulee karkeasti toimimaan
 
-![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
+![](http://student.labranet.jamk.fi/~H8652/Projectcourse/Deployment.png)
 
 
 ## Risk based testing plan
