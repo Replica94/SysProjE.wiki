@@ -277,7 +277,8 @@ Other features shall be added when it is deemed necessary. These are the most im
 
   * Ainoastaan karkea kuvaus tarpeen ?
 
-![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
+![](http://student.labranet.jamk.fi/~H9115/cdiagram.PNG)
+<!-- ![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png) -->
 
 ### Sequence Diagram
 
