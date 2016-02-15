@@ -15,8 +15,9 @@ Contents of the plan
      2.1 The organisation
      2.2 Responsibilities and decision-making process
 
-###3. Project stages and financial goals
+###3. Project schedule and resourcing
      3.1 Partitioning and phasing
+     3.2 Resourcing
 
 ###4. Quality assurance
      4.1 Intermediate and end result acceptance
@@ -88,7 +89,7 @@ Assigned areas: Eppu Heilimo - Design, Santeri Taponen - Documentation, Antti M�
 
 E-Team is ultimately democratic organization thus decisions will be made by discussing the subject. The final word inside the team comes from the manager. Outside the E-Team, the client and instructors have the power to change the group's decision. 
 
-# 3. Project schedule	
+# 3. Project schedule and resourcing
 
 ## 3.1 Partitioning and phasing
 
@@ -120,24 +121,33 @@ Lopetus p.k.vvvv – p.k.vvvv (X h)
 ”Lopettamisvaihe sisältää projektin päättämiseen liittyvät toimenpiteet. Vaiheen aikana projektiryhmä laatii projektin loppuraportin ja esityksen johtoryhmälle. Vaiheen aikana luovutetaan projektin tulos toimeksiantajalle, pidetään viimeinen johtoryhmän kokous viikolla X sekä puretaan projektin organisaatio.”
 Lopettamisvaiheen tuloksena on projektin loppuraportti.”
 
+## 3.2 Resourcing
+
+
 # 4. Quality assurance
 
-Tools used in the project: Heroku, CircleCI, Github, Notepad++, ninjamock
+Tools used in the project: 
+* Heroku - Platform for hosting the application
+* Github - Source code repository and project wiki
+* CircleCI - Continous integration and deployment between Github and Heroku 
+* Notepad++ - Text editor used for the programming
+* Ninjamock - Application framework mockup tool 
+* YUIDoc - Javascript documentation API
 
-Standards used in the project: JAMK university of applied sciences reporting standard in technical report.
-
-Projektissa sovellettavat työmenetelmät, välineet, ohjeet ja standardit
-Tässä kappaleessa luetellaan kaikki käytettävät menetelmät, työkalut ja standardit versionumeroineen. Usein toimeksiantajalla on jokin menetelmä, jota projektiryhmän olisi syytä noudattaa. Toimeksiantaja voi määrittää myös noudatettavat dokumenttien ulkoasustandardit. Muussa tapauksessa projektiryhmä räätälöi IT-instituutin tarjoamista mallipohjista itselleen soveltuvan ja toimeksiantajan hyväksymän mallin.
-Opintojakso asettaa siis tietyt vaatimukset projektin seurantatyökaluille ja raportoinnille, jotka tulee ottaa huomioon. Opintojaksolla ei kuitenkaan pakoteta tiettyä tapaa käyttää työkaluja, joten niiden käytöstä on syytä tehdä suunnitelma tähän kohtaan.
-Projektin tiedon- ja versionhallinnan perusteet tulee selvittää, jotta kaikki projektin sidosryhmät tietävät dokumenttien uusimpien versioiden sijainnin. Projektisuunnitelmasta ja kaikista muistakin projektin keskeisistä dokumenteista tulee useita versioita, joihin pitää lisätä versiohistoria, jotta projektin kehityksen seuraaminen jälkikäteen on mahdollista. Mikäli jokin yksittäinen laite tai ohjelmisto nousee projektin toteutuksen kannalta kriittiseen asemaan, on tälle hyvä nimetä vastuuhenkilö, joka tuntee ko. laitteen tai ohjelmiston ryhmästä parhaiten. Ohessa on lista asioista, jotka kannattaa suunnitella ja dokumentoida: 
+Standards used in the project:
+* JAMK university of applied sciences reporting standard in technical report.
 
 ## 4.1 Intermediate and end result acceptance
 
-Tähän kirjataan se hyväksymismenettely, mikä projektissa on sovittu.
+Mid-term review will be held on 17.02.2016. In the review the instructors and the client will check requirement specifications and project plan. If project plan and requirement specifications are not meeting the requirements they will be corrected before the signing of project contract on 22.02.2016.
+
+Final product will be accepted if the requirement specifications and contract contents are met. The final product will be handed over to the client on 25.04.2016. 
 
 ## 4.2 Change management
 
-Kuvataan muutosten hallintaproseduuri projektinkäytäntöihin tai projektin tuloksiin liittyvien muutosten osalta. 
+Possible changes in project plan will be discussed in the team. The changes have to be accepted by the client or/and the instructors. 
+
+Changes in requirement specifications from client will be reviewed and executed if possible. These changes will require a new contract. 
 
 ## 4.3 Documentation
 
@@ -149,6 +159,8 @@ Risks and their management are assessed [here](https://github.com/Replica94/SysP
 
 ## 4.5 Review policy
 
+|:----:|:----:|:-----:|:-----:|:-----:|
+|||||
 Luetellaan ja alustavasti aikataulutetaan projektin tuloskatselmukset laaditun toteutussuunnitelman pohjalta. Esitetään luettelomaisesti, mitä katselmuksia pidetään, alustava ajankohta, käsiteltävät asiat, osallistujat sekä käytännöt katselmointimateriaalin toimittamisesta (mitä, milloin, miten).
 
 ## 4.6 Plans that supplement the project plan
