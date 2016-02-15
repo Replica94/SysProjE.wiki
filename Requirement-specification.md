@@ -1,6 +1,6 @@
 # Requirement specification
 
-Document version 0.1
+Document version 0.2
 
 ### Material classification
 
