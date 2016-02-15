@@ -111,7 +111,7 @@
 	
 	- vastaavia pelejä on pelattu ennenkin
 	
-	- peli opettaa ja arvioi samalla
+	(- peli opettaa ja arvioi samalla)
 	
 	- esim. ibuprofeeni pakkauksen valinta reseptin mukaan
 	
