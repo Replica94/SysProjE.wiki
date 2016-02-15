@@ -159,8 +159,9 @@ Risks and their management are assessed [here](https://github.com/Replica94/SysP
 
 ## 4.5 Review policy
 
+| What| When | Who will be there | Other things of note | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-|Documentation review| 17.02.2016 | E-Team, instructors, client | Project plan and requirement specifications will be reviewed |
+| Documentation review | 17.02.2016 | E-Team, instructors, client |  Project plan and requirement specifications will be reviewed | |
 Luetellaan ja alustavasti aikataulutetaan projektin tuloskatselmukset laaditun toteutussuunnitelman pohjalta. Esitetään luettelomaisesti, mitä katselmuksia pidetään, alustava ajankohta, käsiteltävät asiat, osallistujat sekä käytännöt katselmointimateriaalin toimittamisesta (mitä, milloin, miten).
 
 ## 4.6 Plans that supplement the project plan
