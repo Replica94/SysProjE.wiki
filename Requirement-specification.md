@@ -277,9 +277,27 @@ A new user registers their username and password which are then registered to a 
 
 ### Class Diagram
 
-  * Ainoastaan karkea kuvaus tarpeen ?
-
 ![](http://student.labranet.jamk.fi/~H9115/cdiagram.PNG)
+Account Database Helper
+  * Handles connection to the account database. Performs authentication and provides account information.
+
+Drug Database Helper
+  - Abstracts queries to the database into more usable format.
+
+Game User Interface
+  - Displays the state of the game to the player
+
+Game
+ - State of the game. Hosts the drug gameplay.
+
+Session Manager
+ - Stores the data of current user authentication.
+
+Account Management System
+  - Provides facilities for user account management.
+
+Account User Interface
+  - Sign In and Sign Up screens.
 <!-- ![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png) -->
 
 ### Sequence Diagram
