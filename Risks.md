@@ -17,7 +17,7 @@
 |:----:|:----:|:----:|
 | V1 | Major problem | | 
 | V2 | Severe problem | | 
-| V3 | Medium problem | | 
+| V3 | Intermediate problem | | 
 | V4 | Minor problem | | 
 | V5 | Petty problem | | 
 
