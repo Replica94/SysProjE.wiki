@@ -88,7 +88,7 @@ http://terveysportti.fi/
 
 # Projektitapaaminen 1.2.2016
 
-- Kysy asiakkaalta käykö tekaistut kauppanimet (esim. Purana)
+~~- Kysy asiakkaalta käykö tekaistut kauppanimet (esim. Purana)~~ Päivitys 15.2.2016: kysytty, käy
 - Kysy asiakkaalta reseptissä olevista virheistä (esim. Ibuprofeenia määrätty 8000mg, eli lääkärillä tullut yksi nolla liikaa)
 
 [Drug names](http://karelian.ovh/~karelian/drugnames.txt)
