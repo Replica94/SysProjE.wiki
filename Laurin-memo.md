@@ -74,3 +74,51 @@
 			- batman.jamk.fi/~g2863/demo
 			
 		Narsulle kymysykset !!! 
+
+----------------------------------------------------------------------------
+     
+	Mockup-Esitys muistiinpanot 15.2.2016
+	-------------------------------------
+	
+	- tuntuu olevan visuaalisesti loistava
+	- toiminta näyttää olevan selvä
+	- oliko reseptin lukeminen hieman outoa
+	  - tähänkin löytyi lopulta ratkaisu
+	  
+	- peli voi tulla toistavaksi
+	  - pitää siis keksiä jotain lisää
+	  
+	- eri kategoriat lääkkeille
+	
+	- kommunikointi jonossa olevien hahmojen kanssa
+	  - esim. tervehdykset, kommentit, kyllästyminen
+	  - interaktiiviset hahmot
+	  
+	- vaikeusaste muuttaisi pelin toimintaa
+	
+	- pelissä on potentiaalia
+	- interaktiivisuutta peliin (day-night cycle)
+	
+	- practice mode; ei niinkään kiirettä, vaan opettelua
+	
+	- käyttäjätilien käyttö --> labranetin kanssa
+	
+	- tästä voisi aloittaa, mutta vaikeammat asiat olisivat myös saatavilla heti
+	
+	- eroavaisuudet farmaseutin ja lääkärin välillä, toiminnoissa on eroja
+	
+	- vaikeusaste kysymys?
+	
+	- vastaavia pelejä on pelattu ennenkin
+	
+	- peli opettaa ja arvioi samalla
+	
+	- esim. ibuprofeeni pakkauksen valinta reseptin mukaan
+	
+	- lääkekaapista voisi ottaa useita lääkkeitä kerralla ja antaa potilaalle
+	  - eri antotavat
+	  
+	- potilas kertoo mikä vaivaa ja annetaan sitä vastaavaa lääkettä
+	
+	- peli tullee kuitenkin suureksi osaksi naisille
+ 
