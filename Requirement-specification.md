@@ -178,7 +178,7 @@ Other features shall be added when it is deemed necessary. These are the most im
 
    * New user registration:  
 A new user registers their username and password which are then registered to a database. UI view:  
-![](http://student.labranet.jamk.fi/~H8652/Projectcourse/RegisterUser2.PNG)
+![](http://student.labranet.jamk.fi/~H8652/Projectcourse/RegisterUser3.PNG)
 
 ### Käyttötapaus 2
 
