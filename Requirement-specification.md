@@ -114,7 +114,7 @@ The product will be working on Heroku. Should this be enough for it to work on e
   * Dashboard
     * Dashboard will be simple, functional and pleasing to the eye. We try to make it as easy to use as possible.
   * Database
-    * Main database will be stationed on Digital Ocean and a database on Heroku. This will make data easier to use for our project.
+    * Main database will be stationed on Digital Ocean and then used on Heroku. This will make data easier to use for our project.
   * User interface
     * Graphic user interface
   * Authenticity
@@ -170,7 +170,7 @@ Here are the most important features of the program. These features are the ones
   * Note while testing
     * Calculations must be right, errors shan't happen.
 
-Other features shall be added when this is deemed necessary. These two are most important described by the Client and the program should at least contain the one's showed above.
+Other features shall be added when it is deemed necessary. These two are most important described by the Client and the program should at least contain the one's showed above.
 
 ## Use cases
 
