@@ -170,13 +170,14 @@ Other features shall be added when it is deemed necessary. These are the most im
 
 ## Use cases
 
-### Tärkeimmät käyttötapaukset kuvana
+
 
 ![](http://student.labranet.jamk.fi/~H8652/Projectcourse/Usecase.png)
 
-### Käyttötapaus 1
+### Use case 1
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * New user registration:  
+A new user registers their username and password which are then registered to a database. [UI view](http://student.labranet.jamk.fi/~H8652/Projectcourse/RegisterUser.PNG)
 
 ### Käyttötapaus 2
 
