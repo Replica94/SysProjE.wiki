@@ -101,13 +101,13 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Service Domain areas
 
-**What kind of sub-regions does the program have?**
+**Sub-regions of the program**
 
 The product will be available on Heroku. This means that a desktop version is available and if Heroku works on a mobile device then also a mobile version is available.
 
-**Are there any different versions of the product?**
+**Different versions of the program**
 
-The product will be working on Heroku. Should this be enough for it to work on every modern platform, there is no need for specific versions for different platforms. Heroku is designed to work on every device, one must only have internet connection and a browser which can run the application. 
+The product will be running on Heroku. Should this be enough for it to work on every modern platform, there is no need for specific versions for different platforms, for example mobile or PC. Heroku is designed to work on every device, one must only have internet connection and a browser which can run the application. 
 
 **Other things of note in our program**
 
