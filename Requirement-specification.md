@@ -253,9 +253,12 @@ A new user registers their username and password which are then registered to a 
 
 ## Service/software architecture
 
-  * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
-  * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
-  
+The software design will be carried to execution at the start of the development cycle, but a rough description of the most prevalent objectives follows:
+  - Intertwining of account management interface and the game logic in a coexistential manner.
+  - Representing the game state with a user interface, that is intuitive to all.
+  - Abstracting the input handling into a simple, cross device interface.
+  - Division and encapsulation of project segments into smaller independent chunks. Developing the application concurrently must be possible for the sake of the version control.
+  - Making everything easily maintainable and reusable.
 
 ![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
 
