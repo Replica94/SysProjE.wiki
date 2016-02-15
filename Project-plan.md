@@ -99,10 +99,10 @@ The project starts with design, documentation, and testing as the product has to
 After the client approves the design and the project contract has been signed, the execution part starts. As the execution starts, all four partitions are ongoing indefinitely. 
 
 The project has been phased into 4 waypoints by the instructors from JAMK university of applied sciences. 
-*Waypoint 0 ends on 21.01.2016 as the teams are assembled and they have set their project environments. 
-*Waypoint 1 ends on 22.02.2016 as the project contract will be signed. 
-*Waypoint 2 ends approximately on 11.04.2016 as the product moves into beta testing.
-*Waypoint 3 ends 25.04.2016 as the product will be delivered to the client.
+* Waypoint 0 ends on 21.01.2016 as the teams are assembled and they have set their project environments. 
+* Waypoint 1 ends on 22.02.2016 as the project contract will be signed. 
+* Waypoint 2 ends approximately on 11.04.2016 as the product moves into beta testing.
+* Waypoint 3 ends 25.04.2016 as the product will be delivered to the client.
 
 E-Team also has made their own schedule and it can be found [here](https://github.com/Replica94/SysProjE/wiki/schedule).
 
@@ -167,9 +167,9 @@ Oikeaoppiseen projektisuunnitelmaan kuuluu myös projektin keskeyttämiskriteeri
 
 # 5. Communications plan
 
-*Project's communication plan is [here](https://github.com/Replica94/SysProjE/wiki/communication-plan).
-*E-Team uses a room from JAMK university of applied sciences which is located in Dynamo. Room code D406.1.
-*E-Team convenes every monday 14.15-17.30 and Wednesday 12.15-14.30 at D406.1. 
+Project's communication plan is [here](https://github.com/Replica94/SysProjE/wiki/communication-plan).
+E-Team uses a room from JAMK university of applied sciences which is located in Dynamo. Room code D406.1.
+E-Team convenes every monday 14.15-17.30 and Wednesday 12.15-14.30 at D406.1. 
 
 # 6. Project conclusion
 
