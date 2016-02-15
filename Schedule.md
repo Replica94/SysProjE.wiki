@@ -8,3 +8,4 @@ Our (preliminary) Gantt-chart can be found below:
 Specific dates for various project milestones:
 
 * 15.2.2016 Mockup test
+* 22.2.2016 Project contract signing
