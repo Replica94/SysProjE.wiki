@@ -74,11 +74,11 @@ The plan might contain software engineering terminology.
 The project organization includes five students from software engineering sector.  The group has a secretary and manager (chairman) and three team members. The manager and secretary are assigned indefinitely. If the group wishes they can be reassigned. 
 
 The group members are:
-Eppu Heilimo (Manager),
-Lauri Korte (Secretary),
-Antti Mäkelä,
-Santeri Taponen,
-Risto Karjalainen
+*Eppu Heilimo (Manager),
+*Lauri Korte (Secretary),
+*Antti Mäkelä,
+*Santeri Taponen,
+*Risto Karjalainen
 
 The management team consists of Eppu Heilimo, Lauri Korte from E-Team and the instructors Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka and the client Niilo Kuokkanen. Management meetings might include other people, for example, specialists or experts. The management team's duties are written on the project contract [here](https://github.com/Replica94/SysProjE/wiki/project-contract).
 
@@ -96,13 +96,13 @@ E-Team is ultimately democratic organization thus decisions will be made by disc
 
 The project has four partitions. Documentation, design, execution, testing. 
 The project starts with design, documentation, and testing as the product has to be sketched and approved by the client.
-After the client approves the design and the project contract has been signed, the execution part starts. After execution starts, all four partitions are ongoing indefinitely. 
+After the client approves the design and the project contract has been signed, the execution part starts. As the execution starts, all four partitions are ongoing indefinitely. 
 
 The project has been phased into 4 waypoints by the instructors from JAMK university of applied sciences. 
-Waypoint 0 ends on 21.01.2016 as the teams are assembled and they have set their project environments. 
-Waypoint 1 ends on 22.02.2016 as the project contract will be signed. 
-Waypoint 2 ends approximately on 11.04.2016 as the product moves to testing.
-Waypoint 3 ends 25.04.2016 as the product will be delivered to the client.
+*Waypoint 0 ends on 21.01.2016 as the teams are assembled and they have set their project environments. 
+*Waypoint 1 ends on 22.02.2016 as the project contract will be signed. 
+*Waypoint 2 ends approximately on 11.04.2016 as the product moves into beta testing.
+*Waypoint 3 ends 25.04.2016 as the product will be delivered to the client.
 
 E-Team also has made their own schedule and it can be found [here](https://github.com/Replica94/SysProjE/wiki/schedule).
 
@@ -124,6 +124,10 @@ Lopettamisvaiheen tuloksena on projektin loppuraportti.”
 
 # 4. Quality assurance
 
+Tools used in the project: Heroku, CircleCI, Github, Notepad++, ninjamock
+
+Standards used in the project: JAMK university of applied sciences reporting standard in technical report.
+
 Projektissa sovellettavat työmenetelmät, välineet, ohjeet ja standardit
 Tässä kappaleessa luetellaan kaikki käytettävät menetelmät, työkalut ja standardit versionumeroineen. Usein toimeksiantajalla on jokin menetelmä, jota projektiryhmän olisi syytä noudattaa. Toimeksiantaja voi määrittää myös noudatettavat dokumenttien ulkoasustandardit. Muussa tapauksessa projektiryhmä räätälöi IT-instituutin tarjoamista mallipohjista itselleen soveltuvan ja toimeksiantajan hyväksymän mallin.
 Opintojakso asettaa siis tietyt vaatimukset projektin seurantatyökaluille ja raportoinnille, jotka tulee ottaa huomioon. Opintojaksolla ei kuitenkaan pakoteta tiettyä tapaa käyttää työkaluja, joten niiden käytöstä on syytä tehdä suunnitelma tähän kohtaan.
@@ -139,14 +143,11 @@ Kuvataan muutosten hallintaproseduuri projektinkäytäntöihin tai projektin tul
 
 ## 4.3 Documentation
 
-Kirjataan minne dokumentit tallennetaan/arkistoidaan, miten ne jaetaan ja kuka on vastuussa eri dokumenteista.
+The documentation will be on Github wiki under Replica94 user, repository SysProjE. The documentation is public. Santeri Taponen from E-Team is responsible for the wiki and the documentation. 
 
 ## 4.4 Risk management
 
-Listataan riskit, arvioidaan niiden vakavuus ja todennäköisyys ja koetetaan miettiä toimenpiteet kuinka vakavimmat/todennäköisimmät riskit voitaisiin ehkäistä jo ennalta. Lisäksi olisi hyvä olla suunnitelma kuinka toimitaan, jos riski toteutuu.
-
-Liitä seuraava osio tähän mukaan: [Riskienhallinta taulukko](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md)
-
+Risks and their management are assessed [here](https://github.com/Replica94/SysProjE/wiki/risks).
 
 ## 4.5 Review policy
 
@@ -166,7 +167,9 @@ Oikeaoppiseen projektisuunnitelmaan kuuluu myös projektin keskeyttämiskriteeri
 
 # 5. Communications plan
 
-Listaa projektissa sovitut työtilat ja viestintävälineet, palaverikäytäntö ja yhteydenpito, raportointi ja tiedotus.
+*Project's communication plan is [here](https://github.com/Replica94/SysProjE/wiki/communication-plan).
+*E-Team uses a room from JAMK university of applied sciences which is located in Dynamo. Room code D406.1.
+*E-Team convenes every monday 14.15-17.30 and Wednesday 12.15-14.30 at D406.1. 
 
 # 6. Project conclusion
 
