@@ -263,16 +263,9 @@ The software design will be carried to execution at the start of the development
 
    * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
 
-### Class proposal
+### Class Proposal Diagram
 
-  * Yleensä osa tarkempaa suunnittelua
-  * Voidaan viitata linkeillä...
-
-  * Tunnistetut luokkaehdokkaat
-
-![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
-
-### Class Diagram
+The following diagram does not necessarily represent the final class structure. However it may be a road-map for further class design. The classes in this diagram also may not present actual class, only an encapsulated portion of the software.
 
 ![](http://student.labranet.jamk.fi/~H9115/cdiagram.PNG)
 * Account Database Helper
