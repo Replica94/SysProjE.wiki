@@ -250,7 +250,7 @@ A new user registers their username and password which are then registered to a 
 ### Prototype
 
   Product prototype on Ninjamock: [https://ninjamock.com/s/XL6KS](https://ninjamock.com/s/XL6KS)
-   * Tarvittavat tiedot prototyypin tarkasteluun
+  
 
 
 ## Service/software architecture
@@ -302,10 +302,7 @@ A new user registers their username and password which are then registered to a 
 
 ### Deployment diagram
 
-  * Vaatimusmäärittelyssä tämä saattaa olla yksi hyödyllisimpiä UML-kuvauksia ?
-  * Miten ohjelmisto/palvelu tulee karkeasti toimimaan osana vanhaa totetutusta..
-  * Miten olemassa oleva järjestelmä tulee karkeasti toimimaan
-
+  
 ![](http://student.labranet.jamk.fi/~H8652/Projectcourse/Deployment.png)
 
 
