@@ -90,7 +90,7 @@ The client specified the product as a game that could help students with medical
 
 ## General Customer Journey
 
-Product protptype on Ninjamock: [https://ninjamock.com/s/XL6KS](https://ninjamock.com/s/XL6KS)
+Product prototype on Ninjamock: [https://ninjamock.com/s/XL6KS](https://ninjamock.com/s/XL6KS)
 
 ## Service Domain areas
 
@@ -244,7 +244,7 @@ Other features shall be added when it is deemed necessary. These two are most im
 
 ### Prototype
 
-  Product protptype on Ninjamock: [https://ninjamock.com/s/XL6KS](https://ninjamock.com/s/XL6KS)
+  Product prototype on Ninjamock: [https://ninjamock.com/s/XL6KS](https://ninjamock.com/s/XL6KS)
    * Tarvittavat tiedot prototyypin tarkasteluun
 
 
