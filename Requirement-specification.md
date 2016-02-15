@@ -240,9 +240,7 @@ A new user registers their username and password which are then registered to a 
 
 ### Usability
 
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
+  The product will be web-based to maximize usability on different platforms. The technologies used in implementation may have a detrimental effect on usability on mobile devices unless resources are specifically allocated to mobile version implementation.
 
 # User interface prototype
 
