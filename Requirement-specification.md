@@ -23,7 +23,7 @@ This document is owned by E-Team members: Eppu Heilimo, Antti Mäkelä, Lauri Ko
   * Oleellista lukijalle ?
   * This documentation may contain software engineering vocabulary. 
 
-### Customer story
+### Short product description
 
 The client specified the product as a game that could help students with medical calculations and drug recognition. The  game will be a browser based game and the client also wishes it to work on mobile and game language will be English. The game should be used as a means of studying medical calculations according to the client. Also people who prepare for entrance exams could use this game as a prepping tool. Both the calculations and recognition are very important but only recognizing the drug is not enough. Certain types of drugs, such as IVs, will be left out of the game and the client has sent a list of most used drugs.
 
