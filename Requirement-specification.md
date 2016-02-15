@@ -88,7 +88,7 @@ Product prototype on Ninjamock: [https://ninjamock.com/s/XL6KS](https://ninjamoc
 
 **Sub-regions of the program**
 
-The product will be available on Heroku. This means that a desktop version is available and if Heroku works on a mobile device then also a mobile version is available.
+The product will be available on Heroku. Both mobile and desktop versions are available.
 
 **Different versions of the program**
 
