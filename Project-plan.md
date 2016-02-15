@@ -153,9 +153,10 @@ Risks and their management are assessed [here](https://github.com/Replica94/SysP
 
 Luetellaan ja alustavasti aikataulutetaan projektin tuloskatselmukset laaditun toteutussuunnitelman pohjalta. Esitetään luettelomaisesti, mitä katselmuksia pidetään, alustava ajankohta, käsiteltävät asiat, osallistujat sekä käytännöt katselmointimateriaalin toimittamisesta (mitä, milloin, miten).
 
-## 4.6 Plans that supplementthe project plan
+## 4.6 Plans that supplement the project plan
 
-Tässä kohdassa mainitaan, mitä täydentäviä suunnitelmia on käytettävissä tai aiotaan projektin kuluessa laatia (esim. viestintä-, riskienhallinta-, testaus- ja käyttöönottosuunnitelma).
+Plans which supplement the project plan can be found on our [wiki](https://github.com/Replica94/SysProjE/wiki).  
+Other plans: risk management, communications, testing and time management plan.
 
 ##4.7 Plan review and schedule checks
 
@@ -163,7 +164,7 @@ Projektisuunnitelman avulla reagoidaan poikkeamiin ja ympäristömuutoksiin, jot
 
 ## 4.8 Project suspension criteria
 
-Oikeaoppiseen projektisuunnitelmaan kuuluu myös projektin keskeyttämiskriteerit. Näitä ei kuitenkaan opiskelijaprojekteissa käytetä, koska projekteissa käytetään tietty tuntimäärä tuloksen tekoon ja tulos luovutetaan sellaisena, kun se opintojakson päättyessä on. Projektiryhmä tekee kuitenkin jatkokehityssuunnitelman, josta mahdollinen uusi projekti jatkaa.
+As this is a school project there is no suspension criteria. The project will be handed over and it will be evaluated as such.
 
 # 5. Communications plan
 
