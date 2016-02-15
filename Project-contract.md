@@ -63,11 +63,16 @@ _____________________________
 Marko Rintamäki, Specialist
 
 **Project Team**
-_____________________________	_____________________________
-Eppu Heilimo, Manager		Lauri Korte, Secretary
+_____________________________	
+Eppu Heilimo, Manager
+_____________________________
+Lauri Korte, Secretary
 
-_____________________________	_____________________________
-Risto Karjalainen, Database Expert	Antti Mäkelä, Lead Programmer
+_____________________________	
+Risto Karjalainen, Database Expert
+
+_____________________________
+Antti Mäkelä, Lead Programmer
 
 _____________________________
 Santeri Taponen, Lead Documentator
