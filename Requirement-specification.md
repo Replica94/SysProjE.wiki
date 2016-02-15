@@ -254,11 +254,11 @@ A new user registers their username and password which are then registered to a 
 ## Service/software architecture
 
 The software design will be carried to execution at the start of the development cycle, but a rough description of the most prevalent objectives follows:
-  - Intertwining of account management interface and the game logic in a coexistential manner.
-  - Representing the game state with a user interface, that is intuitive to all.
-  - Abstracting the input handling into a simple, cross device interface.
-  - Division and encapsulation of project segments into smaller independent chunks. Developing the application concurrently must be possible for the sake of the version control.
-  - Making everything easily maintainable and reusable.
+  * Intertwining of account management interface and the game logic in a coexistential manner.
+  * Representing the game state with a user interface, that is intuitive to all.
+  * Abstracting the input handling into a simple, cross device interface.
+  * Division and encapsulation of project segments into smaller independent chunks. Developing the application concurrently must be possible for the sake of the version control.
+  * Making everything easily maintainable and reusable.
 
 
    * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
