@@ -21,7 +21,8 @@
 | 8.2. | 4 | documentation & planning |
 | 9.2. | 3 | documentation, planning & mockup |
 | 10.2. | 3 | documentation & planning |
-| **Hours total** | **37** |  |
+| 14.2. | 3 | Project plan & mockup |
+| **Hours total** | **40** |  |
 
 ## Risto Karjalainen
 
