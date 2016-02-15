@@ -260,12 +260,8 @@ The software design will be carried to execution at the start of the development
   - Division and encapsulation of project segments into smaller independent chunks. Developing the application concurrently must be possible for the sake of the version control.
   - Making everything easily maintainable and reusable.
 
-![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
 
    * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
-
-
-
 
 ### Class proposal
 
