@@ -180,9 +180,11 @@ Other features shall be added when it is deemed necessary. These are the most im
 A new user registers their username and password which are then registered to a database. UI view:  
 ![](http://student.labranet.jamk.fi/~H8652/Projectcourse/RegisterUser3.PNG)
 
-### Käyttötapaus 2
+### Use Case 2
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   - User playing the game
+     - User logins to their account
+     - User plays the game
 
 ### Use Case 3
   - Administrator removing a violating user
