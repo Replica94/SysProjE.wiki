@@ -35,7 +35,7 @@ Communication between the team and instructors is meant to give the instructors 
 
 #	Communication with the client
 
-Communication between the team and client is mainly done through meetings. Any questions to the client will be asked through the instructors.
+Communication between the team and client is mainly done through meetings. Most important of these meetings is the management group meeting. Any questions to the client will be asked through the instructors.
 
 #       Communication with outsiders
 
