@@ -13,7 +13,7 @@
 | [Communication plan](communication-plan) |Santeri | | | |
 | [Risks](risks)| Lauri| | | |
 | [Project contract](project-contract) |Lauri | | | |
-| [Requirement specification](requirement-specification) |Santeri &Lauri | | | |
+| [Requirement specification](requirement-specification) |Santeri & Lauri | | | |
 | [Technical documentation](technical-documentation) | | | | |
 | [User guide](installation-guide) | | | | |
 | [Checklist](checklist) | | | | |
