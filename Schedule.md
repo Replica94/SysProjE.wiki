@@ -8,5 +8,5 @@ Our (preliminary) **Gantt-chart** can be found below:
 
 | Date | Milestones | Notes |
 |:----:|:----:|:----:|
-| 15.2. | Mockup test |  |
+| 15.2. | Mockup test | Success |
 | 22.2. | Project contract signing |  |
