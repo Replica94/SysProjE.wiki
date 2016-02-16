@@ -184,9 +184,12 @@ A new user registers their username and password which are then registered to a 
 
    * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Käyttötapaus 3
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+### Use Case 3
+  - Administrator removing a violating user
+    - Administerial person logs into the administration panel
+    - Administerial person queries the list of users
+    - Administerial person selects the offending user account for further inspection
+    - Administerial person initiates and confirms the account deletion
 
 ### Käyttötapaus 4
 
