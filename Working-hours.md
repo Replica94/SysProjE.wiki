@@ -124,4 +124,5 @@
 | 10.2. | 3 | documentation & planning |
 | 14.2. | 2 | requirement specifications |
 | 15.2. | 4 | Mockup presentation & requirements specification |
-| **Hours total** | **33** |  |
+| 16.2. | 2 | Requirement specification |
+| **Hours total** | **35** |  |
