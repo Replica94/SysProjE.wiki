@@ -1,6 +1,6 @@
 # Memos
 
-Memos from interview 27.1.2016
+Memos of the team
 
 * [Risto](riston-memo)
 * [Lauri](laurin-memo)
