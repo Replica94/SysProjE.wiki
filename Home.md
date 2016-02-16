@@ -10,10 +10,10 @@
 | [Project team](project-team) |  | | | |
 | [Resources](project-schedule-and-resources) |  | | | |
 | [Project plan](project-plan) | Eppu | | | |
-| [Communication plan](communication-plan) | | | | |
-| [Risks](risks)| | | | |
-| [Project contract](project-contract) | | | | |
-| [Requirement specification](requirement-specification) | | | | |
+| [Communication plan](communication-plan) |Santeri | | | |
+| [Risks](risks)| Lauri| | | |
+| [Project contract](project-contract) |Lauri | | | |
+| [Requirement specification](requirement-specification) |Santeri &Lauri | | | |
 | [Technical documentation](technical-documentation) | | | | |
 | [User guide](installation-guide) | | | | |
 | [Checklist](checklist) | | | | |
