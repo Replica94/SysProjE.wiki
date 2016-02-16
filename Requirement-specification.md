@@ -1,6 +1,6 @@
 # Requirement specification
 
-Document version 0.2
+Document version 1.0
 
 ### Material classification
 
@@ -12,20 +12,12 @@ This document is owned by E-Team members: Eppu Heilimo, Antti Mäkelä, Lauri Ko
 
 ## Introduction
 
-  * Purpose of the document 
-     * This document provides the information of E-team's project's scope. 
-       Document contains information about what the client demands.
-      
-  * Mihin se liittyy ? 
-
-  * Tärkeätä tietää
-  * 
-  * Oleellista lukijalle ?
+  This document specifies the requirements for a medical calculations and recognition game. It also describes the most important features that will be included in the game. Some extra features may also be added that are not shown here.
   * This documentation may contain software engineering vocabulary. 
 
 ### Short product description
 
-The client specified the product as a game that could help students with medical calculations and drug recognition. The  game will be a browser based game and the client also wishes it to work on mobile and game language will be English. The game should be used as a means of studying medical calculations according to the client. Also people who prepare for entrance exams could use this game as a prepping tool. Both the calculations and recognition are very important but only recognizing the drug is not enough. Certain types of drugs, such as IVs, will be left out of the game and the client has sent a list of most used drugs.
+The client specified the product as a game that could help students with medical calculations and drug recognition. The  game will be a browser based game and the client also wishes it to work on mobile and game language will be English. The game should be used as a means of studying medical calculations according to the client. Also people who prepare for entrance exams could use this game as a prepping tool. As such this game will have multiple difficulties. Both the calculations and recognition are very important but only recognizing the medicine is not enough. Certain types of drugs, such as IVs, will be left out of the game and the client has sent a list of most used medicine. Information about the medicine will be compiled to a database.
 
 ### Client
 
@@ -58,7 +50,7 @@ The client specified the product as a game that could help students with medical
   * Paavo Nelimarkka
 * **Client**
   * Niilo Kuokkanen
-  * Eila Rahunen
+  
 
 ## Customer Profiles
 
@@ -109,30 +101,23 @@ The product will be running on Heroku. Should this be enough for it to work on e
 
 ## Customer Journey Maps
 
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
+  
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
+### A first year student registering a new account
 
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
+The user sees the new user registration screen after clicking register on the login screen. They will enter a username (has to be unique) and a password. The entered information will then be saved to a database.
 
-* lorem ipsum
-* Blue Print-kuva ?
 
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+### A registered user playing the game
 
-* lorem ipsum
-* Blue Print-kuva ?
+The user logs in to their account. Chooses the difficulty and starts a new game. After playing the game if they got a new highscore it will be saved to the database.
 
 
 ## Features
 
 Here are the most important features of the program. These features are the ones described by the Client in the first meeting and from what we started to plan our own program.
-  * [MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
-
+  
 ### Feature 1
 
   * Description
@@ -170,15 +155,14 @@ Other features shall be added when it is deemed necessary. These are the most im
 
 ## Use cases
 
-
-
 ![](http://student.labranet.jamk.fi/~H8652/Projectcourse/Usecase.png)
 
 ### Use case 1
 
    * New user registration:  
-A new user registers their username and password which are then registered to a database. UI view:  
-![](http://student.labranet.jamk.fi/~H8652/Projectcourse/RegisterUser3.PNG)
+     * User chooses a username (Unique)
+     * User chooses a password
+
 
 ### Use Case 2
 
@@ -193,32 +177,25 @@ A new user registers their username and password which are then registered to a 
     - Administerial person selects the offending user account for further inspection
     - Administerial person initiates and confirms the account deletion
 
-### Käyttötapaus 4
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
 ## Risks
-
-   * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
-   * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
 
 | ID | Description | Type | Sector | Who's responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Heroku is down | Functional |  |  | P1 |
-|RISK002|  |  |  |  | |
+|RISK001| Heroku is down | Functional |  | Heroku | P1 |
+|RISK002| Medicine database is down | Functional |  |  | P1 |
 |RISK003|  |  |  |  | |
 
   * P1 = Very important, P3 = Relevant, P5 = Trivial
 
 ## General Requirements
 
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
-
 | ID | Description | Type | Sector | Who's responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |GRE0001| Service has to work on mobile | Technical |  | | P1 |
 |GRE0002| Service has to work on multiple web-browsers | Technical |  |  | P1 |
 |GRE0003|  |  |   |  |
+
+  * P1 = Very important, P3 = Relevant, P5 = Trivial
 
 ## Functional Requirements
 
@@ -230,10 +207,7 @@ A new user registers their username and password which are then registered to a 
 
   * P1 = Very important, P3 = Relevant, P5 = Trivial
 
-
 ## Non-Functional Requirements
-
-  * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
 
 | ID | Description | Type | Sector | Who's responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -265,9 +239,6 @@ The software design will be carried to execution at the start of the development
   * Division and encapsulation of project segments into smaller independent chunks. Developing the application concurrently must be possible for the sake of the version control.
   * Making everything easily maintainable and reusable.
 
-
-   * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
-
 ### Class Proposal Diagram
 
 The following diagram does not necessarily represent the final class structure. However it may be a road-map for further class design. The classes in this diagram also may not present actual class, only an encapsulated portion of the software.
@@ -289,12 +260,6 @@ The following diagram does not necessarily represent the final class structure. 
 * Account User Interface
   * Sign In and Sign Up screens.
 
-### Sequence Diagram
-
-  * Sekvenssikuvalla on aika kätevä esittää muutakin
-
-![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
-
 ### Deployment diagram
 
   
@@ -303,43 +268,20 @@ The following diagram does not necessarily represent the final class structure. 
 
 ## Risk based testing plan
 
-### Tunnistetut riskit ja testikohtee
+### Known risks and test subjects
 
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
+  * Risks
+    * Medicine database goes down. 
+  * Requirements
+    * Product has to work on desktop and mobile and on multiple browsers -> Test the game on multiple devices and browsers.
 
 
 ##  Release plan and priorisation
 
-Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
-Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
+This is the rough order in which the various functionalities will be released
+  * Database (medicine database and user info database)
+  * UI
+  * Game Functionality
+   
 
 
-Toiminnallisuudet ja toteuttamisjärjestys
-
-  * Ominaisuus 1 - Maaliskuu 2019
-  * Ominaisuus 3 - Huhtikuu 2019
-  * Ominaisuus 5 - Toukokuu 2019
-  * Ominaisuus 2 - Syyskuu 2019
-  *     
-
-
-### Priorisation 
-
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
-## Standardid ja lähteet
-
-  * ISTQB
-  * IPMA
-  * etc..
-
-
-
-# Lähteet
-
-# Lähteitä
-
-  * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
