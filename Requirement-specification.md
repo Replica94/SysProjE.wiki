@@ -232,8 +232,8 @@ A new user registers their username and password which are then registered to a 
 
 | ID | Description | Type | Sector | Who's responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|NFR0201|  |  |  |  |  |
-|NFR0202|  |  |   |  |  |
+|NFR0201|  No passwords and other configuration will be hardocoded for security reasons; the project source code will be hosted in GitHub where it is on public display.  | Security |   | Antti Mäkelä | P2 |
+|NFR0202| The confidential user account information must be encrypted | Security |  | Antti Mäkelä | P2 |
 |NFR0203|  |  |   |  |  |
 
   * P1 = Very important, P3 = Relevant, P5 = Trivial
