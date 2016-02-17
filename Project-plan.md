@@ -25,7 +25,7 @@ Contents of the plan
      4.3 Documentation
      4.4 Risk management
      4.5 Review policy
-     4.6 Plans that supplementthe project plan
+     4.6 Plans that supplement the project plan
      4.7 Plan review and schedule checks
      4.8 Project suspension criteria
 
@@ -120,19 +120,19 @@ Tools used in the project:
 * YUIDoc - Javascript documentation API
 
 Standards used in the project:
-* JAMK university of applied sciences reporting standard in technical report.
+* JAMK university of applied sciences reporting standard in the technical report.
 
 ## 4.1 Intermediate and end result acceptance
 
-Mid-term review will be held on 17.02.2016. In the review the instructors and the client will check requirement specifications and project plan. If project plan and requirement specifications are not meeting the requirements they will be corrected before the signing of project contract on 22.02.2016.
+The mid-term review will be held on 17.02.2016. In the review, the instructors and the client will check requirement specifications and project plan. If project plan and requirement specifications are not meeting the requirements they will be corrected before the signing of project contract on 22.02.2016.
 
-Final product will be accepted if the requirement specifications and contract contents are met. The final product will be handed over to the client on 25.04.2016. 
+The final product will be accepted if the requirement specifications and contract contents are met. The final product will be handed over to the client on 25.04.2016. 
 
 ## 4.2 Change management
 
 Possible changes in project plan will be discussed in the team. The changes have to be accepted by the client or/and the instructors. 
 
-Changes in requirement specifications from client will be reviewed and executed if possible. These changes will require a new contract. 
+Changes in requirement specifications from the client will be reviewed and executed if possible. These changes will require a new contract. 
 
 ## 4.3 Documentation
 
@@ -148,7 +148,7 @@ Risks and their management are assessed [here](https://github.com/Replica94/SysP
 |:----:|:----:|:-----:|:-----:|:-----:|
 | Documentation review | 17.02.2016 | E-Team, instructors, client |  Project plan and requirement specifications will be reviewed | |
 | Project pre-review | 11.04.2016 | E-Team, instructors, client | Project is almost complete and will be previewed | |
-Luetellaan ja alustavasti aikataulutetaan projektin tuloskatselmukset laaditun toteutussuunnitelman pohjalta. Esitetään luettelomaisesti, mitä katselmuksia pidetään, alustava ajankohta, käsiteltävät asiat, osallistujat sekä käytännöt katselmointimateriaalin toimittamisesta (mitä, milloin, miten).
+| Final project review | 27.4.2016 | E-Team, instructors, client? | Project is complete and will be reviewed and graded | |
 
 ## 4.6 Plans that supplement the project plan
 
@@ -157,29 +157,33 @@ Other plans: risk management, communications, testing and time management plan.
 
 ##4.7 Plan review and schedule checks
 
-Projektisuunnitelman avulla reagoidaan poikkeamiin ja ympäristömuutoksiin, joten sitä päivitetään projektin aikana. Tähän kohtaan kirjataan ne ajankohdat, jolloin suunnitelman ajantasaisuus ainakin on tarkistettava.
+The project plan will be reviewed at least on review dates listed above (chapter 4.5).
 
 ## 4.8 Project suspension criteria
 
-As this is a school project there is no suspension criteria. The project will be handed over and it will be evaluated as such.
+If project group is incapable of continuing work the project might be suspended.  
+If project loses one to four of its members the fifth can complete the project alone.  
+If the project is suspended it will be handed over and it will be evaluated as such.
 
 # 5. Communications plan
 
 Project's communication plan is [here](https://github.com/Replica94/SysProjE/wiki/communication-plan).
 E-Team uses a room from JAMK university of applied sciences which is located in Dynamo. Room code D406.1.
-E-Team convenes every monday 14.15-17.30 and Wednesday 12.15-14.30 at D406.1. 
+E-Team convenes every Monday 14.15-17.30 and Wednesday 12.15-14.30 at D406.1. 
 
 # 6. Project conclusion
 
 ## 6.1 Handover and deployment
-Projektin lopputuote tulee myös dokumentoida järkevällä tasolla. Osana lopputuotetta saattaa olla asiakkaalle tarjottavaa käyttöönottokoulutusta ja mahdollisesti asennus- tai käyttöönotto­palvelua. Mikäli koulutuksen rooli projektin kannalta on huomattava (esimerkiksi ohjelmiston käyttäjät eivät ole olleet mukana projektissa ja eivät tiedä miten järjestelmä toimii) tulee projektisuunnitelmaan liittää suunnitelma asiakkaalle tarjottavasta koulutuksesta. Lisäksi jos on tarpeen, tulee projektisuunnitelmaan liittää myös asennussuunnitelma ja käyttöönottosuunnitelma.
+
+As the project will be handed over to the client, the client is responsible for distributing the product in the first place. E-Team has planned on creating a tutorial in the game and so it doesn't require any special training to use. The game will be behind one link on Heroku and there is no need for installation. The project includes a user guide and it will be done as the game is closing completion. The user guide can be found [here](https://github.com/Replica94/SysProjE/wiki/installation-guide).
 
 ## 6.2 Project material recording, archiving and preservation
 
-”Projektiryhmien dokumentaatiosta IT-instituutille jäävä osa tallennetaan Optimaan.” Toimeksiantajan tulee selkeästi määritellä, mitkä dokumentit voidaan jättää opiksi seuraaville projekteille. Tyypillisesti eri suunnitelmat ja loppuraportti ovat tällaisia dokumentteja. 
+The project groups documentation will be handed over to the IT - institute and it will be saved to Optima. The client can have the documentation as a template for learning in the future projects if they wish. The documentation will also be preserved on Github.
 
 ## 6.3 Official conclusion
 
+The official conclusion of the project is 27.04.2016, when the project will be reviewed and graded by the instructors.
 On tärkeää määritellä milloin, mihin tai miten projekti päättyy. Projektin päätös voi olla tietty päivämäärä, tietty tuotteen valmiusaste, tietty työtuntimäärä, tietty kulutettu rahasumma, kun asiakas ottaa tuotteen käyttöön, takuuaika on umpeutunut tai kun asiakas hyväksyy tuotteen.
 ”Projekti päättyy p.k.vvv, jolloin projektisopimuksen voimassaoloaika päättyy.”
 
