@@ -6,7 +6,7 @@ Our (preliminary) ***Gantt-chart*** can be found below:
 
 **Specific dates for various project milestones**
 
-| Date | Milestones | Location | Notes |
+| Date | Milestones | Location | Notes |`moi`
 |:----:|:----:|:----:|:----:|
 | 15.2. | Mockup test | D406.1 | Success |
 | 17.2. | Documentary preview | D331 |  |
