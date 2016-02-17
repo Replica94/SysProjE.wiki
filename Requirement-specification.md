@@ -21,7 +21,7 @@ The client specified the product as a game that could help students with medical
 
 ### Client
 Niilo Kuokkanen (Senior Lecturer, School of Health and Social Studies)  
-Email: niilo.kuokkanen(at)jamk.fi
+**Email:** niilo.kuokkanen(at)jamk.fi
 
 ### Supplier
 
