@@ -6,3 +6,5 @@ Memos of the team
 * [Lauri](laurin-memo)
 * [Eppu](Epun-memo)
 * [Antti](Antin-memo)
+
+Need to know more about *Markdown*? Check out [this link.](http://rmarkdown.rstudio.com/authoring_basics.html)
