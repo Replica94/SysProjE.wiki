@@ -4,7 +4,8 @@ Our (preliminary) ***Gantt-chart*** can be found below:
 
 [![](http://student.labranet.jamk.fi/~H8805/projekti/gantt.png)](http://student.labranet.jamk.fi/~H8805/projekti/gantter.png)
 
-**Specific dates for various project milestones**superscript^2^
+**Specific dates for various project milestones**s
+uperscript^2^
 
 | Date | Milestones | Location | Notes |
 |:----:|:----:|:----:|:----:|
