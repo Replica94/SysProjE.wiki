@@ -293,8 +293,12 @@ The following diagram does not necessarily represent the final class structure. 
 
 This is the rough order in which the various functionalities will be released
   * Database (medicine database and user info database)
-  * User interface
   * Game Functionality
+  * User interface
+
+### Roadmap
+
+![Roadmap](http://student.labranet.jamk.fi/~H8805/projekti/roadmap.png)
 
 ## Release schedule
   * Final product in late April.
