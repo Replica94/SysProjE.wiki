@@ -6,8 +6,8 @@ Our (preliminary) ***Gantt-chart*** can be found below:
 
 **Specific dates for various project milestones**
 
-| Date | Milestones | Notes |
-|:----:|:----:|:----:|
-| 15.2. | Mockup test | Success |
-| 17.2. | Documentary preview |  |
-| 22.2. | Project contract signing |  |
+| Date | Milestones | Location | Notes |
+|:----:|:----:|:----:|:----:|
+| 15.2. | Mockup test |  | Success |
+| 17.2. | Documentary preview |  |  |
+| 22.2. | Project contract signing |  |  |
