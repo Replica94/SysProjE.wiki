@@ -8,6 +8,6 @@ Our (preliminary) ***Gantt-chart*** can be found below:
 
 | Date | Milestones | Location | Notes |
 |:----:|:----:|:----:|:----:|
-| 15.2. | Mockup test |  | Success |
-| 17.2. | Documentary preview |  |  |
-| 22.2. | Project contract signing |  |  |
+| 15.2. | Mockup test | D406.1 | Success |
+| 17.2. | Documentary preview | D331 |  |
+| 22.2. | Project contract signing | TBC |  |
