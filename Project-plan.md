@@ -193,10 +193,10 @@ The project will be concluded on the date listed above in chapter 6.3. There wil
 
 The project report will be done before the last time the management team assembles.
 
-## References
-Installation guide https://github.com/Replica94/SysProjE/wiki/installation-guide
-Communication plan https://github.com/Replica94/SysProjE/wiki/communication-plan
-Github wiki https://github.com/Replica94/SysProjE/wiki
-Risk management https://github.com/Replica94/SysProjE/wiki/risks
-Schedule https://github.com/Replica94/SysProjE/wiki/schedule
-Project contract https://github.com/Replica94/SysProjE/wiki/project-contract
+## References  
+Installation guide https://github.com/Replica94/SysProjE/wiki/installation-guide  
+Communication plan https://github.com/Replica94/SysProjE/wiki/communication-plan  
+Github wiki https://github.com/Replica94/SysProjE/wiki  
+Risk management https://github.com/Replica94/SysProjE/wiki/risks  
+Schedule https://github.com/Replica94/SysProjE/wiki/schedule  
+Project contract https://github.com/Replica94/SysProjE/wiki/project-contract  
