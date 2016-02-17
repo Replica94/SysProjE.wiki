@@ -1,10 +1,4 @@
 
-Alkuperäinen löytyy täältä! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
-
-
-Tämä on wiki muotoinen viestintäsuunnitelman esimerkki..
-
-
 #	Introduction
 
 This document describes the communication plan for the project.
