@@ -4,7 +4,7 @@
 
 | What | Who's to blame | What else | Other things of note | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Schedule](schedule) |  | | | |
+| [Schedule](schedule) | Lauri | | | |
 | [Status](project-status) |  |   | | |
 | [Working hours](working-hours) | Lauri | | | |
 | [Project team](project-team) |  | | | |
