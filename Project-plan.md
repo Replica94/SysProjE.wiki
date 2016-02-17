@@ -108,6 +108,9 @@ E-Team also has made their own schedule and it can be found [here](https://githu
 
 ## 3.2 Resourcing
 
+The project's estimated cost would be 71 200 € if team members cost 50€ an hour. 
+Time resourcing and costs are estimated on our gantt diagram [here](http://student.labranet.jamk.fi/~H8805/projekti/gantter.png)
+
 
 # 4. Quality assurance
 
@@ -200,4 +203,5 @@ Communication plan https://github.com/Replica94/SysProjE/wiki/communication-plan
 Github wiki https://github.com/Replica94/SysProjE/wiki  
 Risk management https://github.com/Replica94/SysProjE/wiki/risks  
 Schedule https://github.com/Replica94/SysProjE/wiki/schedule  
-Project contract https://github.com/Replica94/SysProjE/wiki/project-contract  
+Project contract https://github.com/Replica94/SysProjE/wiki/project-contract   
+Gantt http://student.labranet.jamk.fi/~H8805/projekti/gantter.png
