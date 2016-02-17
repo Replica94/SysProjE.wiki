@@ -11,5 +11,3 @@ Our (preliminary) ***Gantt-chart*** can be found below:
 | 15.2. | Mockup test | D406.1 | Success :+1: |
 | 17.2. | Documentary preview :exclamation: | D331 |  |
 | 22.2. | Project contract signing | TBC |  |
-
-BOOM :bomb: :boom: 
