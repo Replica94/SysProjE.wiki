@@ -271,6 +271,7 @@ The following diagram does not necessarily represent the final class structure. 
 
   * Risks
     * Medicine database goes down. 
+    * Bot registration.
   * Requirements
     * Product has to work on desktop and mobile and on multiple browsers -> Test the game on multiple devices and browsers.
 
