@@ -12,4 +12,4 @@ Our (preliminary) ***Gantt-chart*** can be found below:
 | **17.2.** | 12:15 | D331 |  Documentary preview :exclamation: |  |
 | **22.2.** | 14:15 | D431 (TBC) | Project contract signing :exclamation: |  |
 
-The :cake: is a lie 
+:boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: :boar: 
