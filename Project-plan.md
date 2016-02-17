@@ -187,7 +187,7 @@ The official conclusion of the project is 27.04.2016, when the project will be r
 
 ## 6.4 Conclusion event
 
-The project will be concluded on the date listed above on chapter 6.3. There will be a seminar on week 16, 20-25.04.2016.
+The project will be concluded on the date listed above in chapter 6.3. There will be a seminar on week 16, 20-25.04.2016.
 
 ## 6.5 Project report
 
