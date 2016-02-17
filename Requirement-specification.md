@@ -20,9 +20,8 @@ This document is owned by E-Team members: Eppu Heilimo, Antti Mäkelä, Lauri Ko
 The client specified the product as a game that could help students with medical calculations and drug recognition. The  game will be a browser based game and the client also wishes it to work on mobile and game language will be English. The game should be used as a means of studying medical calculations according to the client. Also people who prepare for entrance exams could use this game as a prepping tool. As such this game will have multiple difficulties. Both the calculations and recognition are very important but only recognizing the medicine is not enough. Certain types of drugs, such as IVs, will be left out of the game and the client has sent a list of most used medicine. Information about the medicine will be compiled to a database.
 
 ### Client
-
- Niilo Kuokkanen (Senior Lecturer, School of Health and Social Studies)
- 
+Niilo Kuokkanen (Senior Lecturer, School of Health and Social Studies)
+Email: niilo.kuokkanen(at)jamk.fi
 
 ### Supplier
 
