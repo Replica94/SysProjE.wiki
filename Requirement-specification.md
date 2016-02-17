@@ -291,14 +291,14 @@ The following diagram does not necessarily represent the final class structure. 
 
 ##  Prioritization
 
-This is the rough order in which the various functionalities will be released
+This is the rough order in which the various functionalities will be released. Many of them shall be developed concurrently and their features depend on each other.
   * Database (medicine database and user info database)
   * Game Functionality
   * User interface
 
 ### Roadmap
 
-![Roadmap](http://student.labranet.jamk.fi/~H8805/projekti/roadmap.png)
+![Roadmap](http://student.labranet.jamk.fi/~H8805/projekti/roadmap.PNG)
 
 ## Release schedule
   * Final product in late April.
