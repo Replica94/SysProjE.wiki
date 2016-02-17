@@ -1,3 +1,5 @@
+The manager will lead the team when the need arises. If manager is not available secretary is second in charge.
+
 | RISK ID | Description | Severity | Who's to blame | Countermeasures |
 |:----|:----|:----|:----|:----|:----|
 | RIS01 | Secretary not available | V4 | | Appoint substitute |
