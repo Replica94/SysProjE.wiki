@@ -5,10 +5,9 @@ Our (preliminary) ***Gantt-chart*** can be found below:
 [![](http://student.labranet.jamk.fi/~H8805/projekti/gantt.png)](http://student.labranet.jamk.fi/~H8805/projekti/gantter.png)
 
 **Specific dates for various project milestones**
-superscript^2^
 
 | Date | Milestones | Location | Notes |
 |:----:|:----:|:----:|:----:|
 | 15.2. | Mockup test | D406.1 | Success |
-| 17.2. | Documentary preview | D331 |  |
+| 17.2. | Documentary preview :8ball:  | D331 |  |
 | 22.2. | Project contract signing | TBC |  |
