@@ -24,7 +24,8 @@
 | 14.2. | 3 | Project plan & mockup |
 | 15.2. | 1 | Project plan |
 | 15.2.  | 4 | Mockup presentation & requirements specification |
-| **Hours total** | **45** |  |
+| 17.2.  | 2 | Document preview |
+| **Hours total** | **47** |  |
 
 ## Risto Karjalainen
 
@@ -49,7 +50,8 @@
 | 10.2. | 3 | documentation & planning |
 | 11.2. | 1 | Programming (order-2 name generator) |
 | 15.2.  | 3 | Mockup presentation & requirements specification |
-| **Hours total** | **35** |  |
+| 17.2.  | 2 | Document preview |
+| **Hours total** | **37** |  |
 
 ## Lauri Korte
 
@@ -76,7 +78,8 @@
 | 10.2. | 3 | documentation & planning |
 | 13.2. | 2 | requirement specifications |
 | 15.2.  | 4 | Mockup presentation & requirements specification |
-| **Hours total** | **42** |  |
+| 17.2.  | 3 | Document preview & wiki modify |
+| **Hours total** | **45** |  |
 
 ## Antti Mäkelä
 
@@ -101,7 +104,8 @@
 | 9.2. | 3 | documentation, planning & drawing hats |
 | 10.2. | 3 | documentation & planning |
 | 15.2.  | 4 | Mockup presentation & requirements specification |
-| **Hours total** | **40** |  |
+| 17.2.  | 3 | Document preview & wiki modify |
+| **Hours total** | **43** |  |
 
 ## Santeri Taponen
 
@@ -125,4 +129,5 @@
 | 14.2. | 2 | requirement specifications |
 | 15.2. | 4 | Mockup presentation & requirements specification |
 | 16.2. | 2 | Requirement specification |
-| **Hours total** | **35** |  |
+| 17.2.  | 2 | Document preview |
+| **Hours total** | **37** |  |
