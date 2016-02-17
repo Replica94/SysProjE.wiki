@@ -7,4 +7,4 @@ Memos of the team
 * [Eppu](Epun-memo)
 * [Antti](Antin-memo)
 
-Need to know more about *Markdown*? Check out [this link.](http://rmarkdown.rstudio.com/authoring_basics.html)
+**Need to know more about *Markdown*? Check out [this link.](http://rmarkdown.rstudio.com/authoring_basics.html)**
