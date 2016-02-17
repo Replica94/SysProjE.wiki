@@ -3,8 +3,7 @@
 Our (preliminary) **Gantt-chart** can be found below:
 
 [![](http://student.labranet.jamk.fi/~H8805/projekti/gantt.png)](http://student.labranet.jamk.fi/~H8805/projekti/gantter.png)
-
-
+<p>
 **Specific dates for various project milestones:**
 
 | Date | Milestones | Notes |
