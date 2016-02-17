@@ -284,4 +284,4 @@ This is the rough order in which the various functionalities will be released
   * Game Functionality
 
 ## Release schedule
-  * 
+  * Final product in late April.
