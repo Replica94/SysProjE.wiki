@@ -184,15 +184,19 @@ The project groups documentation will be handed over to the IT - institute and i
 ## 6.3 Official conclusion
 
 The official conclusion of the project is 27.04.2016, when the project will be reviewed and graded by the instructors.
-On tärkeää määritellä milloin, mihin tai miten projekti päättyy. Projektin päätös voi olla tietty päivämäärä, tietty tuotteen valmiusaste, tietty työtuntimäärä, tietty kulutettu rahasumma, kun asiakas ottaa tuotteen käyttöön, takuuaika on umpeutunut tai kun asiakas hyväksyy tuotteen.
-”Projekti päättyy p.k.vvv, jolloin projektisopimuksen voimassaoloaika päättyy.”
 
 ## 6.4 Conclusion event
 
-Yleensä projektit päätetään yhteiseen päätösseminaariin. Tähän kirjataan osallistujat ja ajankohta. 
+The project will be concluded on the date listed above on chapter 6.3. There will be a seminar on week 16, 20-25.04.2016.
 
 ## 6.5 Project report
 
-Projektin loppuraportti laaditaan viimeiseen johtoryhmän kokoukseen mennessä.
-Liitteet
-Projektisuunnitelmaa täydentävät suunnitelmat esitetään liitteenä.
+The project report will be done before the last time the management team assembles.
+
+## References
+Installation guide https://github.com/Replica94/SysProjE/wiki/installation-guide
+Communication plan https://github.com/Replica94/SysProjE/wiki/communication-plan
+Github wiki https://github.com/Replica94/SysProjE/wiki
+Risk management https://github.com/Replica94/SysProjE/wiki/risks
+Schedule https://github.com/Replica94/SysProjE/wiki/schedule
+Project contract https://github.com/Replica94/SysProjE/wiki/project-contract
