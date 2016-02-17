@@ -22,7 +22,3 @@ The manager will lead the team when the need arises. If manager is not available
 | V3 | Intermediate problem | | 
 | V4 | Minor problem | | 
 | V5 | Petty problem | | 
-
-## Real life examples
-
-  * [Example 1](https://confluence.csc.fi/download/attachments/41157778/2014_04_08+Riskienhallintasuunnitelma+Oppijan+ehops.xls?version=1&modificationDate=1397471961223) (Excel)
