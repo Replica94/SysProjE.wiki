@@ -143,7 +143,7 @@ Changes in requirement specifications from the client will be reviewed and execu
 
 ## 4.3 Documentation
 
-The documentation will be on Github wiki under Replica94 user, repository SysProjE. The documentation is public. Santeri Taponen from E-Team is responsible for the wiki and the documentation. 
+The documentation will be on Github wiki under Replica94 user, repository SysProjE. The documentation is public. Santeri Taponen from E-Team is responsible for the wiki and the documentation. Lauri Korte shall act as the documential inspector on behalf of Santeri Taponen.
 
 ## 4.4 Risk management
 
