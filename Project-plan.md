@@ -118,6 +118,7 @@ Tools used in the project:
 * Notepad++ (version number - Build 10 jan 2015) - Text editor used for the programming
 * Ninjamock (version number - year 2016 version) - Application framework mockup tool 
 * YUIDoc (version number - 0.10.0) - Javascript documentation API
+* Gimp (version number - 2.0) - Graphics, drawing. 
 
 Standards used in the project:
 * JAMK university of applied sciences reporting standard in the technical report.
