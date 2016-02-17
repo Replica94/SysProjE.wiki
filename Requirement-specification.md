@@ -276,12 +276,12 @@ The following diagram does not necessarily represent the final class structure. 
     * Product has to work on desktop and mobile and on multiple browsers -> Test the game on multiple devices and browsers.
 
 
-##  Release plan and priorisation
+##  Prioritization
 
 This is the rough order in which the various functionalities will be released
   * Database (medicine database and user info database)
-  * UI
+  * User interface
   * Game Functionality
-   
 
-
+## Release schedule
+  * 
