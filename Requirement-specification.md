@@ -238,6 +238,19 @@ The software design will be carried to execution at the start of the development
   * Division and encapsulation of project segments into smaller independent chunks. Developing the application concurrently must be possible for the sake of the version control.
   * Making everything easily maintainable and reusable.
 
+## Technologies in use
+
+* JavaScript
+* HTML
+* CSS
+* PHP
+* Python 3
+* MySQL
+
+### Application Database Diagram
+
+![](http://student.labranet.jamk.fi/~H9132/druq/schema.png)
+
 ### Class Proposal Diagram
 
 The following diagram does not necessarily represent the final class structure. However it may be a road-map for further class design. The classes in this diagram also may not present actual class, only an encapsulated portion of the software.
