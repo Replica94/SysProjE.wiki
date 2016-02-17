@@ -112,12 +112,12 @@ E-Team also has made their own schedule and it can be found [here](https://githu
 # 4. Quality assurance
 
 Tools used in the project: 
-* Heroku - Platform for hosting the application
-* Github - Source code repository and project wiki
-* CircleCI - Continous integration and deployment between Github and Heroku 
-* Notepad++ - Text editor used for the programming
-* Ninjamock - Application framework mockup tool 
-* YUIDoc - Javascript documentation API
+* Heroku (version number - year 2016 version) - Platform for hosting the application
+* Github (version number - year 2016 version) - Source code repository and project wiki
+* CircleCI (version number - year 2016 version) - Continous integration and deployment between Github and Heroku 
+* Notepad++ (version number - Build 10 jan 2015) - Text editor used for the programming
+* Ninjamock (version number - year 2016 version) - Application framework mockup tool 
+* YUIDoc (version number - 0.10.0) - Javascript documentation API
 
 Standards used in the project:
 * JAMK university of applied sciences reporting standard in the technical report.
