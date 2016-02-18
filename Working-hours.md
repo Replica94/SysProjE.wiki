@@ -104,7 +104,7 @@
 | 9.2. | 3 | documentation, planning & drawing hats |
 | 10.2. | 3 | documentation & planning |
 | 15.2.  | 4 | Mockup presentation & requirements specification |
-| 17.2.  | 3 | Document preview & wiki modify |
+| 17.2.  | 3 | Document preview & spiritual support |
 | **Hours total** | **43** |  |
 
 ## Santeri Taponen
