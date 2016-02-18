@@ -24,8 +24,9 @@
 | 14.2. | 3 | Project plan & mockup |
 | 15.2. | 1 | Project plan |
 | 15.2.  | 4 | Mockup presentation & requirements specification |
+| 17.2. | 1 | Project plan |
 | 17.2.  | 2 | Document preview |
-| **Hours total** | **47** |  |
+| **Hours total** | **48** |  |
 
 ## Risto Karjalainen
 
