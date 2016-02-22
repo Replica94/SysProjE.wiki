@@ -53,7 +53,7 @@
 | 15.2.  | 3 | Mockup presentation & requirements specification |
 | 17.2.  | 2 | Document preview |
 | 22.2. | 2 | Database review and rough diagram |
-| **Hours total** | **37** |  |
+| **Hours total** | **39** |  |
 
 ## Lauri Korte
 
