@@ -298,7 +298,7 @@ This is the rough order in which the various functionalities will be released. M
 
 ### Roadmap
 
-[![Roadmap](http://student.labranet.jamk.fi/~H8805/projekti/roadmap1.PNG)](http://student.labranet.jamk.fi/~H8805/projekti/roadmap1.PNG)
+[![Roadmap](http://student.labranet.jamk.fi/~H8805/projekti/roadmap.PNG)](http://student.labranet.jamk.fi/~H8805/projekti/roadmap.PNG)
 
 ## Release schedule
   * Final product in late April.
