@@ -93,10 +93,6 @@ http://terveysportti.fi/
 
 [Drug names](http://karelian.ovh/~karelian/drugnames.txt)
 
-# DB Schema
-
-ER diagram of project specific database: http://student.labranet.jamk.fi/~H9132/druq/schema.png
-
 # Mockup presentation 15/2/2016
 
 * klikkailee joka paikkaan (-> klikattavat objektit erottumaan selvästi + ehkä highlight?)
@@ -118,3 +114,13 @@ ER diagram of project specific database: http://student.labranet.jamk.fi/~H9132/
 * get content from teachers
 * cooperation with medical students for content!
 * emphasis on drug recognition and dilution
+
+
+# DB Schema
+
+ER diagram of project specific database: http://student.labranet.jamk.fi/~H9132/druq/schema.png
+
+Medical DB relationships: http://karelian.ovh/~karelian/druq/druq.png
+
+Medical DB tables: http://karelian.ovh/~karelian/druq/druq-tables.png
+
