@@ -81,7 +81,8 @@
 | 13.2. | 2 | requirement specifications |
 | 15.2.  | 4 | Mockup presentation & requirements specification |
 | 17.2.  | 3 | Document preview & wiki modify |
-| **Hours total** | **45** |  |
+| 22.2. | 1 | Document finalization |
+| **Hours total** | **46** |  |
 
 ## Antti Mäkelä
 
