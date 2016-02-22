@@ -9,9 +9,10 @@ The manager will lead the team when the need arises. If manager is not available
 | RIS05 | School is on fire | V4 | | Do something productive |
 | RIS06 | "Narsuman" is absent | V3 | | Figure it out yourself |
 | RIS07 | Team member AWOL | V3 | | Try to survive without them |
-| RIS08 |  |  | |  |
-| RIS09 |  |  | |  |
-| RIS10 | Catastrophic data loss | V1 | Service provider | Most of the data in the cloud |
+| RIS08 | Heroku is down | V1 | |  |
+| RIS09 | Medicine database is down | V1 | |  |
+| RIS10 | Github is down | V1 | | Have code available offline as well |
+| RIS11 | Catastrophic data loss | V1 | Service provider | Most of the data in the cloud |
 
 *AWOL = Absent Without Official Leave
 
