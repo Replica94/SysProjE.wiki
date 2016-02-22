@@ -12,4 +12,4 @@ Our (preliminary) ***Gantt-chart*** can be found below:
 | **17.2.** | 12:15 | D331 |  Documentary preview :grey_exclamation: | Changes shall be made on Monday |
 | **22.2.** | 14:15 | D332B | Project contract signing :grey_exclamation: | Success :+1: | 
 | **29.2.-6.3.** | - | TBA | No project work | Project team shan't assemble | 
-| **7.3.** | 12:15 | D406.1 | The real work starts | Time to do something useful | 
+| **7.3.** | 12:15 | D406.1 | The real work starts :exclamation: | Time to do something useful | 
