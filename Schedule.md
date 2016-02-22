@@ -11,4 +11,4 @@ Our (preliminary) ***Gantt-chart*** can be found below:
 | **15.2.** | 14:45 | D406.1 | Mockup test | Success :+1: | 
 | **17.2.** | 12:15 | D331 |  Documentary preview :grey_exclamation: | Changes shall be made on Monday |
 | **22.2.** | 14:15 | D332B | Project contract signing :exclamation: | Bring a pen :pencil2: | 
-| **29.2.-6.3.** | 168h | TBA | No assigned project work |  | 
+| **29.2.-6.3.** | - | TBA | No assigned project work |  | 
