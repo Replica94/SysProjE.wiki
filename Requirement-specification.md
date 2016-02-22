@@ -176,15 +176,7 @@ Other features shall be added when it is deemed necessary. These are the most im
     - Administerial person selects the offending user account for further inspection
     - Administerial person initiates and confirms the account deletion
 
-## Risks
 
-| ID | Description | Type | Sector | Who's responsible | Priority | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Heroku is down | Functional |  | Heroku | P1 |
-|RISK002| Medicine database is down | Functional |  |  | P1 |
-|RISK003|  |  |  |  | |
-
-  * P1 = Very important, P3 = Relevant, P5 = Trivial
 
 ## General Requirements
 
