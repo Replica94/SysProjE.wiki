@@ -1,4 +1,4 @@
-The manager will lead the team when the need arises. If manager is not available secretary is second in charge. The following table lists risks related to both the team and to the product
+The manager will lead the team when the need arises. If manager is not available secretary is second in charge. The following table lists risks related to both the team and to the product.
 
 | RISK ID | Description | Severity | Who's to blame | Countermeasures |
 |:----|:----|:----|:----|:----|:----|
