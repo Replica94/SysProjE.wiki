@@ -120,7 +120,7 @@ http://terveysportti.fi/
 
 ER diagram of project specific database: http://student.labranet.jamk.fi/~H9132/druq/schema.png
 
-Medical DB relationships: http://karelian.ovh/~karelian/druq/druq.png
+Medical DB relationships: http://student.labranet.jamk.fi/~H9132/druq/druq.png
 
-Medical DB tables: http://karelian.ovh/~karelian/druq/druq-tables.png
+Medical DB tables: http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png
 
