@@ -127,7 +127,7 @@ Medical DB tables: http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png
 
 # Program structure and style guidelines
 
-* Follow Basic Code Standard and Coding Style Guide in [PHP Standards Recommendations](http://www.php-fig.org/psr/) 
+* PHP code: Follow Basic Code Standard and Coding Style Guide in [PHP Standards Recommendations](http://www.php-fig.org/psr/) 
 
 ## Directory structure
 
