@@ -16,7 +16,7 @@
 | [Requirement specification](requirement-specification) | Santeri & Lauri | | | |
 | [Technical documentation](technical-documentation) | | | | |
 | [User guide](installation-guide) | | | | |
-| [Checklist](checklist) | | | | |
+<!--| [Checklist](checklist) | | | | |-->
 | [Memos](memos) | | | | |
 
 
