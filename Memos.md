@@ -1,5 +1,6 @@
 # Memos
 
+![](S:\public_html\projekti\hianokuva)
 Memos of the team
 
 * [Risto](riston-memo)
