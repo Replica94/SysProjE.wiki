@@ -54,8 +54,8 @@
 | 15.2.  | 3 | Mockup presentation & requirements specification |
 | 17.2.  | 2 | Document preview |
 | 22.2. | 2 | Database review and rough diagram |
-| 22.2. | 4 | Contract signing & polish |
-| **Hours total** | **43** |  |
+| 22.2. | 3 | Contract signing & polish |
+| **Hours total** | **42** |  |
 
 ## Lauri Korte
 
