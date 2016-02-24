@@ -13,4 +13,4 @@ Our ***Gantt-chart*** can be found below
 | **22.2.** | 14:15 | D332B | Project contract signing :grey_exclamation: | Success :+1: | 
 | **29.2.-6.3.** | **-** | **-** | **No project work** | **Project team shan't assemble** | 
 | **14.3.** | 12:15 | TBA | Notice of the Management Team meeting :exclamation: | Send notice :exclamation: |
-| **21.3.** | 12:15 | TBA | Management Team meeting :exclamation: |  | 
+| **21.3.** | 12:15 | TBA | Management Team meeting :exclamation: | :coffee: | 
