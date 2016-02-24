@@ -27,7 +27,8 @@
 | 17.2. | 1 | Project plan |
 | 17.2.  | 2 | Document preview |
 | 22.2. | 4 | Contract signing & polish |
-| **Hours total** | **52** |  |
+| 24.2. | 2 | Planning |
+| **Hours total** | **54** |  |
 
 ## Risto Karjalainen
 
@@ -55,7 +56,8 @@
 | 17.2.  | 2 | Document preview |
 | 22.2. | 2 | Database review and rough diagram |
 | 22.2. | 3 | Contract signing & polish |
-| **Hours total** | **42** |  |
+| 24.2. | 2 | Planning |
+| **Hours total** | **44** |  |
 
 ## Lauri Korte
 
@@ -85,7 +87,8 @@
 | 17.2.  | 3 | Document preview & wiki modify |
 | 22.2. | 1 | Document finalization |
 | 22.2. | 4 | Contract signing & polish |
-| **Hours total** | **50** |  |
+| 24.2. | 2 | Planning |
+| **Hours total** | **52** |  |
 
 ## Antti Mäkelä
 
@@ -112,7 +115,8 @@
 | 15.2.  | 4 | Mockup presentation & requirements specification |
 | 17.2.  | 3 | Document preview & spiritual support |
 | 22.2. | 4 | Contract signing & polish |
-| **Hours total** | **47** |  |
+| 24.2. | 2 | Planning |
+| **Hours total** | **49** |  |
 
 ## Santeri Taponen
 
@@ -138,4 +142,5 @@
 | 16.2. | 2 | Requirement specification |
 | 17.2.  | 2 | Document preview |
 | 22.2. | 4 | Contract signing & polish |
-| **Hours total** | **41** |  |
+| 24.2. | 2 | Planning |
+| **Hours total** | **43** |  |
