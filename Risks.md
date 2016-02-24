@@ -13,6 +13,7 @@ The manager will lead the team when the need arises. If manager is not available
 | RIS09 | Medicine database is down | V1 | |  |
 | RIS10 | Github is down | V1 | | Have code available offline as well |
 | RIS11 | Catastrophic data loss | V1 | Service provider | Most of the data in the cloud |
+| RIS12 | Heroku database too small | V2 | J'accuse Heroku | Figure it out |
 
 *AWOL = Absent Without Official Leave
 
