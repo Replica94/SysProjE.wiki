@@ -1,6 +1,7 @@
 # Memos
 
 ![](student.labranet.jamk.fi/~H8805/projekti/hianokuva.PNG)
+
 Memos of the team
 
 * [Risto](riston-memo)
