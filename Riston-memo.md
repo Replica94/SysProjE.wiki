@@ -124,3 +124,19 @@ Medical DB relationships: http://student.labranet.jamk.fi/~H9132/druq/druq.png
 
 Medical DB tables: http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png
 
+
+# Program structure and style guidelines
+
+* Follow Basic Code Standard and Coding Style Guide in [PHP Standards Recommendations](http://www.php-fig.org/psr/) 
+
+## Directory structure
+
+* public/ - all files that are served on the web
+  * css/ - CSS files
+  * assets/ - Assets in their own subdirectories (img/, sound/ etc)
+  * js/ - JavaScript files
+* views/ - PHP footers, headers, etc.
+* resource/ - Resources like name lists
+* lib/ - PHP classes and libraries
+* tests/ - Unit tests
+
