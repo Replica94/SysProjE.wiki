@@ -116,7 +116,8 @@
 | 17.2.  | 3 | Document preview & spiritual support |
 | 22.2. | 4 | Contract signing & polish |
 | 24.2. | 2 | Planning |
-| **Hours total** | **49** |  |
+| 25.2. | 2 | Haxin' |
+| **Hours total** | **51** |  |
 
 ## Santeri Taponen
 
