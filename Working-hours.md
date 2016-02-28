@@ -59,7 +59,7 @@
 | 24.2. | 2 | Planning |
 | 28.2. | 1 | Drug DB: add laakemuoto table, add read-only user & Heroku env vars |
 | 29.2. | 1 | Installing PostgreSQL on development machine, setting up connection to Heroku DB |
-| **Hours total** | **45** |  |
+| **Hours total** | **46** |  |
 
 ## Lauri Korte
 
