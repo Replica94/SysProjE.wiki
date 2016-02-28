@@ -57,7 +57,8 @@
 | 22.2. | 2 | Database review and rough diagram |
 | 22.2. | 3 | Contract signing & polish |
 | 24.2. | 2 | Planning |
-| **Hours total** | **44** |  |
+| 28.2. | 1 | Drug DB: add laakemuoto table, add read-only use & Heroku env vars |
+| **Hours total** | **45** |  |
 
 ## Lauri Korte
 
