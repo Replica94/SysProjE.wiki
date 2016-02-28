@@ -57,7 +57,8 @@
 | 22.2. | 2 | Database review and rough diagram |
 | 22.2. | 3 | Contract signing & polish |
 | 24.2. | 2 | Planning |
-| 28.2. | 1 | Drug DB: add laakemuoto table, add read-only use & Heroku env vars |
+| 28.2. | 1 | Drug DB: add laakemuoto table, add read-only user & Heroku env vars |
+| 29.2. | 1 | Installing PostgreSQL on development machine, setting up connection to Heroku DB |
 | **Hours total** | **45** |  |
 
 ## Lauri Korte
