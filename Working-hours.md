@@ -61,7 +61,8 @@
 | 29.2. | 1 | Installing PostgreSQL on development machine, setting up connection to Heroku DB |
 | 29.2. | 1 | Drug DB: Configure medical DB to accept remote connections. Research. |
 | 29.2. | 1 | Programming login & registration |
-| **Hours total** | **48** |  |
+| 29.2. | 2 | AppDB setup, programming registration + helper classes/functions |
+| **Hours total** | **50** |  |
 
 ## Lauri Korte
 
