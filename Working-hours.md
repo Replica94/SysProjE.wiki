@@ -63,7 +63,8 @@
 | 29.2. | 1 | Programming login & registration |
 | 1.3. | 2 | AppDB setup, programming registration + helper classes/functions |
 | 2.3. | 1 | Finish initial version of registration |
-| **Hours total** | **51** |  |
+| 2.3. | 1 | Finish initial version of login |
+| **Hours total** | **52** |  |
 
 ## Lauri Korte
 
