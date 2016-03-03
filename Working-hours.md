@@ -65,7 +65,7 @@
 | 2.3. | 1 | Finish initial version of registration |
 | 2.3. | 1 | Finish initial version of login |
 | 3.3. | 1 | Find and fix errors in production code. App now works on Heroku. |
-| **Hours total** | **52** |  |
+| **Hours total** | **53** |  |
 
 ## Lauri Korte
 
