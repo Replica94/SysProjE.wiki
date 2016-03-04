@@ -66,7 +66,8 @@
 | 2.3. | 1 | Finish initial version of login |
 | 3.3. | 1 | Find and fix errors in production code. App now works on Heroku. |
 | 3.3. | 1 | Code cleanup and refactoring |
-| **Hours total** | **54** |  |
+| 4.3. | 1 | Add reCAPTCHA to registration, code cleanup |
+| **Hours total** | **55** |  |
 
 ## Lauri Korte
 
