@@ -62,10 +62,8 @@
 | 29.2. | 1 | Drug DB: Configure medical DB to accept remote connections. Research. |
 | 29.2. | 1 | Programming login & registration |
 | 1.3. | 2 | AppDB setup, programming registration + helper classes/functions |
-| 2.3. | 1 | Finish initial version of registration |
-| 2.3. | 1 | Finish initial version of login |
-| 3.3. | 1 | Find and fix errors in production code. App now works on Heroku. |
-| 3.3. | 1 | Code cleanup and refactoring |
+| 2.3. | 2 | Finish initial version of registration & login |
+| 3.3. | 2 | Find and fix errors in production code. App now works on Heroku. |
 | 4.3. | 1 | Add reCAPTCHA to registration, code cleanup |
 | **Hours total** | **55** |  |
 
