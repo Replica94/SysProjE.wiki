@@ -58,14 +58,14 @@
 | 22.2. | 3 | Contract signing & polish |
 | 24.2. | 2 | Planning |
 | 28.2. | 1 | Drug DB: add laakemuoto table, add read-only user & Heroku env vars |
-| 29.2. | 1 | Installing PostgreSQL on development machine, setting up connection to Heroku DB |
+| 29.2. | 1 | App DB: Installing PostgreSQL on development machine, setting up connection to Heroku DB |
 | 29.2. | 1 | Drug DB: Configure medical DB to accept remote connections. Research. |
 | 29.2. | 1 | Programming login & registration |
-| 1.3. | 2 | AppDB setup, programming registration + helper classes/functions |
-| 2.3. | 2 | Finish initial version of registration & login |
-| 3.3. | 2 | Find and fix errors in production code. App now works on Heroku. |
-| 4.3. | 1 | Add reCAPTCHA to registration, code cleanup |
-| 5.3. | 2 | Add remember me to login |
+| 1.3. | 2 | Programming registration |
+| 2.3. | 2 | Programming registration & login |
+| 3.3. | 2 | Debugging |
+| 4.3. | 1 | Programming: reCAPTCHA to registration, code cleanup |
+| 5.3. | 2 | Programming: "remember me" feature to login |
 | **Hours total** | **57** |  |
 
 ## Lauri Korte
