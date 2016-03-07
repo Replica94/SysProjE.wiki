@@ -152,3 +152,7 @@ Medical DB tables: http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png
     	WHERE
     		la.ainenimi = 'IBUPROFENUM\r'
     ORDER BY lm.laakemuotonimie, pak.vahvuus, sa.nimie;
+
+**Satunnainen lääkeaine:**
+
+    SELECT ainenimi FROM laakeaine ORDER BY RAND() LIMIT 1;
