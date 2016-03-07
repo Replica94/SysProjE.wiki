@@ -140,3 +140,15 @@ Medical DB tables: http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png
 * lib/ - PHP classes and libraries
 * tests/ - Unit tests
 
+## Queries
+
+*Vahvuudet, lääkemuodot ja säilytysastia halutulle lääkeaineelle:*
+
+    SELECT DISTINCT lm.laakemuotonimie, pak.vahvuus, sa.nimie
+    	FROM pakkaus AS pak
+    		INNER JOIN laakeaine AS la ON pak.pakkausnro = la.pakkausnumero
+    		INNER JOIN laakemuoto AS lm ON lm.laakemuototun = pak.laakemuototun
+    		INNER JOIN sailytysastia AS sa ON sa.astiatun = pak.astiatun
+    	WHERE
+    		la.ainenimi = 'IBUPROFENUM\r'
+    ORDER BY lm.laakemuotonimie, pak.vahvuus, sa.nimie;
