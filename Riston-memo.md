@@ -142,7 +142,7 @@ Medical DB tables: http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png
 
 ## Queries
 
-*Vahvuudet, lääkemuodot ja säilytysastia halutulle lääkeaineelle:*
+**Vahvuudet, lääkemuodot ja säilytysastia halutulle lääkeaineelle:**
 
     SELECT DISTINCT lm.laakemuotonimie, pak.vahvuus, sa.nimie
     	FROM pakkaus AS pak
