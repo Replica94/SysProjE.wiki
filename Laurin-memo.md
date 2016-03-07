@@ -82,8 +82,6 @@
 	
 	- tuntuu olevan visuaalisesti loistava
 	- toiminta näyttää olevan selvä
-	- oliko reseptin lukeminen hieman outoa
-	  - tähänkin löytyi lopulta ratkaisu
 	  
 	- peli voi tulla toistavaksi
 	  - pitää siis keksiä jotain lisää
