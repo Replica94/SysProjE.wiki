@@ -1,3 +1,3 @@
 Mitkä ovat
-* -Yleisimmät antotavat
-* -Vaikeimmat laskut
+* Yleisimmät antotavat
+* Vaikeimmat laskut
