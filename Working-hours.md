@@ -126,7 +126,7 @@
 | 22.2. | 4 | Contract signing & polish |
 | 24.2. | 2 | Planning |
 | 25.2. | 2 | Haxin' |
-| 26.2. | 1 | study jsdoc |
+| 26.2. | 1 | Study *jsdoc* |
 | **Hours total** | **52** |  |
 
 ## Santeri Taponen
