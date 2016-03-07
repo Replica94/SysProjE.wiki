@@ -15,7 +15,7 @@
 | [Project contract](project-contract) | Lauri | | | |
 | [Requirement specification](requirement-specification) | Santeri & Lauri | | | |
 | [Technical documentation](technical-documentation) | | | | |
-| [User guide](installation-guide) | | | | |
+| [User guide](user-guide) | | | | |
 | [Checklist](checklist) | | | | |
 | [Memos](memos) | | | | |
 
