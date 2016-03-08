@@ -132,7 +132,7 @@
 | 25.2. | 2 | Haxin' |
 | 26.2. | 1 | Study jsdoc |
 | 8.3. | 5 | Programming, discussing features |
-| **Hours total** | **58** |  |
+| **Hours total** | **57** |  |
 
 ## Santeri Taponen
 
