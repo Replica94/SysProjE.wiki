@@ -160,4 +160,4 @@
 | 22.2. | 4 | Contract signing & polish |
 | 24.2. | 2 | Planning |
 | 8.3. | 4 | Programming, discussing features |
-| **Hours total** | **47** |  |
+| **Hours total** | **51** |  |
