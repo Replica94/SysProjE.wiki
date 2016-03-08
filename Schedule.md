@@ -8,10 +8,10 @@ Our ***Gantt-chart*** can be found below
 
 | Date | Time | Location | Milestones | Notes |
 |:----:|:----:|:----:|:----:|:----:|
-| **15.2.** | 14:45 | D406.1 | Mockup test | Success :+1:~~ |
+| **15.2.** | 14:45 | D406.1 | Mockup test | Success :+1: |
 | **17.2.** | 12:15 | D331 |  Documentary preview :grey_exclamation: | Changes shall be made on Monday |
 | **22.2.** | 14:15 | D332B | Project contract signing :grey_exclamation: | Success :+1: | 
-| **29.2.-6.3.** | **-** | **-** | **No project work** | **Project team shan't assemble** |  :arrow_backward: 
+| **29.2.-6.3.** | **-** | **-** | **No project work** | **Project team shan't assemble** |
 | **14.3.** | 12:15 | D431 (TBC) | SpartaConsulting Oy presentation |  |
 | **15.3.** | 12:15 | D331 | Notice of the Management Team meeting :exclamation: | Send notice :memo: |
 | **23.3.** | 12:15 | TBA | Management Team meeting :exclamation: |  | 
