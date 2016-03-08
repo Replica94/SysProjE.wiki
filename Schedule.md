@@ -13,5 +13,5 @@ Our ***Gantt-chart*** can be found below
 | **22.2.** | 14:15 | D332B | Project contract signing :grey_exclamation: | Success :+1: | 
 | **29.2.-6.3.** | **-** | **-** | **No project work** | **Project team shan't assemble** |
 | **14.3.** | 12:15 | D431 (TBC) | SpartaConsulting Oy presentation |  |
-| **15.3.** | 12:15 | D331 | Notice of the Management Team meeting :exclamation: | Send notice :memo: |
+| **15.3.** | 12:15 | D331 | Notice of the Management Team meeting :exclamation: | Send notice :memo: (English lesson) |
 | **23.3.** | 12:15 | TBA | Management Team meeting :exclamation: |  | 
