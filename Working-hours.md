@@ -132,7 +132,8 @@
 | 25.2. | 2 | Haxin' |
 | 26.2. | 1 | Study jsdoc |
 | 8.3. | 5 | Programming, discussing features |
-| **Hours total** | **57** |  |
+| 8.3. | 1 | Write documentation |
+| **Hours total** | **58** |  |
 
 ## Santeri Taponen
 
