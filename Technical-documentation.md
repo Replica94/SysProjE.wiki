@@ -15,7 +15,8 @@ Luetellaan, mitä asioita dokumentissa kuvataan; varsinkin jos lukija ei ole tot
 Määritetään suunnittelun kattavuus suhteessa määrittelyyn. Mikäli suunnittelu ei kata koko määrittelyä tulee se mainita tässä (eli mitä muita suunnitteluvaiheen dokumentteja on olemassa, esim. jos käyttö-liittymän tai tietokannan suunnittelu on irrotettu omiksi dokumenteik-seen).
 
 ### 1.2	Product and environment
-The product name was decided to be The Medicutor. This product is designed to work as studying program for the students of the JAMK School of Health and Social Studies. The product will help these students in their endeavours to learn the basics and the advanced things of healthcare. Users mostly consists of 1st to 4th year students.  
+The product name was decided to be The Medicutor. This product is designed to work as studying program for the students of the JAMK School of Health and Social Studies. The product will help these students in their endeavours to learn the basics and the advanced things of healthcare. Users mostly consists of 1st to 4th year students.
+
 The product is designed to work on a browser, primaly on the PC environment. The mobile devices shall have the support in the process.
 
 ### 1.3	Expressions, conventions and abbreviations
