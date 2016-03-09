@@ -30,7 +30,8 @@
 | 24.2. | 2 | Planning |
 | 8.3. | 5 | Programming, discussing features |
 | 8.3. | 4 | Learning javascript, programming persons, solitaire |
-| **Hours total** | **63** |  |
+| 9.3. | 2 | Programming, discussing features |
+| **Hours total** | **65** |  |
 
 ## Risto Karjalainen
 
@@ -69,7 +70,8 @@
 | 4.3. | 1 | Programming reCAPTCHA |
 | 5.3. | 2 | Programming "remember me" |
 | 8.3. | 4 | Programming, discussing features |
-| **Hours total** | **61** |  |
+| 9.3. | 2 | Programming, discussing features |
+| **Hours total** | **63** |  |
 
 ## Lauri Korte
 
@@ -101,7 +103,8 @@
 | 22.2. | 4 | Contract signing & polish |
 | 24.2. | 2 | Planning |
 | 8.3. | 5 | Programming, discussing features |
-| **Hours total** | **57** |  |
+| 9.3. | 2 | Programming, discussing features |
+| **Hours total** | **59** |  |
 
 ## Antti Mäkelä
 
@@ -133,7 +136,8 @@
 | 26.2. | 1 | Study jsdoc |
 | 8.3. | 5 | Programming, discussing features |
 | 8.3. | 1 | Write documentation |
-| **Hours total** | **58** |  |
+| 9.3. | 2 | Programming, discussing features |
+| **Hours total** | **60** |  |
 
 ## Santeri Taponen
 
@@ -161,4 +165,5 @@
 | 22.2. | 4 | Contract signing & polish |
 | 24.2. | 2 | Planning |
 | 8.3. | 5 | Programming, discussing features |
-| **Hours total** | **48** |  |
+| 9.3. | 2 | Programming, discussing features |
+| **Hours total** | **50** |  |
