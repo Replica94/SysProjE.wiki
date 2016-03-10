@@ -31,7 +31,8 @@
 | 8.3. | 5 | Programming, discussing features |
 | 8.3. | 4 | Learning javascript, programming persons, solitaire |
 | 9.3. | 2 | Programming, discussing features |
-| **Hours total** | **65** |  |
+| 10.3. | 2 | Programming game features, fixing errors |
+| **Hours total** | **67** |  |
 
 ## Risto Karjalainen
 
