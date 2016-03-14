@@ -12,7 +12,7 @@ tv:NarsuMan
     * This documentation: **Lauri Korte, Secretary**
 
 ## Introduction
-This documentation is designed to be technical documentation during the project. Once the project is finished, the final [Technical Documentation]() shall be published as the final documentation about the project.
+This documentation is designed to be technical documentation during the project. Once the project is finished, the final [Technical Documentation](https://github.com/Replica94/SysProjE/wiki/Technical-documentation) shall be published as the final documentation about the project.
 
 ## Overview
 blaa blaa blaa...
