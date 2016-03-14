@@ -6,7 +6,10 @@ tv:NarsuMan
 ## Technical Documentation about Implementation
   * Version number: **0.0.124**
   * Classification: **Public**
-  * Vastuuhenkilö (???)
+  * Person in charge:
+    * This documentation: **Lauri Korte**
+    * E-team: **Eppu Heilimo**
+    * Project: **Marko "Narsuman" Rintamäki**
 
 ## Introduction
 
