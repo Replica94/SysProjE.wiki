@@ -160,7 +160,8 @@ Medical DB tables: http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png
 
 ## AJAX API
 
-**Random lääkenimi** http://medicutor.herokuapp.com/api/random.php?n=1
+**Random lääkenimi** 
+    http://medicutor.herokuapp.com/api/random.php?n=1
 **Parametrit**: n = satunnaisesti haettavien lääkkeiden lukumäärä, voi olla POST tai GET
 **Palauttaa**: json objekti jossa avaimessa drugs on array jossa lääkenimet
 
@@ -168,7 +169,8 @@ Esim:
     http://medicutor.herokuapp.com/api/random.php?n=4
     {"drugs":["Indapamidum","Methotrexatum natricum","Epoetinum theta","Natrii chloridum"]}
 
-**Lääkkeen tiedot** http://medicutor.herokuapp.com/api/drugdata.php?drug=Indapamidum
+**Lääkkeen tiedot** 
+    http://medicutor.herokuapp.com/api/drugdata.php?drug=Indapamidum
 **Parametrit**: drug = lääkeaineen nimi
 **Palauttaa**: json objekti jossa avaimena parametrin nimi, ja arvona parametrin arvo
 
