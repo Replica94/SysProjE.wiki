@@ -160,7 +160,7 @@ Medical DB tables: http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png
 
 ## AJAX API
 
-**Random lääkenimi** 
+### Random lääkenimi
 
 `http://medicutor.herokuapp.com/api/random.php?n=1`
 
@@ -174,7 +174,7 @@ Esim:
 
 `{"drugs":["Indapamidum","Methotrexatum natricum","Epoetinum theta","Natrii chloridum"]}`
 
-**Lääkkeen tiedot** 
+### Lääkkeen tiedot
 
 `http://medicutor.herokuapp.com/api/drugdata.php?drug=Indapamidum`
 
