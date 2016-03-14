@@ -32,7 +32,8 @@
 | 8.3. | 4 | Learning javascript, programming persons, solitaire |
 | 9.3. | 2 | Programming, discussing features |
 | 10.3. | 2 | Programming game features, fixing errors |
-| **Hours total** | **67** |  |
+| 14.3. | 2 | Sparta Consulting Oy presentation |
+| **Hours total** | **69** |  |
 
 ## Risto Karjalainen
 
@@ -72,7 +73,8 @@
 | 5.3. | 2 | Programming "remember me" |
 | 8.3. | 4 | Programming, discussing features |
 | 9.3. | 2 | Programming, discussing features |
-| **Hours total** | **63** |  |
+| 14.3. | 2 | Sparta Consulting Oy presentation |
+| **Hours total** | **65** |  |
 
 ## Lauri Korte
 
@@ -105,7 +107,8 @@
 | 24.2. | 2 | Planning |
 | 8.3. | 5 | Programming, discussing features |
 | 9.3. | 2 | Programming, discussing features |
-| **Hours total** | **59** |  |
+| 14.3. | 2 | Sparta Consulting Oy presentation |
+| **Hours total** | **61** |  |
 
 ## Antti Mäkelä
 
@@ -138,7 +141,8 @@
 | 8.3. | 5 | Programming, discussing features |
 | 8.3. | 1 | Write documentation |
 | 9.3. | 2 | Programming, discussing features |
-| **Hours total** | **60** |  |
+| 14.3. | 2 | Sparta Consulting Oy presentation |
+| **Hours total** | **62** |  |
 
 ## Santeri Taponen
 
@@ -167,4 +171,5 @@
 | 24.2. | 2 | Planning |
 | 8.3. | 5 | Programming, discussing features |
 | 9.3. | 2 | Programming, discussing features |
-| **Hours total** | **50** |  |
+| 14.3. | 2 | Sparta Consulting Oy presentation |
+| **Hours total** | **52** |  |
