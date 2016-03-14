@@ -9,10 +9,10 @@ Classification: **Public**
 Vastuuhenkilö (???)
 
 ## Introduction
-Mitä tämä dokumentti käsittelee ?
+
 
 ## Overview
-blaah blaah...
+blaa blaa blaa...
 
 ## Used technologies
   * JavaScript
