@@ -7,9 +7,9 @@ tv:NarsuMan
   * Version number: **0.0.124**
   * Classification: **Public**
   * Person in charge:
-    * This documentation: **Lauri Korte**
-    * E-team: **Eppu Heilimo**
+    * E-team: **Eppu Heilimo, Manager**
     * Project: **Marko "Narsuman" Rintamäki**
+    * This documentation: **Lauri Korte, Secretary**
 
 ## Introduction
 
