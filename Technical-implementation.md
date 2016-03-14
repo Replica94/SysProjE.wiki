@@ -3,38 +3,36 @@ Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on nyk
 
 tv:NarsuMan
 
-## Otsikko
-Versionumero
-Luokittelu (Salainen/Julkinen etc..)
-Vastuuhenkilö
+## Technical Documentation about Implementation
+Version number: **0.0.124**
+Classification: **Public**
+Vastuuhenkilö (???)
 
-## Johdatus
+## Introduction
 Mitä tämä dokumentti käsittelee ?
 
-## Yleiskuvaus
+## Overview
 blaah blaah...
 
-## Käytetyt teknologiat
-  * JAVA / Java Script ?
-  * HABA kieli
-  
-## Tärkeimmät tekniset ratkaisut
-  * Kirjastot 
-  * Jipot ja kikat
-
-## Yleinen ohjelmsto arkkitehtuuri
+## Used technologies
+  * JavaScript
   * 
-  * Palvelut
   
-## Palvelujen/n rajapinnat (Interfaces)
+## Primal technical decisions
+  * Libraries
+  * Tricks and gimmicks
+
+## Yleinen ohjelmsto arkkitehtuuri General software architecture
+  * 
+  * Services
+  
+## Interfaces
   * [Esimerkki elävästä elämästä](https://virkailija.opintopolku.fi/koodisto-service/swagger/index.html)
 
-## Suoritysympäristön kuvaus
-  * Sijoittelunäkymä (Deployment diagram)
+## Performance environment overview
+  * Deployment diagram (sijoittelunäkymä)
 
-## Tietokantakuvaukset
-ER-kaavio
+## Database overview
+  * ER-diagram
 
-## Testausympäristöt
-
-TBD
+## Testing environment
