@@ -4,8 +4,8 @@ Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on nyk
 tv:NarsuMan
 
 ## Technical Documentation about Implementation
-Version number: **0.0.124**
-Classification: **Public**
+Version number: **0.0.124**  
+Classification: **Public**  
 Vastuuhenkilö (???)
 
 ## Introduction
