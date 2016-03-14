@@ -180,7 +180,7 @@ Esim:
 
 **Parametrit**: drug = lääkeaineen nimi
 
-**Palauttaa**: json objekti jossa avaimena parametrin nimi, ja arvona parametrin arvo
+**Palauttaa**: json objekti, jossa avaimessa "data" on array objekteja
 
 Esim:
 
