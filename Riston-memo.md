@@ -186,4 +186,4 @@ Esim:
 
 `http://medicutor.herokuapp.com/api/drugdata.php?drug=Indapamidum`
 
-`{"data":[{"form":"film-coated tablet","strength":"10 mg \/ 2.5 mg","package":"Tablet container"},{"form":"film-coated tablet","strength":"10 mg \/ 2.5 mg \/ 10 mg","package":"Tablet container"},{"form":"film-coated tablet","strength":"10 mg \/ 2.5 mg \/ 5 mg","package":"Tablet container"}, ... }`
+`{"data":[{"form":"film-coated tablet","strength":"10 mg \/ 2.5 mg","package":"Tablet container"},{"form":"film-coated tablet","strength":"10 mg \/ 2.5 mg \/ 10 mg","package":"Tablet container"},{"form":"film-coated tablet","strength":"10 mg \/ 2.5 mg \/ 5 mg","package":"Tablet container"}, ... ]}`
