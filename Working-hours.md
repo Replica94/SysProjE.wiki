@@ -147,7 +147,9 @@
 | 9.3. | 2 | Programming, discussing features |
 | 14.3. | 2 | Sparta Consulting Oy presentation |
 | 14.3. | 3 | Programming, discussing features |
-| **Hours total** | **65** |  |
+| 14.3. | 3 | Drawing hats |
+| 15.3. | 1 | Breaking features |
+| **Hours total** | **69** |  |
 
 ## Santeri Taponen
 
