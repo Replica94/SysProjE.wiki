@@ -170,7 +170,7 @@ Medical DB tables: http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png
 
 Esim:
 
-`http://karelian.ovh:3000/api/random.php?n=2`
+`http://medicutor.herokuapp.com/api/random.php?n=2`
 
 `{"drugs":[{"drug":"lisinoprilum dihydricum","name":"en epedalan","form":"tablet","strength":"2.5 mg","package":"blister"},{"drug":"ethinylestradiolum","name":"orion","form":"coated tablet","strength":"","package":"blister"}]}`
 
