@@ -36,7 +36,8 @@
 | 14.3. | 3 | Programming, discussing features |
 | 14.3. | 2 | Programming |
 | 15.3. | 3 | Programming, discussing features |
-| **Hours total** | **77** |  |
+| 16.3. | 2 | Programming, discussing features |
+| **Hours total** | **79** |  |
 
 ## Risto Karjalainen
 
@@ -78,7 +79,8 @@
 | 9.3. | 2 | Programming, discussing features |
 | 14.3. | 2 | Sparta Consulting Oy presentation |
 | 14.3. | 3 | Programming, discussing features |
-| **Hours total** | **68** |  |
+| 16.3. | 2 | Programming, discussing features |
+| **Hours total** | **70** |  |
 
 ## Lauri Korte
 
@@ -114,7 +116,9 @@
 | 14.3. | 2 | Sparta Consulting Oy presentation |
 | 14.3. | 3 | Programming, discussing features |
 | 15.3. | 3 | Programming, discussing features |
-| **Hours total** | **67** |  |
+| 16.3. | 2 | Fixing graphics |
+| 16.3. | 2 | Programming, discussing features |
+| **Hours total** | **71** |  |
 
 ## Antti Mäkelä
 
@@ -152,7 +156,8 @@
 | 14.3. | 3 | Drawing hats |
 | 15.3. | 1 | Breaking features |
 | 15.3. | 3 | Programming, discussing features |
-| **Hours total** | **72** |  |
+| 16.3. | 2 | Programming, discussing features |
+| **Hours total** | **74** |  |
 
 ## Santeri Taponen
 
@@ -184,4 +189,5 @@
 | 14.3. | 2 | Sparta Consulting Oy presentation |
 | 14.3. | 3 | Programming, discussing features |
 | 15.3. | 3 | Programming, discussing features |
-| **Hours total** | **58** |  |
+| 16.3. | 2 | Programming, discussing features |
+| **Hours total** | **60** |  |
