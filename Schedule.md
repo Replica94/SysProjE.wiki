@@ -6,7 +6,7 @@ Our ***Gantt-chart*** can be found below
 
 **Specific dates for various project milestones**
 
-| Date | Time | Location | Milestones | Notes | :ok: |
+| Date | Time | Location | Milestones | Notes | OK |
 |:----:|:----:|:----:|:----:|:----:|:----:|
 | **15.2.** | 14:45 | D406.1 | Mockup test | Success :+1: | :ok: |
 | **17.2.** | 12:15 | D331 |  Documentary preview :grey_exclamation: | Changes shall be made on Monday | :ok: |
