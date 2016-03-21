@@ -19,13 +19,15 @@ blaa blaa blaa...
 
 ## Used technologies
   * JavaScript
-  * 
+  * PHP
+  * Json
+  * MySQL
   
 ## Primal technical decisions
   * Libraries
   * Tricks and gimmicks
 
-## Yleinen ohjelmsto arkkitehtuuri General software architecture
+## General software architecture
   * 
   * Services
   
