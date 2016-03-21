@@ -38,7 +38,8 @@
 | 15.3. | 3 | Programming, discussing features |
 | 16.3. | 2 | Programming, discussing features |
 | 21.3. | 5 | Programming, discussing features |
-| **Hours total** | **84** |  |
+| 22.3. | 1 | Fixing bugs |
+| **Hours total** | **85** |  |
 
 ## Risto Karjalainen
 
