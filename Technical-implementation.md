@@ -18,10 +18,16 @@ This documentation is designed to be technical documentation during the project.
 blaa blaa blaa...
 
 ## Used technologies
+The following technologies are used troughout the project.
   * JavaScript
-  * PHP
-  * Json
-  * MySQL
+  * PHP 5
+  * HTML5
+  * CSS3
+  * Python 3
+  * JSON
+  * MySQL 
+  * PostgreSQL
+  * Bash
   
 ## Primal technical decisions
   * Libraries
