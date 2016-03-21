@@ -162,17 +162,19 @@ Medical DB tables: http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png
 
 ### Random lääke
 
-`http://medicutor.herokuapp.com/api/random.php?n=1`
+`http://medicutor.herokuapp.com/api/random.php?n=1&form=tablet`
 
-**Parametrit**: n = satunnaisesti haettavien lääkkeiden lukumäärä, voi olla POST tai GET
+**Parametrit**: 
+`n = satunnaisesti haettavien lääkkeiden lukumäärä, voi olla POST tai GET`
+`form = läkkeen muoto (esim tablet)`
 
 **Palauttaa**: json objekti jossa avaimessa drugs on array jossa lääkkeiden tiedot
 
 Esim:
 
-`http://medicutor.herokuapp.com/api/random.php?n=2`
+`http://medicutor.herokuapp.com/api/random.php?n=2&form=tablet`
 
-`{"drugs":[{"drug":"lisinoprilum dihydricum","name":"en epedalan","form":"tablet","strength":"2.5 mg","package":"blister"},{"drug":"ethinylestradiolum","name":"orion","form":"coated tablet","strength":"","package":"blister"}]}`
+`{"drugs":[{"drug":"olanzapinum","name":"oftarm","form":"orodispersible tablet","strength":"20 mg","container":"blister"},{"drug":"escitaloprami oxalas","name":"medac","form":"film-coated tablet","strength":"10 mg","container":"bottle"}]}`
 
 ### Lääkkeen tiedot
 
