@@ -44,6 +44,8 @@ The following technologies are used troughout the project.
   * Deployment diagram (sijoittelunäkymä)
 
 ## Database overview
-  * ER-diagram
+The database used in the project is showed below.
+![](http://student.labranet.jamk.fi/~H9132/druq/druq.png)
+![](http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png)
 
 ## Testing environment
