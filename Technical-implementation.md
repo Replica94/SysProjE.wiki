@@ -45,7 +45,8 @@ The following technologies are used troughout the project.
   * Deployment diagram (sijoittelunäkymä)
 
 ## Database overview
-The database used in the project is showed below.
+The database used in the project is showed below. It is described in Finnish so for those who want to know the English translation, we advice to contact one of the members of the E-Team.
+ 
 ![](http://student.labranet.jamk.fi/~H9132/druq/druq.png)
 ![](http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png)
 
