@@ -83,7 +83,8 @@
 | 14.3. | 3 | Programming, discussing features |
 | 16.3. | 2 | Programming, discussing features |
 | 21.3. | 5 | Programming, discussing features |
-| **Hours total** | **75** |  |
+| 22.3. | 1 | Programming |
+| **Hours total** | **76** |  |
 
 ## Lauri Korte
 
