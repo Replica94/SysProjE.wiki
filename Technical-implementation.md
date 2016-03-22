@@ -14,7 +14,8 @@ tv:NarsuMan
 This documentation is designed to be technical documentation during the project. Once the project is finished, the final [Technical Documentation](https://github.com/Replica94/SysProjE/wiki/Technical-documentation) shall be published as the final documentation about the project.
 
 ## Overview
-This documentation shall act as preliminary documentation for the final [Technical Documentation](https://github.com/Replica94/SysProjE/wiki/Technical-documentation), which shall be released at the end of the project in late April. This documentation shan't include all the information about the program but will give the basic idea about our project and program.  
+This documentation shall act as preliminary documentation for the final [Technical Documentation](https://github.com/Replica94/SysProjE/wiki/Technical-documentation), which shall be released at the end of the project in late April. This documentation shan't include all the information about the program but will give the basic idea about our project and program.
+
 The following documentation shall be updated constantly and it is the best place to find information about our program during the project.
 
 ## Used technologies
