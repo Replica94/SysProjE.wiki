@@ -131,6 +131,7 @@
 		
 		3. VAHVUUS --> lääkeaineen vaikuttavan aineen vahvuus (330mg)
 		4. LIIKENNEVAARA (kolmiolääke)
-			1 = "Attention! Using this medicine may have detrimental effects on your driving and use of heavy machinery!"
+			1 = "Attention! Using this medicine may have detrimental effects on your 
+driving and use of heavy machinery!"
 		5. DDD/DDDyksikko --> vuorokausiannoksen määrä/yksikkö
 		6. KOKO --> pakkauksen koko
