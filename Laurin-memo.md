@@ -124,7 +124,7 @@
 
 
 	
-	Lääkepakkauksen tietoja
+	Lääkepakkauksen tietoja - pakkaukseen tulee ainakin nämä
 	-----------------------
 	
 		1. Lääkenimi --> generoitu ohjelmallisesti
