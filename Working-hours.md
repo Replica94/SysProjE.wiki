@@ -40,7 +40,8 @@
 | 21.3. | 5 | Programming, discussing features |
 | 22.3. | 1 | Fixing bugs |
 | 23.3. | 2 | Project Management Team meeting |
-| **Hours total** | **87** |  |
+| 30.3. | 3 | Project work |
+| **Hours total** | **90** |  |
 
 ## Risto Karjalainen
 
@@ -86,7 +87,9 @@
 | 21.3. | 5 | Programming, discussing features |
 | 22.3. | 1 | Programming |
 | 23.3. | 2 | Project Management Team meeting |
-| **Hours total** | **78** |  |
+| 30.3. | 3 | Project work |
+| 30.3. | 1 | Debugging |
+| **Hours total** | **82** |  |
 
 ## Lauri Korte
 
@@ -126,7 +129,8 @@
 | 16.3. | 2 | Programming, discussing features |
 | 21.3. | 5 | Programming, discussing features |
 | 23.3. | 2 | Project Management Team meeting |
-| **Hours total** | **78** |  |
+| 30.3. | 3 | Project work |
+| **Hours total** | **81** |  |
 
 ## Antti Mäkelä
 
@@ -167,7 +171,8 @@
 | 16.3. | 2 | Programming, discussing features |
 | 21.3. | 5 | Programming, discussing features |
 | 23.3. | 2 | Project Management Team meeting |
-| **Hours total** | **81** |  |
+| 30.3. | 3 | Project work |
+| **Hours total** | **84** |  |
 
 ## Santeri Taponen
 
@@ -202,4 +207,5 @@
 | 16.3. | 2 | Programming, discussing features |
 | 21.3. | 5 | Programming, discussing features |
 | 23.3. | 2 | Project Management Team meeting |
-| **Hours total** | **67** |  |
+| 30.3. | 3 | Project work |
+| **Hours total** | **70** |  |
