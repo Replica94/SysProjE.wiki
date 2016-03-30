@@ -16,7 +16,7 @@
 | [Requirement specification](requirement-specification) | Santeri & Lauri | | | |
 | [Technical documentation](technical-documentation) | | | | |
 | [Technical implementation](technical-implementation) | Lauri | | Constant update |
-| [User guide](user-guide) | | | | |
+| [User guide](user-guide) | | | In progress | |
 | [Checklist](checklist) | | | | |
 | [Memos](memos) | | | | |
 
