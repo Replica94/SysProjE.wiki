@@ -203,7 +203,7 @@ Lisää uuden pistesuorituksen kirjautuneelle pelaajalle.
 
 **Parametrit**: 
 `score = Lisättävä pistemäärä (kutsutaan aina kun pelaaja lopettaa pelin)`
-`difficulty = Vaikeustaso (oletus 1) EI TOTEUTETTU VIELÄ`
+`difficulty = Vaikeustaso (oletus 1)`
 
 **Palauttaa**: JSON objekti, jonka success kenttä on true jos toimenpide onnistui, tai false jos epäonnistui. Epäonnistuessa error kentässä on tekstinä kuvaus epäonnistumisen syystä.
 
@@ -215,7 +215,7 @@ Lisää uuden pistesuorituksen kirjautuneelle pelaajalle.
 
 **Esim:**
 
-`http://medicutor.herokuapp.com/api/newscore.php?score=599`
+`http://medicutor.herokuapp.com/api/newscore.php?score=599&difficulty=1`
 
 `{"success":"false","error":"Not logged in"}`
 
