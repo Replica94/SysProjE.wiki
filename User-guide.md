@@ -49,6 +49,8 @@ On the desk customers form a line and wait to be served. Click the prescription 
 
 #### Medicine cabinet
 
+![Medicinecabinet](http://student.labranet.jamk.fi/~H8652/Projectcourse/MedicineCabinetUG.PNG)
+
 While in the medicine cabinet, choose the medicine needed by the customer. You can get more information about the medicine  by clicking the medicine container. This will bring up a label that contains the name, strength and the effective agent of the medicine. After choosing the correct medicine click the confirm button next to the label. This will take you back to the desk. 
 
 #### Desk
