@@ -16,3 +16,4 @@ Our ***Gantt-chart*** can be found below
 | **15.3.** | 12:15 | D331 | Notice of the Project Management Team meeting :grey_exclamation: | Send notice :memo: |:ok:|
 | **23.3.** | 12:15 | D406.1 | Project Management Team meeting :exclamation: | Be there on time :exclamation: | :ok: |
 | **28.3.** | **-** | **-** | **Project team shan't assemble** :exclamation: | **It's Easter** :exclamation: | :ok: |
+| **13.4.** | 12:15 | D406.1 | Product presentation | Be there :exclamation: |  |
