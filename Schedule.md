@@ -14,6 +14,6 @@ Our ***Gantt-chart*** can be found below
 | **29.2.-6.3.** | **-** | **-** | **No project work** | **Project team shan't assemble** | :ok: |
 | **14.3.** | 12:15 | D431 | SpartaConsulting Oy presentation | Done and done | :ok: |
 | **15.3.** | 12:15 | D331 | Notice of the Project Management Team meeting :grey_exclamation: | Send notice :memo: |:ok:|
-| **23.3.** | 12:15 | D406.1 | Project Management Team meeting :exclamation: | Be there on time :exclamation: | :ok: |
-| **28.3.** | **-** | **-** | **Project team shan't assemble** :exclamation: | **It's Easter** :exclamation: | :ok: |
+| **23.3.** | 12:15 | D406.1 | Project Management Team meeting :grey_exclamation: | Be there on time :grey_exclamation: | :ok: |
+| **28.3.** | **-** | **-** | **Project team shan't assemble** :grey_exclamation: | **It's Easter** :grey_exclamation: | :ok: |
 | **13.4.** | 12:15 | D406.1 | Product presentation | Be there :exclamation: |  |
