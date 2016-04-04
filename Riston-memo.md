@@ -222,6 +222,8 @@ Lisää uuden pistesuorituksen kirjautuneelle pelaajalle.
 
 `http://medicutor.herokuapp.com/api/getscore.php`
 
+Hakeen kirjautuneen käyttäjän parhaat pistesuoritukset joko annetulle vaikeustasolle tai kaikille vaikeustasoille jos vaikeustasoa ei ole määritelty.
+
 **Parametrit**:
 `difficulty = vaikeustaso, jonka pisteet haetaan, tai kaikki vaikeustasot jos ei määritelty`
 
