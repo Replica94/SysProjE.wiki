@@ -31,9 +31,19 @@ After registering you can login using your username and password. Alternatively 
 
 #### Main menu
 
-On the main menu you can start a new game by clicking new game. You can also logout of the game by clicking the logout button. You can also mute game sounds by clicking the little note on the upper left corner.
+On the main menu you can start a new game by clicking the new game button. You can also logout of the game by clicking the logout button. Game sounds can also muted by clicking the little note on the upper left corner.
 
 ![Main menu](http://student.labranet.jamk.fi/~H8652/Projectcourse/MainMenuUG.PNG)
 
-#### Main game screen
+#### Desk
 
+![Desk](http://student.labranet.jamk.fi/~H8652/Projectcourse/DeskUG.PNG)
+On the desk customers form a line and wait to be served. Click the prescription button to serve the first customer in line. Clicking the button will bring up a prescription note which contains information about medicine prescribed to the customer. After reading the prescription click on the medicine cabinet button in the lower left corner.
+
+#### Medicine cabinet
+
+While in the medicine cabinet, choose the medicine needed by the customer. You can get more information about the medicine  by clicking the medicine container. This will bring up a label that contains the name, strength and the effective agent of the medicine. After choosing the correct medicine click the confirm button next to the label. This will take you back to the desk. 
+
+#### Desk
+
+After choosing the correct medicine, you will be required complete a small calculation on the amount medicine to be given to the customer. If your answer is correct, you will get points based on how quickly you completed the tasks. If you fail the calculation the game will end.
