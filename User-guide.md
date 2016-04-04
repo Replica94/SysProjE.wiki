@@ -39,7 +39,11 @@ On the main menu you can start a new game by clicking the new game button. You c
 
 ![Desk](http://student.labranet.jamk.fi/~H8652/Projectcourse/DeskUG.PNG)
 
-On the desk customers form a line and wait to be served. Click the prescription button to serve the first customer in line. Clicking the button will bring up a prescription note which contains information about medicine prescribed to the customer. After reading the prescription click on the medicine cabinet button in the lower left corner.
+On the desk customers form a line and wait to be served. Click the prescription button to serve the first customer in line. Clicking the button will bring up a prescription note which contains information about medicine prescribed to the customer.
+
+![Prescription](http://student.labranet.jamk.fi/~H8652/Projectcourse/PrescriptionUG.PNG)
+
+ After reading the prescription click on the medicine cabinet button in the lower left corner.
 
 #### Medicine cabinet
 
