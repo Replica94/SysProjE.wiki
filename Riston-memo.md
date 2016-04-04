@@ -226,7 +226,7 @@ Lisää uuden pistesuorituksen kirjautuneelle pelaajalle.
 `difficulty = vaikeustaso, jonka pisteet haetaan, tai kaikki vaikeustasot jos ei määritelty`
 
 **Palauttaa**:
-`JSON objekti, jonka success kenttä kertoo, onnistuiko toimenpide. Jos onnistui, niin tiedot löytyvät data kentästä, avaimina vaikeustasot ja arvoina kirjautuneen käyttäjän korkein pistemäärä kyseisellä vaikeustasolla. Jos tapahtui virheitä, niin virheestä tekstimuotoinen kuvaus kentässä error.`
+`JSON objekti, jonka success kenttä kertoo, onnistuiko toimenpide. Jos onnistui, niin tiedot löytyvät data kentästä, avaimina vaikeustasot ja arvoina kirjautuneen käyttäjän korkein pistemäärä kyseisellä vaikeustasolla. Jos kaikki onnistui mutta käyttäjällä ei ole pistesuorituksia annetulle vaikeustasolla, niin data kenttä on tyhjä array. Jos tapahtui virheitä, niin virheestä tekstimuotoinen kuvaus kentässä error.`
 
 **Esim**
 
@@ -239,6 +239,11 @@ Lisää uuden pistesuorituksen kirjautuneelle pelaajalle.
 `http://medicutor.herokuapp.com/api/getscore.php?difficulty=2`
 
 `{"success":"true","data":{"2":"600"}}`
+
+**Esim**
+`http://medicutor.herokuapp.com/api/getscore.php?difficulty=3`
+ 
+`{"success":"true","data":[]}`
 
 
 ### Hall of fame
