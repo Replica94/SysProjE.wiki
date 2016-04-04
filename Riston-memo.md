@@ -135,9 +135,11 @@ Medical DB tables: http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png
   * css/ - CSS files
   * assets/ - Assets in their own subdirectories (img/, sound/ etc)
   * js/ - JavaScript files
-* views/ - PHP footers, headers, etc.
+  * api/ - AJAX interfaces
+* templates/ - HTML template files
 * resource/ - Resources like name lists
 * lib/ - PHP classes and libraries
+* config/ - Configuration files
 * tests/ - Unit tests
 
 ## Queries
