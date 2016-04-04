@@ -189,3 +189,26 @@ Esim:
 `http://medicutor.herokuapp.com/api/drugdata.php?drug=Indapamidum`
 
 `{"data":[{"form":"film-coated tablet","strength":"10 mg \/ 2.5 mg","package":"Tablet container"},{"form":"film-coated tablet","strength":"10 mg \/ 2.5 mg \/ 10 mg","package":"Tablet container"},{"form":"film-coated tablet","strength":"10 mg \/ 2.5 mg \/ 5 mg","package":"Tablet container"}, ... ]}`
+
+### Lisää score (kirjautuneelle käyttäjälle)
+
+`http://medicutor.herokuapp.com/api/newscore.php?score=12345`
+
+**Parametrit**: 
+`score = Lisättävä pistemäärä (kutsutaan aina kun pelaaja lopettaa pelin)`
+`difficulty = Vaikeustaso (oletus 1) EI TOTEUTETTU VIELÄ`
+
+**Palauttaa**: JSON objekti, jonka success kenttä on true jos toimenpide onnistui, tai false jos epäonnistui. Epäonnistuessa error kentässä on tekstinä kuvaus epäonnistumisen syystä.
+
+**Esim:**
+
+`http://medicutor.herokuapp.com/api/newscore.php?score=599`
+
+`{"success":true}`
+
+**Esim:**
+
+`http://medicutor.herokuapp.com/api/newscore.php?score=599`
+
+`{"success":"false","error":"Not logged in"}`
+
