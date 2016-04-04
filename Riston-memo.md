@@ -137,7 +137,6 @@ Medical DB tables: http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png
   * js/ - JavaScript files
   * api/ - AJAX interfaces
 * templates/ - HTML template files
-* resource/ - Resources like name lists
 * lib/ - PHP classes and libraries
 * config/ - Configuration files
 * tests/ - Unit tests
