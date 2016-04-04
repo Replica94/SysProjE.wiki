@@ -162,7 +162,9 @@ Medical DB tables: http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png
 
 ### Random lääke
 
-`http://medicutor.herokuapp.com/api/random.php?n=1&form=tablet`
+`http://medicutor.herokuapp.com/api/random.php`
+
+Hakee annetun määrän satunnaisia lääkkeitä, jotka vastaavat annettuja parametreja.
 
 **Parametrit**: 
 `n = satunnaisesti haettavien lääkkeiden lukumäärä, voi olla POST tai GET`
@@ -178,7 +180,9 @@ Esim:
 
 ### Lääkkeen tiedot
 
-`http://medicutor.herokuapp.com/api/drugdata.php?drug=Indapamidum`
+Hakee annetun lääkkeen tiedot.
+
+`http://medicutor.herokuapp.com/api/drugdata.php`
 
 **Parametrit**: drug = lääkeaineen nimi
 
@@ -192,7 +196,9 @@ Esim:
 
 ### Lisää score (kirjautuneelle käyttäjälle)
 
-`http://medicutor.herokuapp.com/api/newscore.php?score=12345`
+`http://medicutor.herokuapp.com/api/newscore.php`
+
+Lisää uuden pistesuorituksen kirjautuneelle pelaajalle.
 
 **Parametrit**: 
 `score = Lisättävä pistemäärä (kutsutaan aina kun pelaaja lopettaa pelin)`
@@ -211,4 +217,49 @@ Esim:
 `http://medicutor.herokuapp.com/api/newscore.php?score=599`
 
 `{"success":"false","error":"Not logged in"}`
+
+### Pelaajan highscoret
+
+`http://medicutor.herokuapp.com/api/getscore.php`
+
+**Parametrit**:
+`difficulty = vaikeustaso, jonka pisteet haetaan, tai kaikki vaikeustasot jos ei määritelty`
+
+**Palauttaa**:
+`JSON objekti, jonka success kenttä kertoo, onnistuiko toimenpide. Jos onnistui, niin tiedot löytyvät data kentästä, avaimina vaikeustasot ja arvoina kirjautuneen käyttäjän korkein pistemäärä kyseisellä vaikeustasolla. Jos tapahtui virheitä, niin virheestä tekstimuotoinen kuvaus kentässä error.`
+
+**Esim**
+
+`http://medicutor.herokuapp.com/api/getscore.php`
+
+`{"success":"true","data":{"1":"500","2":"600"}}`
+
+**Esim**
+
+`http://medicutor.herokuapp.com/api/getscore.php?difficulty=2`
+
+`{"success":"true","data":{"2":"600"}}`
+
+
+### Hall of fame
+
+`http://medicutor.herokuapp.com/api/gethalloffame.php`
+
+Hakee parhaat pistemäärät kaikkien pelaajien keskuudesta annetulle vaikeustasolle.
+
+**Parametrit**:
+`difficulty = vaikeustaso, jonka parhaat pistemäärät haetaan (PAKOLLINEN)`
+
+**Palauttaa**:
+`JSON objekti, jonka success kenttä kertoo onnistuiko toimenpide. Pistemäärät data-kentässä järjestyksessä olevana arrayna, jossa korkein pistemäärä ensimmäisenä. Array alkiot ovat objekteja, joissa highscore kenttä sisältää pistemäärän ja username kenttä sisältää pistemäärän saavuttaneen pelaajan. Error kenttä kertoo selkokielisesti mikä meni pieleen, jos tapahtui virheitä.`
+
+**Esim**:
+`http://medicutor.herokuapp.com/api/gethalloffame.php?difficulty=1`
+
+`{"success":"true","data":[{"highscore":"500","username":"asdf"},{"highscore":"70","username":"fdsa"}]}`
+
+**Esim**:
+`http://medicutor.herokuapp.com/api/gethalloffame.php?difficulty=2`
+
+`{"success":"true","data":[{"highscore":"700","username":"fdsa"},{"highscore":"600","username":"asdf"}]}`
 
