@@ -17,7 +17,7 @@
 | [Technical documentation](technical-documentation) | Whole E-Team | | | |
 | [Technical implementation](technical-implementation) | Lauri | | Constant update |
 | [User guide](user-guide) | Santeri | | In progress | |
-| [Checklist](checklist) | | | | |
+| [Checklist](checklist) | | | | Take no notice |
 | [Memos](memos) | | | | |
 
 
