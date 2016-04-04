@@ -14,7 +14,7 @@
 | [Risks](risks)| Lauri | | | |
 | [Project contract](project-contract) | Lauri | | | |
 | [Requirement specification](requirement-specification) | Santeri & Lauri | | | |
-| [Technical documentation](technical-documentation) | | | | |
+| [Technical documentation](technical-documentation) | Whole E-Team | | | |
 | [Technical implementation](technical-implementation) | Lauri | | Constant update |
 | [User guide](user-guide) | Santeri | | In progress | |
 | [Checklist](checklist) | | | | |
