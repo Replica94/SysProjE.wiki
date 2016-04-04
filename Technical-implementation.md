@@ -52,3 +52,4 @@ The database used in the project is showed below. It is described in Finnish so 
 ![](http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png)
 
 ## Testing environment
+Testing was carried out by our fine Testing Division of the E-Team. Testing happened whenever new changes were made. This way no errors should have found its way to our program.
