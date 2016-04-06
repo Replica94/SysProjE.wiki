@@ -27,29 +27,29 @@ you also need to solve the CAPTCHA. Below is a screenshot of the registration sc
 
 After registering you can login using your username and password. Alternatively you can also login as a guest. When logged in as a guest your high scores will not be saved.
 
-![Login](http://student.labranet.jamk.fi/~H8652/Projectcourse/LoginUG.PNG)
+![Login](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/LoginUG.PNG)
 
 #### Main menu
 
 On the main menu you can start a new game by clicking the new game button. You can also logout of the game by clicking the logout button. Game sounds can also muted by clicking the little note on the upper left corner.
 
-![Main menu](http://student.labranet.jamk.fi/~H8652/Projectcourse/MainMenuUG.PNG)
+![Main menu](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/MainMenuUG.PNG)
 
 #### Desk
 
-![Desk](http://student.labranet.jamk.fi/~H8652/Projectcourse/DeskUG.PNG)
+![Desk](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/DeskUG.PNG)
 
 On the desk customers form a line and wait to be served. Click the prescription button to serve the first customer in line. Clicking the button will bring up a prescription note which contains information about medicine prescribed to the customer.
 
-![Prescription](http://student.labranet.jamk.fi/~H8652/Projectcourse/PrescriptionUG.PNG)
+![Prescription](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/PrescriptionUG.PNG)
 
  After reading the prescription click on the medicine cabinet button in the lower left corner.
 
-![Cabinet](http://student.labranet.jamk.fi/~H8652/Projectcourse/MCUG.PNG)
+![Cabinet](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/MCUG.PNG)
 
 #### Medicine cabinet
 
-![Medicinecabinet](http://student.labranet.jamk.fi/~H8652/Projectcourse/MedicineCabinetUG.PNG)
+![Medicinecabinet](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/MedicineCabinetUG.PNG)
 
 While in the medicine cabinet, choose the medicine needed by the customer. You can get more information about the medicine  by clicking the medicine container. This will bring up a label that contains the name, strength and the effective agent of the medicine. After choosing the correct medicine click the confirm button next to the label. This will take you back to the desk. You can also exit the cabinet anytime by clicking the return button in the lower left corner.
 
