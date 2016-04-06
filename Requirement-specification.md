@@ -241,12 +241,12 @@ The software design will be carried to execution at the start of the development
 
 ### Application Database Diagram
 
-![](http://student.labranet.jamk.fi/~H9132/druq/schema.png)
+![](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/schema.png)
 
 ### Medicine Database Diagram
 
-![](http://student.labranet.jamk.fi/~H9132/druq/druq.png)
-![](http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png)
+![](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/druq.png)
+![](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/druq-tables.png)
 
 ### Class Proposal Diagram
 
