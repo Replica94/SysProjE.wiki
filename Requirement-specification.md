@@ -69,7 +69,7 @@ Niilo Kuokkanen (Senior Lecturer, School of Health and Social Studies)
 
 ## Stakeholder map
 
-![](http://student.labranet.jamk.fi/~H8652/Projectcourse/Stakeholdermap2.png)
+![](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/Stakeholdermap2.png)
 
 ## General Customer Journey
 
@@ -154,7 +154,7 @@ Other features shall be added when it is deemed necessary. These are the most im
 
 ## Use cases
 
-![](http://student.labranet.jamk.fi/~H8652/Projectcourse/Usecase.png)
+![](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/Usecase.png)
 
 ### Use case 1
 
@@ -272,7 +272,7 @@ The following diagram does not necessarily represent the final class structure. 
 ### Deployment diagram
 
   
-![](http://student.labranet.jamk.fi/~H8652/Projectcourse/Deployment.png)
+![](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/Deployment.png)
 
 
 ## Risk based testing plan
