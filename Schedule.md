@@ -2,7 +2,7 @@
 
 Our ***Gantt-chart*** can be found below
 
-[![](http://student.labranet.jamk.fi/~H8805/projekti/gantter.png)](http://student.labranet.jamk.fi/~H8805/projekti/gantter.png)
+[![](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/gantter.png)](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/gantter.png)
 
 **Specific dates for various project milestones**
 
