@@ -42,7 +42,8 @@
 | 23.3. | 2 | Project Management Team meeting |
 | 30.3. | 3 | Project work |
 | 4.4. | 5 | Project work |
-| **Hours total** | **95** |  |
+| 6.4. | 2 | Project work |
+| **Hours total** | **97** |  |
 
 ## Risto Karjalainen
 
@@ -92,7 +93,8 @@
 | 30.3. | 1 | Debugging |
 | 4.4. | 1 | Documentation |
 | 4.4. | 5 | Project work |
-| **Hours total** | **88** |  |
+| 6.4. | 2 | Project work |
+| **Hours total** | **90** |  |
 
 ## Lauri Korte
 
@@ -134,7 +136,8 @@
 | 23.3. | 2 | Project Management Team meeting |
 | 30.3. | 3 | Project work |
 | 4.4. | 5 | Project work |
-| **Hours total** | **86** |  |
+| 6.4. | 2 | Project work |
+| **Hours total** | **88** |  |
 
 ## Antti Mäkelä
 
@@ -177,7 +180,8 @@
 | 23.3. | 2 | Project Management Team meeting |
 | 30.3. | 3 | Project work |
 | 4.4. | 5 | Project work |
-| **Hours total** | **89** |  |
+| 6.4. | 2 | Project work |
+| **Hours total** | **91** |  |
 
 ## Santeri Taponen
 
@@ -214,4 +218,5 @@
 | 23.3. | 2 | Project Management Team meeting |
 | 30.3. | 3 | Project work |
 | 4.4. | 5 | Project work |
-| **Hours total** | **75** |  |
+| 6.4. | 2 | Project work |
+| **Hours total** | **77** |  |
