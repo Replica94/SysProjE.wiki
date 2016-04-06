@@ -1,6 +1,6 @@
 ### E-Team Project  2016
 
-![E-Team](https://raw.githubusercontent.com/Replica94/SysProjE/master/logo.png)
+![E-Team](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/logo.png)
 
 | What | Who's to blame | What else | Other things of note | 
 |:----:|:----:|:-----:|:-----:|:-----:|
