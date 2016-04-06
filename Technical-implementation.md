@@ -48,8 +48,8 @@ The following technologies are used troughout the project.
 ## Database overview
 The database used in the project is showed below. It is described in Finnish so for those who want to know the English translation, we advice to contact one of the members of the E-Team.
  
-![](http://student.labranet.jamk.fi/~H9132/druq/druq.png)
-![](http://student.labranet.jamk.fi/~H9132/druq/druq-tables.png)
+![](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/druq.png)
+![](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/druq-tables.png)
 
 ## Testing environment
 Testing was carried out by our fine Testing Division of the E-Team. Testing happened whenever new changes were made. This way no errors should have found its way to our program.
