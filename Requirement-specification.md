@@ -295,7 +295,7 @@ This is the rough order in which the various functionalities will be released. M
 
 ### Roadmap
 
-[![Roadmap](http://student.labranet.jamk.fi/~H8805/projekti/roadmap.PNG)](http://student.labranet.jamk.fi/~H8805/projekti/roadmap.PNG)
+[![Roadmap](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/roadmap.PNG)](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/roadmap.PNG)
 
 ## Release schedule
   * Final product in late April.
