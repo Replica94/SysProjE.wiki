@@ -252,7 +252,7 @@ The software design will be carried to execution at the start of the development
 
 The following diagram does not necessarily represent the final class structure. However it may be a road-map for further class design. The classes in this diagram also may not present actual class, only an encapsulated portion of the software.
 
-![](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/Classdiagram.PNG)
+![](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/classdiagram.PNG)
 * Account Database Helper
   * Handles connection to the account database. 
   * Performs authentication and provides account information.
