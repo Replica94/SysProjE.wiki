@@ -5,7 +5,7 @@ Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on nyk
 tv:NarsuMan
 -->
 ## Technical Documentation about Implementation
-  * Version number: **0.0.303**
+  * Version number: **0.0.329**
   * Classification: **Public**
   * Persons in charge:
     * E-team: **Eppu Heilimo, Manager**
