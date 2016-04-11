@@ -6,7 +6,7 @@ Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. http://www.cs.tut
 Kiitokset alkuperäisen tekijöille!
 
 #Table of contents
-1 Introduction
+- 1 Introduction
     - 1.1 Purpose and coverage
     - 1.2 Product and environment
     - 1.3	Expressions, conventions and abbreviations
