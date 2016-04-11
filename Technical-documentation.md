@@ -34,8 +34,6 @@ Kiitokset alkuperäisen tekijöille!
 ***
 
 ## 1. Introduction
-Luku antaa yleiskuvan suunnittelusta.
-
 ### 1.1	Purpose and coverage
 This documentation is designed to be public documentation about the project and the product made during the Spring 2016. 
 
