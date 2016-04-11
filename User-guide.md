@@ -1,6 +1,3 @@
-The ***User Guide*** shall be stationed on this very page. It shall be added when deemed necessary, which might be quite soon, actually.
-
-
 # User guide
 
 ## Contents
@@ -31,7 +28,7 @@ After registering you can login using your username and password. Alternatively 
 
 #### Main menu
 
-On the main menu you can start a new game by clicking the new game button. You can also logout of the game by clicking the logout button. Game sounds can also muted by clicking the little note on the upper left corner.
+On the main menu you can start a new game by clicking the new game button. You can also logout of the game by clicking the logout button. Game sounds can also muted by clicking the little note on the upper left corner. On the top of the screen you can also see the username you have logged in on.
 
 ![Main menu](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/MainMenuUG.PNG)
 
