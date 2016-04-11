@@ -7,29 +7,29 @@ Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. http://www.cs.tut
 Kiitokset alkuperäisen tekijöille!
 -->
 #Table of contents
-- 1 Introduction
+- **1 Introduction**
     - 1.1 Purpose and coverage
     - 1.2 Product and environment
     - 1.3	Expressions, conventions and abbreviations
     - 1.4	References
     - 1.5	Overview 
-- 2 System overview
+- **2 System overview**
     - 2.1 Application domain
     - 2.2	System and its environment
     - 2.3	Hardware environment
     - 2.4	Software environment
     - 2.5	Preconditions
     - 2.6	Contracts and standards
-- 3 Architecture description
+- **3 Architecture description**
     - 3.1	Design principles
     - 3.2 Software architecture, modules and processes
     - 3.3 Database architecture
 	- 3.4	Bug and exception procedures
-- 4 Module, class and process descriptions
-- 5 Outside components and technical solutions
-- 6 Abandoned solutions
-- 7 Follow-up development
-- 8 Anything else worth of notice
+- **4 Module, class and process descriptions**
+- **5 Outside components and technical solutions**
+- **6 Abandoned solutions**
+- **7 Follow-up development**
+- **8 Anything else worth of notice**
 
 ***
 
