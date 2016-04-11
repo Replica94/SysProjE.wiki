@@ -66,3 +66,9 @@ After choosing the correct medicine, you will be required complete a small calcu
 ![GameOver](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/GameOverUG.PNG)
 
 The game ends when you either choose the wrong medicine or answer the calculation wrong. The game will also end if the line grows too big.
+
+#### Feedback
+
+If you have any feedback to give us, you can do so by clicking the feedback button in the lower in the right corner
+
+![Feedback](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/FeedbackUG.PNG)
