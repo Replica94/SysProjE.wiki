@@ -12,7 +12,12 @@ Kiitokset alkuperäisen tekijöille!
     1.3	Expressions, conventions and abbreviations
     1.4	References
     1.5	Overview 
-## 1.Introduction
+### 2 System overview
+    2.1 Application domain
+    2.2	System and its environment
+    2.3	Hardware environment
+2.4	Software environment
+## 1. Introduction
 Luku antaa yleiskuvan suunnittelusta.
 
 ### 1.1	Purpose and coverage
