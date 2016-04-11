@@ -43,7 +43,7 @@ Myös mahdolliset liitteet kuvaillaan tässä, esim. liitteet 1-4 sisältävät 
 ## 2 System overview
 Luvussa esitetään toteutettavan järjestelmän yleiskuvaus, johdatus asi-akkaan ympäristöön ja sovellusalueeseen.
 
-### 2.1	Application field
+### 2.1	Application domain
 Kuvataan ympäristö, johon tuote tai järjestelmä liittyy. Esimerkiksi TUT:n opintotoimiston salivarausjärjestelmä.
 
 ### 2.2	System and its environment
