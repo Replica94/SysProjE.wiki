@@ -30,6 +30,8 @@ Kiitokset alkuperäisen tekijöille!
 - 7 Follow-up development
 - 8 Anything else worth of notice
 
+***
+
 ## 1. Introduction
 Luku antaa yleiskuvan suunnittelusta.
 
