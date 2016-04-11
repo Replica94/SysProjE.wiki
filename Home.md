@@ -5,7 +5,7 @@
 | What | Who's to blame | What else | Other things of note | 
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Schedule](schedule) | Lauri | | | |
-| [Status](project-status) | Eppu |   | | Try to keep up, Eppu. |
+| [Status](project-status) | Eppu |   | Try to keep up, Eppu. | |
 | [Working hours](working-hours) | Lauri | | | |
 | [Project team](project-team) |  | | | |
 | [Project plan](project-plan) | Eppu | | | |
