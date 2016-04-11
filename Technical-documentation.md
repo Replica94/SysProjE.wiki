@@ -21,9 +21,10 @@ Määritetään suunnittelun kattavuus suhteessa määrittelyyn. Mikäli suunnit
 ### 1.2	Product and environment
 The product name was decided to be The Medicutor. This product is designed to work as studying program for the students of the JAMK School of Health and Social Studies. The product will help these students in their endeavours to learn the basics and the advanced things of healthcare. Users mostly consists of 1st to 4th year students.
 
-The product is designed to work on a browser, primaly on the PC environment. The mobile devices shall have the support in the process.
+The product is designed to work on a browser, primarily on the PC environment. The mobile devices shall have the support in the process.
 
 ### 1.3	Expressions, conventions and abbreviations
+The following list contains all the needed information about
 Selitetään aakkosjärjestyksessä sanat ja käsitteet, jotka eivät ole lukijal-le tuttuja, tai joiden voidaan ajatella tuottavan sekaannuksia erikoisella käytöllään tai jotka eivät yleisesti ole tiedossa. Nämä kannattaa esittää aakkosjärjestyksessä. Esim. ASCII-merkistöstä ilmoitetaan, onko se 7-bittinen (esim. ISO 10646) tai 8-bittinen (esim. ISO 8859-1).
 
 ### 1.4	References
