@@ -5,7 +5,6 @@ Memos of the team
 * [Lauri](laurin-memo)
 * [Eppu](Epun-memo)
 * [Antti](Antin-memo)
-
-* [Kysymyksiä](Kysymyksiä)
+  * [Kysymyksiä](Kysymyksiä)
 
 **Need to know more about *Markdown*? Check out [this link.](http://rmarkdown.rstudio.com/authoring_basics.html)**
