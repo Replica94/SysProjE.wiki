@@ -1,10 +1,11 @@
+<!--
 Pohja löytyy täältä. https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/suunnitteludokumentaation-pohja.md
 # Lähde
 
 Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. http://www.cs.tut.fi/ohj/dokumenttipohjat/pohjat/suunnittelu/hytt_drsuunnittelu.doc
 
 Kiitokset alkuperäisen tekijöille!
-
+-->
 #Table of contents
 - 1 Introduction
     - 1.1 Purpose and coverage
