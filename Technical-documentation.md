@@ -10,7 +10,7 @@ Kiitokset alkuperäisen tekijöille!
 Luku antaa yleiskuvan suunnittelusta.
 
 ### 1.1	Purpose and coverage
-This documentation is designed to be public documentation about the project and the product made during the Spring 2016.
+This documentation is designed to be public documentation about the project and the product made during the Spring 2016. Technical documentation is for those who might want to know something about the process and the product itself. It will also tell everything about the primary technologies used during the 
 
 Esitetään dokumentin tarkoitus, miksi se on tehty ja mihin tarkoituk-seen ja kenelle se on tarkoitettu (oman firman toteutusporukka vai ali-hankkija vai kuka).
 Luetellaan, mitä asioita dokumentissa kuvataan; varsinkin jos lukija ei ole tottunut lukemaan suunnitteludokumentteja.
