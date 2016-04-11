@@ -16,7 +16,20 @@ Kiitokset alkuperäisen tekijöille!
     2.1 Application domain
     2.2	System and its environment
     2.3	Hardware environment
-2.4	Software environment
+    2.4	Software environment
+    2.5	Preconditions
+    2.6	Contracts and standards
+### 3 Architecture description
+    3.1	Design principles
+    3.2 Software architecture, modules and processes
+    3.3 Database architecture
+    3.4	Bug and exception procedures
+### 4 Module, class and process descriptions
+### 5 Outside components and technical solutions
+### 6 Abandoned solutions
+### 7 Follow-up development
+### 8 Anything else worth of notice
+
 ## 1. Introduction
 Luku antaa yleiskuvan suunnittelusta.
 
