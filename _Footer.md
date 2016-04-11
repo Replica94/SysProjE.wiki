@@ -1,1 +1,2 @@
-|:--E-Team wiki--:|
+|:----:|
+| E-Team wiki |
