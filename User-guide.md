@@ -69,6 +69,6 @@ The game ends when you either choose the wrong medicine or answer the calculatio
 
 #### Feedback
 
-If you have any feedback to give us, you can do so by clicking the feedback button in the lower in the right corner
-
 ![Feedback](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/FeedbackUG.PNG)
+
+If you have any feedback to give us, you can do so by clicking the feedback button in the lower in the right corner.
