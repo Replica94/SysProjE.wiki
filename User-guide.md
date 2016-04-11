@@ -55,10 +55,12 @@ While in the medicine cabinet, choose the medicine needed by the customer. You c
 
 #### Desk
 
+![Caculation](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/CalculationUG.PNG)
+
 After choosing the correct medicine, you will be required complete a small calculation on the amount of medicine to be given to the customer. If your answer is correct, you will get points based on how quickly you completed the tasks. If you fail the calculation the game will end.
 
 #### Game over
 
-![Medicinecabinet](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/GameOverUG.PNG)
+![GameOver](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/GameOverUG.PNG)
 
 The game ends when you either choose the wrong medicine or answer the calculation wrong. The game will also end if the line grows too big.
