@@ -43,7 +43,8 @@
 | 30.3. | 3 | Project work |
 | 4.4. | 5 | Project work |
 | 6.4. | 2 | Project work |
-| **Hours total** | **97** |  |
+| 11.4. | 4 | Project work, final honing |
+| **Hours total** | **101** |  |
 
 ## Risto Karjalainen
 
@@ -94,7 +95,8 @@
 | 4.4. | 1 | Documentation |
 | 4.4. | 5 | Project work |
 | 6.4. | 2 | Project work |
-| **Hours total** | **90** |  |
+| 11.4. | 4 | Project work, final honing |
+| **Hours total** | **94** |  |
 
 ## Lauri Korte
 
@@ -137,7 +139,8 @@
 | 30.3. | 3 | Project work |
 | 4.4. | 5 | Project work |
 | 6.4. | 2 | Project work |
-| **Hours total** | **88** |  |
+| 11.4. | 4 | Project work, final honing |
+| **Hours total** | **92** |  |
 
 ## Antti Mäkelä
 
@@ -181,7 +184,8 @@
 | 30.3. | 3 | Project work |
 | 4.4. | 5 | Project work |
 | 6.4. | 2 | Project work |
-| **Hours total** | **91** |  |
+| 11.4. | 4 | Project work, final honing |
+| **Hours total** | **95** |  |
 
 ## Santeri Taponen
 
@@ -219,4 +223,5 @@
 | 30.3. | 3 | Project work |
 | 4.4. | 5 | Project work |
 | 6.4. | 2 | Project work |
-| **Hours total** | **77** |  |
+| 11.4. | 4 | Project work, final honing |
+| **Hours total** | **81** |  |
