@@ -55,4 +55,8 @@ While in the medicine cabinet, choose the medicine needed by the customer. You c
 
 #### Desk
 
-After choosing the correct medicine, you will be required complete a small calculation on the amount medicine to be given to the customer. If your answer is correct, you will get points based on how quickly you completed the tasks. If you fail the calculation the game will end.
+After choosing the correct medicine, you will be required complete a small calculation on the amount of medicine to be given to the customer. If your answer is correct, you will get points based on how quickly you completed the tasks. If you fail the calculation the game will end.
+
+#### Game over
+
+![Medicinecabinet](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/GameOverUG.PNG)
