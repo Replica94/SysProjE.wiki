@@ -42,7 +42,7 @@ On the desk customers form a line and wait to be served. Click the prescription 
 
 ![Medicinecabinet](https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/MedicineCabinetUG.PNG)
 
-While in the medicine cabinet, choose the medicine needed by the customer. You can get more information about the medicine  by clicking the medicine container. This will bring up a label that contains the name, strength and the effective agent of the medicine. You can also check the prescription if needed by clicking the prescription button on the bottom. After choosing the correct medicine click the confirm button next to the label. This will take you back to the desk. You can also exit the cabinet anytime by clicking the return button in the lower left corner.
+While in the medicine cabinet, choose the medicine needed by the customer. You can get more information about the medicine  by hovering your mouse over the medicine container. This will bring up a label that contains the name, strength and the effective agent of the medicine. You can also check the prescription if needed by clicking the prescription button on the bottom. After choosing the correct medicine click the confirm button next to the label. This will take you back to the desk. You can also exit the cabinet anytime by clicking the return button in the lower left corner.
 
 #### Desk
 
