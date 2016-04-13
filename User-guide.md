@@ -1,11 +1,5 @@
 # User guide
 
-## Contents
-
- * Introduction
- * Quick start
- * ...
-
 
 ### Introduction
 
