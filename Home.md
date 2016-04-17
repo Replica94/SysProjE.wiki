@@ -18,7 +18,7 @@
 | [User guide](user-guide) | Santeri | | In progress | |
 | [Checklist](checklist) | | | | Take no notice |
 | [Memos](memos) | | | | |
-| **[Final report](final-report)** | **E-Team** | Divide the report to smaller parts | Team members shall write about things they are assigned to |
+| **[Final report](final-report)** | **E-Team** | **Divide the report to smaller parts** | **Team members shall write about things they are assigned to** |
 
 
 
