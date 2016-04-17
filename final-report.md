@@ -22,6 +22,8 @@
 * LÄHTEET
 * LIITTEET
 
+***
+
 
 1. JOHDANTO	
 < Loppuraportissa tulee ensisijaisesti vastata kysymyksiin: mitä ja miten tehtiin, miksi tehtiin, missä onnistuttiin, mikä meni pieleen, miksi ja miten ongelmat ratkaistiin ja mitä itse asiassa opittiin.>
