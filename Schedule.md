@@ -17,3 +17,4 @@ Our ***Gantt-chart*** can be found below
 | **23.3.** | 12:15 | D406.1 | Project Management Team meeting :grey_exclamation: | Be there on time :grey_exclamation: | :ok: |
 | **28.3.** | **-** | **-** | **Project team shan't assemble** :grey_exclamation: | **It's Easter** :grey_exclamation: | :ok: |
 | **13.4.** | 12:15 | D406.1 | Product presentation | Be there :grey_exclamation: | :ok: |
+| **25.4.** | *12:15** | **D431 (TBC)** | **Final presentation** | **Final report + else must be DONE** |  |
