@@ -1,6 +1,6 @@
 # Final report
 
-This report needs to be in English, just like everything else in this Wiki!
+**This report needs to be in English, just like everything else in this Wiki!**
 
 ### SISÄLTÖ
 * 1. JOHDANTO
