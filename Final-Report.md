@@ -40,9 +40,9 @@
 
 3. ONGELMAT JA NIIDEN RATKAISUT
 < ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)>
-3.1.1.	Ongelmat suunnittelussa
-3.1.2.	Ongelmat toteutuksessa
-3.1.3.	Muut ongelmat tai toteutuneet riskit ja niiden käsittely
+* 3.1.1.	Ongelmat suunnittelussa
+* 3.1.2.	Ongelmat toteutuksessa
+* 3.1.3.	Muut ongelmat tai toteutuneet riskit ja niiden käsittely
 
 
 4. YHTEENVETO
