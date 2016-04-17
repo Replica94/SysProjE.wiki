@@ -1,6 +1,6 @@
 # Final report
 
-SISÄLTÖ
+### SISÄLTÖ
 * 1. JOHDANTO
 * 2. TEHTÄVÄ, TAVOITE, TULOKSET
   * 2.1. Yhteenveto projektin toteumasta
