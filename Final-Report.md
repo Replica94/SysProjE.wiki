@@ -108,6 +108,8 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 • ongelmiin
 • ote projektista sen eri vaiheissa
 • palautehakuisuus
+**Lauri**
+Asenteeni tätä projektia kohtaan tämän kevään aikana on ollut positiivinen. Olen ollut avoin uusille asioille sekä ongelmille, joita oli odotettavissa jo alkumetreiltä asti. Mikään ei kuitenkaan ollut ylitsepääsemätöntä.
 
 #### 4.2.5. Tulos
 Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuolisten hyödyksi
