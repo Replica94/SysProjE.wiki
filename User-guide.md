@@ -3,7 +3,7 @@
 
 ### Introduction
 
-Welcome to the user guide for the medicine calculation game Medicutor. This guide will guide(pun intended) you on how to register, login and play the game. 
+Welcome to the user guide for the medicine calculation game Medicutor. This guide will guide (pun intended) you on how to register, login and play the game. 
 
 ### Quick start
 
