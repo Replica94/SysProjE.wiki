@@ -18,8 +18,8 @@
     * 4.2.5. Tulos
     * 4.2.6. Potentiaalinen liiketoiminta
     * 4.3. Arvosanaehdotukset
-* LÄHTEET
-* LIITTEET
+* 5. LÄHTEET
+* 6. LIITTEET
 
 ***
 
