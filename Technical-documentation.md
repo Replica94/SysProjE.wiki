@@ -250,10 +250,10 @@ Jokaisesta moduulista kuvataan sen tehtävä, liittymät muihin osiin, ra-japint
 ### 4.1 Engine
 
 ### 4.1.1 Description 
-The engine operates and updates all the **GameObject**s. It also manages input processing, depth sorting and drawing the objects. These functionalities are located within the module Engine and are described further in the comments.  
+The engine operates and updates all the **GameObject**s. It also manages input processing, depth sorting and drawing the objects. These functionalities are located within the module Engine and are described further in the comments. While the Engine might be considered a separate module, it is highly intervowen with other, static components like the HTML5 canvas.
 
 ### 4.1.2 Interface
-The Engine operates outwards with HTML5 2d canvas drawing. Engine updates and performs some necessary functionalities for all GameObjects added to it's updated queue. 
+The Engine operates outwards with HTML5 2d canvas drawing. The game uses HTML5 2d canvas for rendering the game. Management of this context occurs within canvas.js script. Engine updates and performs some necessary functionalities for all GameObjects added to it's updated queue.
 
 ### 4.1.3 Interface functions
 Tässä kuvataan erikseen omassa alakohdassaan jokainen rajapintafunk-tio:
