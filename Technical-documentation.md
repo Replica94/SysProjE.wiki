@@ -135,14 +135,14 @@ NOTE: When deleting rows from the account table, it is necessary to first
 delete rows from auth_token and score that belong to the user
 that is to be deleted.
 
-`CREATE TABLE account
+```CREATE TABLE account
 (
     id serial NOT NULL,
     username character varying(20),
     pwhash character varying(255),
     CONSTRAINT account_pkey PRIMARY KEY (id),
     CONSTRAINT account_username_key UNIQUE (username)
-);`
+);```
 
 | Field    | Description                                         |
 | -------- | --------------------------------------------------- |
@@ -155,7 +155,7 @@ that is to be deleted.
 The auth_token table holds tokens that are used to authorize the user
 with the *remember me*-functionality.
 
-`CREATE TABLE auth_token
+```CREATE TABLE auth_token
 (
     id serial NOT NULL,
     userid serial NOT NULL,
@@ -165,7 +165,7 @@ with the *remember me*-functionality.
     CONSTRAINT auth_token_pkey PRIMARY KEY (id),
     CONSTRAINT auth_token_userid_fkey FOREIGN KEY (userid)
         REFERENCES account (id) 
-);`
+);```
 
 | Field    | Description                                         |
 | -------- | --------------------------------------------------- |
@@ -179,7 +179,7 @@ with the *remember me*-functionality.
 
 The score table holds player scores.
 
-`CREATE TABLE score
+```CREATE TABLE score
 (
     id serial NOT NULL,
     accountid serial NOT NULL,
@@ -189,7 +189,7 @@ The score table holds player scores.
     CONSTRAINT score_pkey PRIMARY KEY (id),
     CONSTRAINT score_account_fkey FOREIGN KEY (accountid)
         REFERENCES account (id)
-);`
+);```
 
 | Field      | Description                                                          |
 | ---------- | -------------------------------------------------------------------- |
