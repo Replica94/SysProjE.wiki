@@ -91,7 +91,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
-| **Lauri** | Mielestäni projektimme oli suunniteltu tarpeeksi hyvin, jotta siitä voitiin lähteä kehittämään jotain oikeaa tuotosta. Tästä voidaan olla eri mieltä, mutta tämä on minun mielipiteeni. Suunnitelmaa päivitettiin tarvittaessa, muttei liikoja; myös vaatimusmäärittely koki muutoksia projektin edetessä. Sihteerinä tehtäväni oli hoitaa dokumenttien tuotot; niiden tuli olla ajoissa tehtynä sekä itseni että toisen dokumentoijan osalta. |
+| **Lauri** | Mielestäni projektimme oli suunniteltu tarpeeksi hyvin, jotta siitä voitiin lähteä kehittämään jotain oikeaa tuotosta. Tästä voidaan olla eri mieltä, mutta tämä on minun mielipiteeni. Suunnitelmaa päivitettiin tarvittaessa, muttei liikoja; myös vaatimusmäärittely koki muutoksia projektin edetessä. Sihteerinä tehtäväni oli hoitaa dokumenttien tuotot; niiden tuli olla ajoissa tehtynä sekä itseni että toisen dokumentoijan osalta. Dokumenttien teko onnistui hyvin, ei valittamista. |
 | **Risto** | Projekti seurasi suunnitelmaa hyvin, mutta resurssit loppuivat kesken. Työmäärän arviointi oli ehkä puutteellista. Lopputuote edusti kuitenkin visiotamme hyvin, muutamia ominaisuuksia jäi vain puuttumaan. |
 
 #### 4.2.3. Vuorovaikutus
@@ -148,6 +148,7 @@ Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmi
 | Ryhmäläinen | Kommentti |
 | --- | --- |
 | **Risto** | En ole kiinnostunut yrittäjyydestä. |
+| **Lauri** | Yrittäjyys ei ole kiinnostuksen kohde tässä vaiheessa. |
 
 #### 4.2.7. Arvosanaehdotukset
 <Voitte jakaa arvosanaehdotuksen ryhmän sisällä siten, että joku enemmän töitä tehnyt saisi paremman arvosanan>
@@ -155,6 +156,7 @@ Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmi
 | Ryhmäläinen | Kommentti |
 | --- | --- |
 | **Risto** | kaikille 5 |
+| **Lauri** | Kaikki ryhmäläiset ansaitsevat kurssista arvosanan 5 |
 
 ## 5. LÄHTEET
 
