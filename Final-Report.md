@@ -154,7 +154,7 @@ Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmi
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
-| **Risto** | 5 kaikille |
+| **Risto** | kaikille 5 |
 
 ## 5. LÄHTEET
 
