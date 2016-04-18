@@ -29,7 +29,7 @@ Tämä loppuraportti on kirjoitettu keväällä 2016 tehdyn projektin pohjalta. 
 
 Seuraava dokumentti tulee pitämään sisällään kaiken tiedon projektin etenemisestä, ryhmän toiminnasta sekä lopullisista valinnoista. Dokumentti on tarkoitettu itse E-Teamin käyttöön sekä kurssin vastaavien henkilöiden ja asiakkaan luettavaksi arvostelua varten.
 
-2. TEHTÄVÄ, TAVOITE, TULOKSET
+## 2. TEHTÄVÄ, TAVOITE, TULOKSET
 2.1. Yhteenveto projektin toteumasta
 <Koko projektin toteuma (projektisuunnitelman tavoitteisiin ja tehtäviin peilaten): mitä piti tehdä (eli kertokaa ensin lyhyesti projektin tavoite/tarkoitus), mitä tehtiin (liitteenä voi olla projektin tulosten yhteenveto), miten onnistuttiin>
 
