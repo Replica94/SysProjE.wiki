@@ -143,7 +143,8 @@ CREATE TABLE account
     pwhash character varying(255),
     CONSTRAINT account_pkey PRIMARY KEY (id),
     CONSTRAINT account_username_key UNIQUE (username)
-);```
+);
+```
 
 | Field    | Description                                         |
 | -------- | --------------------------------------------------- |
@@ -167,7 +168,8 @@ CREATE TABLE auth_token
     CONSTRAINT auth_token_pkey PRIMARY KEY (id),
     CONSTRAINT auth_token_userid_fkey FOREIGN KEY (userid)
         REFERENCES account (id) 
-);```
+);
+```
 
 | Field    | Description                                         |
 | -------- | --------------------------------------------------- |
@@ -192,7 +194,8 @@ CREATE TABLE score
     CONSTRAINT score_pkey PRIMARY KEY (id),
     CONSTRAINT score_account_fkey FOREIGN KEY (accountid)
         REFERENCES account (id)
-);```
+);
+```
 
 | Field      | Description                                                          |
 | ---------- | -------------------------------------------------------------------- |
