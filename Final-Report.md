@@ -25,8 +25,12 @@
 
 
 1. JOHDANTO	
-< Loppuraportissa tulee ensisijaisesti vastata kysymyksiin: mitä ja miten tehtiin, miksi tehtiin, missä onnistuttiin, mikä meni pieleen, miksi ja miten ongelmat ratkaistiin ja mitä itse asiassa opittiin.>
-< Kerro johdannossa aluksi lyhyesti mihin projektiin tämä dokumentti liittyy, mitä osapuolia projektissa oli mukana (projektin organisaatio) ja mikä on tämän dokumentin tarkoitus ja sisältö>
+<!-- < Loppuraportissa tulee ensisijaisesti vastata kysymyksiin: mitä ja miten tehtiin, miksi tehtiin, missä onnistuttiin, mikä meni pieleen, miksi ja miten ongelmat ratkaistiin ja mitä itse asiassa opittiin.>
+< Kerro johdannossa aluksi lyhyesti mihin projektiin tämä dokumentti liittyy, mitä osapuolia projektissa oli mukana (projektin organisaatio) ja mikä on tämän dokumentin tarkoitus ja sisältö> -->
+
+Tämä loppuraportti on kirjoitettu keväällä 2016 tehdyn projektin pohjalta. Tämän projektin tarkoituksena oli tuottaa Jyväskylän ammattikorkeakoulun Hyvinvointiyksikön käyttöön eräänlainen lääkepeli, josta opiskelijat voisivat saada hyötyä opiskeluihinsa. Tuotteen tilaajana toimi Hyvinvointiyksikön Niilo Kuokkanen, projektin vastaavana henkilönä Marko "Narsuman" Rintamäki sekä projekti tiimin vastaavana henkilönä E-Teamin Eppu Heilimo. 
+
+Seuraava dokumentti tulee pitämään sisällään kaiken tiedon projektin etenemisestä, ryhmän toiminnasta sekä lopullisista valinnoista. Dokumentti on tarkoitettu itse E-Teamin käyttöön sekä kurssin vastaavien henkilöiden ja asiakkaan luettavaksi arvostelua varten.
 
 2. TEHTÄVÄ, TAVOITE, TULOKSET
 2.1. Yhteenveto projektin toteumasta
