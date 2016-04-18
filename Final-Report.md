@@ -70,6 +70,9 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 • kriisit ja niistä selviäminen 
 • oman työn kriittinen kehittäminen
 
+* **Lauri**
+  * *"Toimiessani projektiryhmän sihteerinä"*
+
 #### 4.2.2. Suunnitelmallisuus (projektityöskentely) 
 • suunnitelmat
 • mitä tehty?
