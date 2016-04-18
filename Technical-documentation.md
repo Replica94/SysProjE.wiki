@@ -264,15 +264,6 @@ Tässä kuvataan erikseen omassa alakohdassaan jokainen rajapintafunk-tio:
   * Jälkiehdot: kuvataan, mikä ohjelman tila on funktion kutsun jäl-keen (mm. sivuvaikutukset).
   * Virhetilanteet: poikkeukset ja muut virhetilanteet, toiminta kun esiehdot eivät kutsuttaessa pidä paikkaansa
 
-### 4.1.4 Module implementation
-Tarvittaessa voidaan antaa ohjeita toteutusta varten, esimerkiksi:
-  * Ajatuksia moduulin sisäisten tietorakenteiden toteutuksesta.
-  * Ajatuksia käytettävistä algoritmeista. 
-  * Tiedossa olevat mahdollisesti uudelleenkäytettävät komponen-tit.
-  * Mikäli moduuli on monimutkainen, voidaan käyttää pseudokoodia, ak-tiviteettikaavioita yms. Tarvittaessa voidaan tehdä erillinen moduuli-suunnitteludokumentti.
-
-### 4.1.5 Error handling
-Kuvataan virheiden ja poikkeusten käsittely moduulitasolla.
 
 ## 5 Outside components and technical solutions
 Mikäli on valmisosia eli ulkopuolisia komponentteja, niin sellaisista se-lostetaan:
