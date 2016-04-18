@@ -57,7 +57,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 ### 4.2. Itsearviointi
 <Arvioikaa seuraavia:
 
-#### 4.2.1.	Ryhmätyö
+#### 4.2.1. Ryhmätyö
 • projektipäällikkyys (ei henkilöön kohdistuvaa, vaan yleisemmällä tasolla)
 • erilaisuuden hyödyntäminen
 • ongelmanratkaisu (ei pelkästään teknisten ongelmien ratkaisemista, viestintä ym.)
