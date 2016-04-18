@@ -46,8 +46,8 @@ Seuraava dokumentti tulee pitämään sisällään kaiken tiedon projektin etene
 * 3.1.3.	Muut ongelmat tai toteutuneet riskit ja niiden käsittely
 
 
-4. YHTEENVETO
-4.1. Keskeiset opit
+## 4. YHTEENVETO
+### 4.1. Keskeiset opit
 <!--Opitut asiat esim. henkilöittäin ja/tai vaiheittain
 Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)-->
 
@@ -55,7 +55,7 @@ Projektityökentelyn aikana keväällä 2016 olemme oppineet toimimaan paremmin 
 	
 Seuraavassa osassa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset itsearvioinnit onnistumisistaan ja epäonnistumisissaan kurssissa sekä projektityössä.
 
-4.2. Itsearviointi
+### 4.2. Itsearviointi
 <Arvioikaa seuraavia:
 
 4.2.1.	Ryhmätyö
