@@ -71,7 +71,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 • oman työn kriittinen kehittäminen
 
 * **Lauri**
-  * *"Toimiessani projektiryhmän sihteerinä"*
+  * *"Toimiessani projektiryhmän sihteerinä olen oppinut toimimaan projektipäällikön oikeana kätenä. Olen oppinut kirjoittamaan virallisia projektidokumentteja"*
 
 #### 4.2.2. Suunnitelmallisuus (projektityöskentely) 
 • suunnitelmat
