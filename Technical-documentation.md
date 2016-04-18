@@ -199,9 +199,10 @@ for more detailed information about the database and its fields.
 	
 ### 3.3	Bug and exception procedures
 
-#### JavaScript thingy
 The exception protocols observed within JavaScript code are mostly absent. If modules or classes throw exceptions, no message is displayed to the user. Sometimes only feedback to the user is the apparent inoperability of certain functionalities, UI elements or the whole application. However, if a game object causes errors, the Engine catches them and redirects the message to browsers debugging log.
-. 
+
+The backend uses return value validation to control for errors.
+ 
 ## 4 Module/class/process descriptions
 
 ### 4.1 Engine
