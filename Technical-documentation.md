@@ -237,7 +237,7 @@ within the comments for each file.
 ## 5 Outside components and technical solutions
 The [W3.CSS](http://www.w3schools.com/w3css/) style definition is used for the interface of the login and register forms.
 
-Google's [ReCAPTCHA](https://www.google.com/recaptcha/intro/index.html) is used to prevent harmful account creation.
+Google's [reCAPTCHA](https://www.google.com/recaptcha/intro/index.html) is used to prevent harmful account creation.
 
 The application uses [Doorbell](https://doorbell.io/) to gather user feedback within the application.
 
