@@ -246,22 +246,7 @@ Tässä kuvataan erikseen omassa alakohdassaan jokainen rajapintafunk-tio:
 
 
 ## 5 Outside components and technical solutions
-Mikäli on valmisosia eli ulkopuolisia komponentteja, niin sellaisista se-lostetaan:
-  * mistä ne saadaan 
-  * mihin ne sijoitetaan 
-  * käyttö 
-  * muuta olennaista (jotta joku toinen osaisi koota sovelluksen tai lisätä ne mukaan). 
-Mikäli jotkin asiat poikkeavat projektin tavanomaisista työtavoista. "Alan tavanomaisista käytännöistä poikkeavat ratkaisut", joita alan työntekijä ei ehkä heti arvaisi. 
-Esimerkiksi seuraavia asioita, mikäli tarpeellista:
-  * suojaukset, turvallisuus
-  * varmistukset
-  * toipumiset
-  * ylläpidettävyys
-  * joustavuus
-  * siirrettävyys tai kannettavuus.
-Varsinkin jos on jokin erityinen tai poikkeava tapa tehdä jotakin. 
-Myös toteutusvälineet voidaan mainita tässä, mikäli se on todellakin oleellista kertoa jo tässä (suunnittelu) vaiheessa (harvinaista eikä suosi-teltavaa, esimerkiksi B-kääntäjän versio 2.77 joka tukee D-kirjastoa 4.56). Projektisuunnitelmassahan on tarkat tiedot toteutusvälineistä. 
-Esimerkiksi pystyykö ohjelma toipumaan automaattisesti sähkökatkois-ta tai käyttöjärjestelmän "kaatumisista"? -EI!!!
+The [W3.CSS](http://www.w3schools.com/w3css/) style definition is used for the interface of the login and register forms.
 
 	
 ## 6 Abandoned solutions
