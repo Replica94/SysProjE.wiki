@@ -96,7 +96,7 @@ Otetaan kantaa myös projektin aineiston luottamuksellisuuteen mikäli siitä on
 
 ## 3 Architecture description
 
-### 3.2 Software architecture, modules, processes and design
+### 3.1 Software architecture, modules, processes and design
 
 The game engine itself is written using JavaScript, with some assets loaded from JSON. The engine is written in a mix of procedural, functional and object-oriented programming style. The prototypical inheritance of JavaScript is exploited to produce class-based structures. 
 
@@ -105,13 +105,13 @@ The software is split into backend PHP module and javascript game. PHP module ha
 If future developements occur, the JavaScript implementation of the game engine might be subject to large scale refactoring. 
 
 
-### 3.3 Database architecture
+### 3.2 Database architecture
 
 Medicutor uses two separate databases: one for application data, 
 such as account names and passwords and player highscores; and 
 another database for constant medicine data.
 
-#### 3.3.1 Application database
+#### 3.2.1 Application database
 
 The application database uses PostgreSQL hosted on Heroku.
 It contains login related data and player highscores. It holds
@@ -198,7 +198,7 @@ CREATE TABLE score
 | added      | date and time when the score was achieved                            |
 
 
-#### 3.3.2 Drug database
+#### 3.2.2 Drug database
 
 The drug database is hosted on a VPS provided by Digital Ocean
 and uses MySQL. It contains medicine data that is queried from 
@@ -215,7 +215,7 @@ See [Fimea's page](http://www.fimea.fi/laakehaut_ja_luettelot/perusrekisteri)
 for more detailed information about the database and its fields.
 
 	
-### 3.4	Bug and exception procedures
+### 3.3	Bug and exception procedures
 
 #### JavaScript thingy
 The exception protocols observed within JavaScript code are mostly absent. If modules or classes throw exceptions, no message is displayed to the user. Sometimes only feedback to the user is the apparent inoperability of certain functionalities, UI elements or the whole application. However, if a game object causes errors, the Engine catches them and redirects the message to browsers debugging log.
