@@ -3,7 +3,7 @@
 * **1. JOHDANTO**
 * **2. TEHTÄVÄ, TAVOITE, TULOKSET**
   * 2.1. Yhteenveto projektin toteumasta
-  * 2.2.	Projektin onnistuminen (suunnitelma vs. toteutuma)
+  * 2.2. Projektin onnistuminen (suunnitelma vs. toteutuma)
 * **3. ONGELMAT JA NIIDEN RATKAISUT**
     * 3.1.1. Ongelmat suunnittelussa
     * 3.1.2. Ongelmat toteutuksessa
@@ -17,7 +17,7 @@
     * 4.2.4. Asenne
     * 4.2.5. Tulos
     * 4.2.6. Potentiaalinen liiketoiminta
-    * 4.3. Arvosanaehdotukset
+    * 4.2.7. Arvosanaehdotukset
 * **5. LÄHTEET**
 * **6. LIITTEET**
 
