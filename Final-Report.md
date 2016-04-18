@@ -123,6 +123,6 @@ Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmi
 #### 4.2.7. Arvosanaehdotukset
 <Voitte jakaa arvosanaehdotuksen ryhmän sisällä siten, että joku enemmän töitä tehnyt saisi paremman arvosanan>
 
-LÄHTEET
+## 5. LÄHTEET
 
-LIITTEET
+## 6. LIITTEET
