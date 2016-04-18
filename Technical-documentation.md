@@ -37,7 +37,7 @@ Kiitokset alkuperäisen tekijöille!
 
 ## 1. Introduction
 ### 1.1	Purpose and coverage
-This documentation is designed to be public documentation about the project and the product made during the Spring 2016. 
+This documentation is designed to be public documentation about the project and the product made during Spring 2016. 
 
 Technical documentation is for those who might want to know something about the process and the product itself. It will also tell everything about the primary technologies used during the 
 
@@ -46,9 +46,9 @@ Luetellaan, mitä asioita dokumentissa kuvataan; varsinkin jos lukija ei ole tot
 Määritetään suunnittelun kattavuus suhteessa määrittelyyn. Mikäli suunnittelu ei kata koko määrittelyä tulee se mainita tässä (eli mitä muita suunnitteluvaiheen dokumentteja on olemassa, esim. jos käyttö-liittymän tai tietokannan suunnittelu on irrotettu omiksi dokumenteik-seen).
 
 ### 1.2	Product and environment
-The product name was decided to be The Medicutor. This product is designed to work as studying program for the students of the JAMK School of Health and Social Studies. The product will help these students in their endeavours to learn the basics and the advanced things of healthcare. Users mostly consists of 1st to 4th year students.
+The product name was decided to be The Medicutor. This product is designed to work as studying program for the students of the JAMK School of Health and Social Studies. The product will help these students in their endeavours to learn the basics and the advanced things of healthcare. Users mostly consist of 1st to 4th year students.
 
-The product is designed to work on a browser, primarily on the PC environment. The mobile devices shall have the support in the process.
+The product is designed to work on a browser, primarily in the PC environment. The mobile devices shall have the support in the process.
 
 ### 1.3	Expressions, conventions and abbreviations
 The following list contains all the needed information about
@@ -95,21 +95,12 @@ Myös erilaiset direktiivit, viranomaismääräykset ja ohjeistot mainitaan, mik
 Otetaan kantaa myös projektin aineiston luottamuksellisuuteen mikäli siitä on aiheellista mainita. Luottamuksellisuuteen liittyviä asioita ovat esimerkiksi: jakelu, säilytys, vanhojen versioiden hävittäminen jne.
 
 ## 3 Architecture description
-Tämä on suunnitteludokumentin tärkein kohta. Luku sisältää asiat, jot-ka kaikkien järjestelmän toteutusta tekevien täytyy tietää ja ymmärtää. Luvussa kuvataan (perusteluineen) mm. suunnittelu¬periaatteet, tekno-logiavalinnat ja ohjelmiston arkkitehtuuri yleisesti.  Jaottelua alilukui-hin ei välttämättä kannata tehdä tässä esitetyllä tavalla, vaan kannattaa miettiä, mikä on kulloisessakin tapauksessa järkevin esitysjärjestys lu-vun asioille. Esimerkiksi kohdat 3.1 ja 3.2 kannattaa joskus yhdistää.
 
-### 3.1	Design principles
-Tässä kohdassa esitetään kehitettävän järjestelmän toteutuksen  ”pe-rusfilosofia”. Filosofia määrittelee mahdollisimman suppean ja yksin-kertaisen joukon peruskäsitteitä ja sääntöjä, joiden mukaan suunnittelu-päätöksiä nyt ja tulevaisuudessa tehdään. Peruskäsitteet ja säännöt voivat liittyä kohdan 3.2 arkkitehtuurikuvauksen joihinkin keskeisiin moduuleihin niin kiinteästi, että niiden kuvaus kannattaa siirtää tähän (tai jopa yhdistää kohdat 3.1 ja 3.2). Myös tehdyt teknologiavalinnat voivat olla osa ”sääntöjä”. Filosofian voi ajatella sisältävän järjestelmän toteutuksesta sellaiset asiat, jotka säilyvät (todennäköisesti) muuttu-mattomina koko elinkaaren ajan. Filosofia helpottaa toteuttajien keski-näistä kommunikointia ja yhdenmukaistaa suunnitteluratkaisuja järjes-telmän eri osissa. Esimerkkejä: 
-  * Ohjausjärjestelmä toteutetaan mikrokontrollerissa ilman käyttö-järjestelmätukea.
-  * Järjestelmä jakaantuu osiin seuraavasti: laitteisto¬abstraktio-kerros, käyttöjärjestelmäkerros ja sovellusmoduulikerros.
-  * Laitteistoabstraktiokerroksen tarkoituksena on piilottaa käytet-tävän piirikortin ominaisuudet, jotta toteutusalusta on myö-hemmin tarvittaessa vaihdettavissa.
-  * Käyttöjärjestelmä toteuttaa sovellusmoduulikerroksen proses-sien skeduloinnin ja keskeytyskäsittelyn ohjauksen sovellusmo-duulikerrokselle.
-  * Sovellusmoduulikerroksen moduulit ovat joko passiivisia (kirjas-toja) tai aktiivisia (prosesseja). Molempien tyyppien koodirun-goista on esimerkki liitteessä x.
-  * Kutakin ulkoista keskeytyslähdettä kohti määritellään ko. kes-keytyksen käsittelevä aktiivinen sovellusmoduuli.
-Esimerkiksi luokka- ja tapahtumasekvenssikaavioita voi käyttää ku-vauksen selkeyttämiseksi.
+### 3.2 Software architecture, modules, processes and design
 
-### 3.2 Software architecture, modules and processes
+The game engine itself is written using JavaScript, with some assets loaded from JSON. The engine is written in a mix of procedural, functional and object-oriented programming style. The prototypical inheritance of JavaScript is exploited to produce class-based structures. 
 
-The game engine itself is written using JavaScript, with some assets loaded from JSON. The engine is written in a mix of procedural, functional and object oriented programming style. The prototypical inheritance of JavaScript is exploited to produce class based structures. 
+The software is split into backend PHP module and javascript game. PHP module handles databases and javascript module includes the game engine and game logic. 
 
 If future developements occur, the JavaScript implementation of the game engine might be subject to large scale refactoring. 
 
