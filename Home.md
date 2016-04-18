@@ -15,7 +15,7 @@
 | [Requirement specification](requirement-specification) | Santeri & Lauri | | | |
 | [Technical documentation](technical-documentation) | Whole E-Team | | | |
 | [Technical implementation](technical-implementation) | Lauri | | Constant update |
-| [User guide](user-guide) | Santeri | | In progress | |
+| [User guide](user-guide) | Santeri | |  | |
 | [Checklist](checklist) | | | | Take no notice |
 | [Memos](memos) | | | | |
 | **[Final report](final-report)** | **E-Team** | **Divide the report to smaller parts** | **Team members shall write about things they are assigned to** |
