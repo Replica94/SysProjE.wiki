@@ -224,6 +224,10 @@ for more detailed information about the database and its fields.
 
 	
 ### 3.4	Bug and exception procedures
+
+#### JavaScript thingy
+The exception protocols observed within JavaScript code are mostly absent. If modules or classes throw exceptions, no message is displayed to the user. Sometimes only feedback to the user is the apparent inoperability of certain functionalities, UI elements or the whole application. However, if a game object causes errors, the Engine catches them and redirects the message to browsers debugging log.
+
 Virhe- ja poikkeusmenettelyt yleisellä (arkkitehtuuri) tasolla. Luvussa 4 kuvataan tarkemmin moduulitasolla. 
 Virheilmoitusten tekstit tulee kiinnittää viimeistään suunnittelussa (oli-si parempi miettiä ne jo määrittelyvaiheessa). Virheenkäsittelystä ote-taan huomioon seuraavanlaisia asioita:
   * yleiset virhekäsittelysäännöt
