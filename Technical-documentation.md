@@ -54,11 +54,6 @@ Selitetään aakkosjärjestyksessä sanat ja käsitteet, jotka eivät ole lukija
 ### 1.4	References
 
 The coding style used in PHP conforms to [PSR-2](http://www.php-fig.org/psr/psr-2/).
-### 1.5	Overview 
-Kohdassa kuvataan dokumentin rakenne, sisältö ja organisointi; mitä missäkin luvussa käsitellään. Tämä on tärkeää varsinkin jos lukija ei ole tottunut lukemaan suunnitteludokumentteja.
-Mikäli ensimmäinen luku on kokonaisuudessaan samalla sivulla kuin tämä kohta (1.5 yleiskatsaus) tai se on kovin lyhyt, ei sitä tarvitse tässä kohdassa mainita, vaan voidaan aloittaa luvun 2 asioista.
-Kunkin luvun sisältöä kuvataan enemmän kuin mitä pelkkä sisällysluet-telon selaaminen kertoo.
-Myös mahdolliset liitteet kuvaillaan tässä, esim. liitteet 1-4 sisältävät järjestelmän pääosien luokkakaaviot.
 
 ## 2 System overview
 
