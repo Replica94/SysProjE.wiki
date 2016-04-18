@@ -1,14 +1,14 @@
 # Final report
 ### SISÄLTÖ
-* 1. JOHDANTO
-* 2. TEHTÄVÄ, TAVOITE, TULOKSET
+* **1. JOHDANTO**
+* **2. TEHTÄVÄ, TAVOITE, TULOKSET**
   * 2.1. Yhteenveto projektin toteumasta
   * 2.2.	Projektin onnistuminen (suunnitelma vs. toteutuma)
-* 3. ONGELMAT JA NIIDEN RATKAISUT
+* **3. ONGELMAT JA NIIDEN RATKAISUT**
     * 3.1.1. Ongelmat suunnittelussa
     * 3.1.2. Ongelmat toteutuksessa
     * 3.1.3. Muut ongelmat tai toteutuneet riskit ja niiden käsittely
-* 4. YHTEENVETO
+* **4. YHTEENVETO**
   * 4.1. Keskeiset opit
   * 4.2. Itsearviointi
     * 4.2.1. Ryhmätyö
@@ -18,8 +18,8 @@
     * 4.2.5. Tulos
     * 4.2.6. Potentiaalinen liiketoiminta
     * 4.3. Arvosanaehdotukset
-* 5. LÄHTEET
-* 6. LIITTEET
+* **5. LÄHTEET**
+* **6. LIITTEET**
 
 ***
 
