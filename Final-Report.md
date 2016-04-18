@@ -73,10 +73,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 | Ryhmäläinen | Kommentti |
 | --- | --- |
 | **Lauri** | Toimiessani projektiryhmän sihteerinä olen oppinut toimimaan projektipäällikön oikeana kätenä. Olen oppinut kirjoittamaan virallisia projektidokumentteja, joiden pohjia voi käyttää tulevaisuudessa. Ongelmanratkaisussa käytettiin kaikkien ryhmän jäsenten aivoja, jotta yhden henkilön ei tarvitsisi rasittaa itseään liialti. Ryhmätyö muutoin toimi hyvin; en ole löytänyt mitään valittamista organisoinnista, paitsi joidenkin asioiden informointiin liittyen oli ollut ongelmia. |
-| **Risto** | Motivaatiota lisäsi hyvä ryhmä, jonka kaikki jäsenet tekivät töitä kotonakin, 
-ja jonka kanssa kommunikaatio toimi hyvin. Ryhmän jäsenet asettuivat rooleihinsa
-luonnollisesti. Ryhmäläiset eivät olleet missään vaiheessa kadoksissa. Isompia
-kriisejä ei ollut. |
+| **Risto** | Motivaatiota lisäsi hyvä ryhmä, jonka kaikki jäsenet tekivät töitä kotonakin, ja jonka kanssa kommunikaatio toimi hyvin. Ryhmän jäsenet asettuivat rooleihinsa luonnollisesti. Ryhmäläiset eivät olleet missään vaiheessa kadoksissa. Isompia kriisejä ei ollut. |
 
 
 #### 4.2.2. Suunnitelmallisuus (projektityöskentely) 
