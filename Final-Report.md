@@ -53,7 +53,7 @@ Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk.
 
 Projektityökentelyn aikana keväällä 2016 olemme oppineet toimimaan paremmin ryhmässä. Olemme oppineet toistemme toimintatavat, aikataulut sekä vahvuudet ja heikkoudet. Projektityökentelyn toimintatavat ovat tulleet tutuksi, samoin kuin siihen liittyvät rajoitteet, ongelmat ja mahdollisuudet. Oppimiemme asioiden pohjalta on helpompi työskennellä tulevaisuuden projekteissa.
 	
-Seuraavassa osassa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset itsearvioinnit onnistumisistaan ja epäonnistumisissaan kurssissa sekä projektityössä.
+Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset itsearvioinnit onnistumisistaan ja epäonnistumisissaan kurssissa sekä projektityössä.
 
 ### 4.2. Itsearviointi
 <Arvioikaa seuraavia:
