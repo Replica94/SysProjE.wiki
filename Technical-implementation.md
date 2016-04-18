@@ -36,7 +36,6 @@ The following technologies are used troughout the project.
   * Tricks and gimmicks
 
 ## General software architecture
-  * 
   * Services
   
 ## Interfaces
