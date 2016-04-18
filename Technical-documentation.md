@@ -72,7 +72,7 @@ Medicutor is a standalone game made for the school of health and social studies 
 ### 2.2	System and its environment
 
 
-Medicutor is run through Heroku where it is deployed from Github. Users accessing the game connect to Heroku over HTTP.
+Medicutor is run through Heroku. Users accessing the game connect to Heroku over HTTP.
 
 ### 2.3	Hardware environment
 
