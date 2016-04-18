@@ -89,8 +89,10 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 • projektiprosessin dokumentointi (mm. muistiot eri palavereista)
 • projektiprosessin hallinta
 
-* **Lauri**
-  * *"Mielestäni projektimme oli suunniteltu tarpeeksi hyvin, jotta siitä voitiin lähteä kehittämään jotain oikeaa tuotosta. Tästä voidaan olla eri mieltä, mutta tämä on minun mielipiteeni. Suunnitelmaa päivitettiin tarvittaessa, muttei liikoja; myös vaatimusmäärittely koki muutoksia projektin edetessä. Sihteerinä tehtäväni oli hoitaa dokumenttien tuotot; niiden tuli olla ajoissa tehtynä sekä itseni että toisen dokumentoijan osalta."*
+| Ryhmäläinen | Kommentti |
+| --- | --- |
+| **Lauri** | Mielestäni projektimme oli suunniteltu tarpeeksi hyvin, jotta siitä voitiin lähteä kehittämään jotain oikeaa tuotosta. Tästä voidaan olla eri mieltä, mutta tämä on minun mielipiteeni. Suunnitelmaa päivitettiin tarvittaessa, muttei liikoja; myös vaatimusmäärittely koki muutoksia projektin edetessä. Sihteerinä tehtäväni oli hoitaa dokumenttien tuotot; niiden tuli olla ajoissa tehtynä sekä itseni että toisen dokumentoijan osalta. |
+| **Risto | Projekti seurasi suunnitelmaa hyvin, mutta resurssit loppuivat kesken. Työmäärän arviointi oli ehkä puutteellista. Lopputuote edusti kuitenkin visiotamme hyvin, muutamia ominaisuuksia jäi vain puuttumaan. |
 
 #### 4.2.3. Vuorovaikutus
 • yhteydenpito sidosryhmiin (ketkä ovat sidosryhmiä?)
@@ -111,6 +113,10 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 • yhteydenpitovälineiden käyttö (mikä on järkevä väline eri tilanteisiin, palaverit kallista ajankäyttöä)
 • vuorovaikutuksen tuloksellisuus (Jory, sähköposti, muut)
 
+| Ryhmäläinen | Kommentti |
+| --- | --- |
+| **Risto ** | Ryhmän sisäinen kommunikaatio toimi hyvin. Ryhmäläiset ilmaantuivat lähes poikkeuksetta luennoille ja projektitapaamisiin, ja jos joku oli hukassa niin WhatsAppilla sai kiinni helposti. Vuorovaikutus sidosryhmiin oli hieman  puutteellisempaa -- erityisesti yhteys asiakkaan olisi voinut toimia paremmin. |
+
 #### 4.2.4. Asenne
 • tehtävään 
 • oppimiseen 
@@ -118,8 +124,10 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 • ote projektista sen eri vaiheissa
 • palautehakuisuus
 
-* **Lauri**
-  * *"Asenteeni tätä projektia kohtaan tämän kevään aikana on ollut positiivinen. Olen ollut avoin uusille asioille sekä ongelmille, joita oli odotettavissa jo alkumetreiltä asti. Mikään ei kuitenkaan ollut ylitsepääsemätöntä."*
+| Ryhmäläinen | Kommentti |
+| --- | --- |
+| **Lauri** | Asenteeni tätä projektia kohtaan tämän kevään aikana on ollut positiivinen. Olen ollut avoin uusille asioille sekä ongelmille, joita oli odotettavissa jo alkumetreiltä asti. Mikään ei kuitenkaan ollut ylitsepääsemätöntä. |
+| **Risto** | Oli mielenkiintoista päästä tekemään "oikeaa" projektia monen hengen ryhmällä. Oli helppo pitää hyvä asenne hyvässä ryhmässä. Ote projektista pysyi hyvänä alusta loppuun asti. |
 
 #### 4.2.5. Tulos
 Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuolisten hyödyksi
@@ -129,11 +137,24 @@ Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuoliste
 • tulosten arvo organisaatiolle ja muille tahoille
 • jatkotoimenpiteet
 
+| Ryhmäläinen | Kommentti |
+| --- | --- |
+| **Risto** | Projekti tuotti hyvän pohjan lääkepelille. Henkilökohtainen "tulokseni" on oppi eri työkaluista ja ryhmätyöstä. |
+
+
 #### 4.2.6. Potentiaalinen liiketoiminta
 Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmis harkitsemaan oman yrityksen perustamisesta ratkaisun edelleen kehittämiseksi ja myymiseksi?
 
+| Ryhmäläinen | Kommentti |
+| --- | --- |
+| **Risto** | En ole kiinnostunut yrittäjyydestä. |
+
 #### 4.2.7. Arvosanaehdotukset
 <Voitte jakaa arvosanaehdotuksen ryhmän sisällä siten, että joku enemmän töitä tehnyt saisi paremman arvosanan>
+
+| Ryhmäläinen | Kommentti |
+| --- | --- |
+| **Risto** | 5 kaikille |
 
 ## 5. LÄHTEET
 
