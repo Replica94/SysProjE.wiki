@@ -266,15 +266,22 @@ Esimerkiksi pystyykö ohjelma toipumaan automaattisesti sähkökatkois-ta tai k�
 	
 ## 6 Abandoned solutions
 The project did have some bad solutions which were ironed out in order to proceed in creating a perfect product.
-
-Mietityt, mutta hylätyt, ratkaisuvaihtoehdot kannattaa kirjata peruste-luineen johonkin sopivaan lukuun tai kohtaan päivämäärineen. Siten seuraava dokumentin lukija näkee, että tuotakin asiaa on mietitty. Sa-moin jos itse lukee suunnitteludokumenttia puolen vuoden päästä, voi olla vaikea muistaa, mitä asioita on mietitty järjestelmää tehtäessä.
-
-Projektin lopussa hylätyt ratkaisuvaihtoehdot kerätään projektisuunni-telman loppuun.
+The game was supposed to work on mobile devices, yet we didn't have the resources to make the game engine scale all assets to smaller resolutions.
+Complete object-oriented programming was abandoned because Javascript isn't the best language for it. Some of the software is OOP'ish. 
 
 ## 7 Follow-up development
-Kerätään matkan varrella mieleen tulleita hyödyllisiä ajatuksia, joita ei tämän projektin puitteissa kuitenkaan suunnitella tarkemmin tai toteu-teta; esimerkiksi ajan puutteen, rahan puutteen, resurssien puutteen tai taitojen ja osaamisen takia.
-Jatkokehitysajatukset kannattaa esimerkiksi numeroida, jotta niihin viittaaminen olisi helpompaa myöhemmin. Päiväys ja ehdottajan ni-mi(kirjaimet) auttavat jälkitarkastelussa, varsinkin jos lähde on projek-tin ulkopuolinen, jos vuoden kuluttua projekti saa yllättäen rahoitusta jatkokehitystä varten.
-Projektin lopussa tämä luku kerätään projektisuunnitelman loppuun. Jatkokehitysajatukset voi esittää myös omana liitteenään, joka voi tar-vittaessa kulkea muidenkin projektin dokumenttien liitteenä. 
 
-## 8.VIELÄ AVOIMET ASIAT
-Luku on epävirallinen ja sitä ei pitäisi olla enää projektin lopussa. Tä-hän voidaan merkitä dokumentin elinkaaren aikana avoinna olevia eli ratkaisua vaativia asioita, jotta ne muistettaisiin selvittää ennen doku-mentin lopullista valmistumista.
+* Voice acting
+* Optimize random drug api
+* Make game and login/register interface more appealing
+* Make UI scalable
+* More assets
+* Game over should be more exciting
+* Calculations should make sense
+* Achievements
+* More dialogue
+* Balance scoring and queue speed
+* Random game events, special objectives
+* Difficulties: Normal, Hard, Ludicrous
+* Different type of drugs and calculations, for example liquids
+* Music and sounds more diverse
