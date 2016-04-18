@@ -10,9 +10,8 @@ Kiitokset alkuperäisen tekijöille!
 - **1 Introduction**
     - 1.1 Purpose and coverage
     - 1.2 Product and environment
-    - 1.3	Expressions, conventions and abbreviations
-    - 1.4	References
-    - 1.5	Overview 
+    - 1.3	References
+    - 1.4	Overview 
 - **2 System overview**
     - 2.1 Application domain
     - 2.2	System and its environment
@@ -21,12 +20,11 @@ Kiitokset alkuperäisen tekijöille!
     - 2.5	Preconditions
     - 2.6	Contracts and standards
 - **3 Architecture description**
-    - 3.1	Design principles
-    - 3.2 Software architecture, modules and processes
-    - 3.3 Database architecture
-        - 3.3.1 Application database
-        - 3.3.2 Drug database
-    - 3.4 Bug and exception procedures
+    - 3.1 Software architecture, modules and processes
+    - 3.2 Database architecture
+        - 3.2.1 Application database
+        - 3.2.2 Drug database
+    - 3.3 Bug and exception procedures
 - **4 Module, class and process descriptions**
 - **5 Outside components and technical solutions**
 - **6 Abandoned solutions**
@@ -47,11 +45,7 @@ The product name was decided to be The Medicutor. This product is designed to wo
 
 The product is designed to work on a browser, primarily in the PC environment. The mobile devices shall have the support in the process.
 
-### 1.3	Expressions, conventions and abbreviations
-The following list contains all the needed information about
-Selitetään aakkosjärjestyksessä sanat ja käsitteet, jotka eivät ole lukijal-le tuttuja, tai joiden voidaan ajatella tuottavan sekaannuksia erikoisella käytöllään tai jotka eivät yleisesti ole tiedossa. Nämä kannattaa esittää aakkosjärjestyksessä. Esim. ASCII-merkistöstä ilmoitetaan, onko se 7-bittinen (esim. ISO 10646) tai 8-bittinen (esim. ISO 8859-1).
-
-### 1.4	References
+### 1.3	References
 
 The coding style used in PHP conforms to [PSR-2](http://www.php-fig.org/psr/psr-2/).
 
