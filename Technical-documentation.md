@@ -41,9 +41,6 @@ This documentation is designed to be public documentation about the project and 
 
 Technical documentation is for those who might want to know something about the process and the product itself. It will also tell everything about the primary technologies used during the 
 
-Esitetään dokumentin tarkoitus, miksi se on tehty ja mihin tarkoituk-seen ja kenelle se on tarkoitettu (oman firman toteutusporukka vai ali-hankkija vai kuka).
-Luetellaan, mitä asioita dokumentissa kuvataan; varsinkin jos lukija ei ole tottunut lukemaan suunnitteludokumentteja.
-Määritetään suunnittelun kattavuus suhteessa määrittelyyn. Mikäli suunnittelu ei kata koko määrittelyä tulee se mainita tässä (eli mitä muita suunnitteluvaiheen dokumentteja on olemassa, esim. jos käyttö-liittymän tai tietokannan suunnittelu on irrotettu omiksi dokumenteik-seen).
 
 ### 1.2	Product and environment
 The product name was decided to be The Medicutor. This product is designed to work as studying program for the students of the JAMK School of Health and Social Studies. The product will help these students in their endeavours to learn the basics and the advanced things of healthcare. Users mostly consist of 1st to 4th year students.
@@ -67,7 +64,7 @@ Myös mahdolliset liitteet kuvaillaan tässä, esim. liitteet 1-4 sisältävät 
 
 ### 2.1	Application domain
 
-Medicutor is a standalone game made for the school of health and social studies at JAMK. The game is deployed to the Heroku cloud platform from Github.
+Medicutor is a standalone game made for the school of health and social studies at JAMK. The game is deployed on the Heroku cloud platform from Github.
 
 ### 2.2	System and its environment
 
@@ -76,7 +73,7 @@ Medicutor is run through Heroku. Users accessing the game connect to Heroku over
 
 ### 2.3	Hardware environment
 
-Medicutor does not have any special hardware requirements. A device with access to internet is all that is needed with the exception of mobile phones as the game will not work on them. Recommended screen resolution is 1080p. A mouse is also needed.
+Medicutor does not have any special hardware requirements. A device with access to the internet is all that is needed with the exception of mobile phones as the game will not work on them. Recommended screen resolution is 1080p. A mouse is also needed.
 
 ### 2.4	Software environment
 
@@ -88,7 +85,7 @@ Preconditions for Medicutor can be found in the [requirement specification](http
 
 ### 2.6	Contracts and standards
 
-All documentation reagarding the product are public.
+All documentation regarding the product are public.
 
 ## 3 Architecture description
 
@@ -98,19 +95,19 @@ The game engine itself is written using JavaScript, with some assets loaded from
 
 The software is split into backend PHP module and javascript game. PHP module handles databases and javascript module includes the game engine and game logic. 
 
-If future developements occur, the JavaScript implementation of the game engine might be subject to large scale refactoring. 
+If future developments occur, the JavaScript implementation of the game engine might be subject to large scale refactoring. 
 
 
 ### 3.2 Database architecture
 
 Medicutor uses two separate databases: one for application data, 
-such as account names and passwords and player highscores; and 
+such as account names and passwords and player high scores; and 
 another database for constant medicine data.
 
 #### 3.2.1 Application database
 
 The application database uses PostgreSQL hosted on Heroku.
-It contains login related data and player highscores. It holds
+It contains login related data and player high scores. It holds
 three tables in total.
 
 [[https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/appdb.png|alt=DB diagram]]
@@ -215,25 +212,13 @@ for more detailed information about the database and its fields.
 
 #### JavaScript thingy
 The exception protocols observed within JavaScript code are mostly absent. If modules or classes throw exceptions, no message is displayed to the user. Sometimes only feedback to the user is the apparent inoperability of certain functionalities, UI elements or the whole application. However, if a game object causes errors, the Engine catches them and redirects the message to browsers debugging log.
-
-Virhe- ja poikkeusmenettelyt yleisellä (arkkitehtuuri) tasolla. Luvussa 4 kuvataan tarkemmin moduulitasolla. 
-Virheilmoitusten tekstit tulee kiinnittää viimeistään suunnittelussa (oli-si parempi miettiä ne jo määrittelyvaiheessa). Virheenkäsittelystä ote-taan huomioon seuraavanlaisia asioita:
-  * yleiset virhekäsittelysäännöt
-  * yleiset moduulit virheiden käsittelemiseksi
-  * virheilmoitusten tunnistaminen
-  * virheilmoitusten tallettaminen (muistiin, levylle)
-  * virheilmoitusten ryhmittely (vakavuus, käyttäjän vai jär-jestelmän)
-  * virheilmoitustekstit.
-Toiminta epänormaaleissa tilanteissa kuuluu määrittelydokumenttiin, mutta viimeistään suunnittelussa on asiaan otettava kantaa. Esimerkiksi miten järjestelmä käyttäytyy virtakatkoksissa: "nouseeko itse pystyyn" vai "jääkö jumiin".
 . 
 ## 4 Module/class/process descriptions
-Tämän luvun lukurakenne suunnitellaan ohjelman arkkitehtuurin mukaiseksi: Jos yksitasoinen jaottelu riittää, käytetään tässä esitettyä tapaa (4.1 Moduuli X, 4.2 Moduuli Y…). Jos ohjelma jakaantuu esi-merkiksi pakkauksiin, joiden sisällä on useita luokkia, kannattaa kulle-kin pakkaukselle tehdä oma kohtansa, jonka alakohdissa kukin luokka kuvataan. Pakkauksen kaikille luokille yhteiset asiat kuvataan luvun alussa, ja jos pakkauksella on rajapinta, myös se kuvataan tässä. Laa-joissa hankkeissa kunkin pakkauksen tai osajärjestelmän sisäisestä ra-kenteesta kirjoitetaan erillinen suunnitteludokumentti.
-Jokaisesta moduulista kuvataan sen tehtävä, liittymät muihin osiin, ra-japinta sekä toteutusnäkökohdat. Tekniset yksityiskohdat täytyy selit-tää niin tarkasti, että kuvauksen perusteella pystytään suorittamaan moduulin testaus mustalaatikkotestauksena.
 
 ### 4.1 Engine
 
 ### 4.1.1 Description 
-The engine operates and updates all the **GameObject**s. It also manages input processing, depth sorting and drawing the objects. These functionalities are located within the module Engine and are described further in the comments. While the Engine might be considered a separate module, it is highly intervowen with other, static components like the HTML5 canvas.
+The engine operates and updates all the **GameObject**s. It also manages input processing, depth sorting and drawing the objects. These functionalities are located within the module Engine and are described further in the comments. While the Engine might be considered a separate module, it is highly interwoven with other, static components like the HTML5 canvas.
 
 ### 4.1.2 Interface
 The Engine operates outwards with HTML5 2d canvas drawing. The game uses HTML5 2d canvas for rendering the game. Management of this context occurs within canvas.js script. Engine updates and performs some necessary functionalities for all GameObjects added to it's updated queue.
@@ -272,7 +257,7 @@ Complete object-oriented programming was abandoned because Javascript isn't the 
 ## 7 Follow-up development
 
 * Voice acting
-* Optimize random drug api
+* Optimize random drug API
 * Make game and login/register interface more appealing
 * Make UI scalable
 * More assets
@@ -283,5 +268,5 @@ Complete object-oriented programming was abandoned because Javascript isn't the 
 * Balance scoring and queue speed
 * Random game events, special objectives
 * Difficulties: Normal, Hard, Ludicrous
-* Different type of drugs and calculations, for example liquids
+* Different type of drugs and calculations, for example, liquids
 * Music and sounds more diverse
