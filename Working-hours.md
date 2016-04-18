@@ -45,7 +45,8 @@
 | 6.4. | 2 | Project work |
 | 11.4. | 4 | Project work, final honing |
 | 13.4. | 2 | Product presentation, final honing |
-| **Hours total** | **103** |  |
+| 18.4. | 4 | Final documentation |
+| **Hours total** | **107** |  |
 
 ## Risto Karjalainen
 
@@ -98,7 +99,8 @@
 | 6.4. | 2 | Project work |
 | 11.4. | 4 | Project work, final honing |
 | 13.4. | 2 | Product presentation, final honing |
-| **Hours total** | **96** |  |
+| 18.4. | 4 | Final documentation |
+| **Hours total** | **100** |  |
 
 ## Lauri Korte
 
@@ -143,7 +145,8 @@
 | 6.4. | 2 | Project work |
 | 11.4. | 4 | Project work, final honing |
 | 13.4. | 2 | Product presentation, final honing |
-| **Hours total** | **94** |  |
+| 18.4. | 4 | Final documentation |
+| **Hours total** | **98** |  |
 
 ## Antti Mäkelä
 
@@ -189,7 +192,8 @@
 | 6.4. | 2 | Project work |
 | 11.4. | 4 | Project work, final honing |
 | 13.4. | 2 | Product presentation, final honing |
-| **Hours total** | **97** |  |
+| 18.4. | 4 | Final documentation |
+| **Hours total** | **101** |  |
 
 ## Santeri Taponen
 
@@ -229,4 +233,5 @@
 | 6.4. | 2 | Project work |
 | 11.4. | 4 | Project work, final honing |
 | 13.4. | 2 | Product presentation, final honing |
-| **Hours total** | **83** |  |
+| 18.4. | 4 | Final documentation |
+| **Hours total** | **87** |  |
