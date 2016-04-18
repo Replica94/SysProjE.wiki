@@ -24,7 +24,9 @@ Kiitokset alkuperäisen tekijöille!
     - 3.1	Design principles
     - 3.2 Software architecture, modules and processes
     - 3.3 Database architecture
-	- 3.4	Bug and exception procedures
+        - 3.3.1 Application database
+        - 3.3.2 Drug database
+    - 3.4 Bug and exception procedures
 - **4 Module, class and process descriptions**
 - **5 Outside components and technical solutions**
 - **6 Abandoned solutions**
