@@ -109,6 +109,11 @@ Esimerkiksi luokka- ja tapahtumasekvenssikaavioita voi käyttää ku-vauksen sel
 
 ### 3.2 Software architecture, modules and processes
 
+The game engine itself is written using JavaScript, with some assets loaded from JSON. The engine is written in a mix of procedural, functional and object oriented programming style. The prototypical inheritance of JavaScript is exploited to produce class based structures. 
+
+If future developements occur, the JavaScript implementation of the game engine might be subject to large scale refactoring. 
+
+
 Tässä kohdassa esitetään yksityiskohtaisesti ohjelmiston jako osajärjes-telmiin, ohjelmiin, prosesseihin, moduuleihin, pakkauksiin ja/tai luok-kiin. Lisäksi kuvataan moduulinen välistä kommunikointia esimerkiksi tapahtumasekvenssikaavioiden avulla.
 Moduuleista erotellaan "valmisosat", eli muualta sellaisenaan tai muo-katen napatut osat. Nämä seikat voi kuvata esim. moduulikaaviossa erilaisilla korostuskeinoilla.  
 Tässä voidaan myös esittää nimeämiskäytäntöjä, viittauksia tyylioppai-siin yms. kaikkien moduulien toteutukseen liittyviä asioita.
