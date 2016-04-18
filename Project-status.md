@@ -68,4 +68,8 @@
 ## 14.04.2016
      Testing
      Fixed bugs found in testing
+
+## 18.04.2016
+     Technical documentation Done
+
      
