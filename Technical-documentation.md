@@ -236,14 +236,7 @@ The engine operates and updates all the **GameObject**s. It also manages input p
 The Engine operates outwards with HTML5 2d canvas drawing. The game uses HTML5 2d canvas for rendering the game. Management of this context occurs within canvas.js script. Engine updates and performs some necessary functionalities for all GameObjects added to it's updated queue.
 
 ### 4.1.3 Interface functions
-Tässä kuvataan erikseen omassa alakohdassaan jokainen rajapintafunk-tio:
-  * Funktion nimi
-  * Funktion parametrit ja paluuarvo
-  * Toiminta: mitä funktio tekee
-  * Esiehdot: kuvataan, mikä ohjelman tilan pitää olla ennen funk-tion kutsua.
-  * Jälkiehdot: kuvataan, mikä ohjelman tila on funktion kutsun jäl-keen (mm. sivuvaikutukset).
-  * Virhetilanteet: poikkeukset ja muut virhetilanteet, toiminta kun esiehdot eivät kutsuttaessa pidä paikkaansa
-
+The functions used for Engine functionality may be described within the source code. 
 
 ## 5 Outside components and technical solutions
 The [W3.CSS](http://www.w3schools.com/w3css/) style definition is used for the interface of the login and register forms.
