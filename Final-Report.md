@@ -88,6 +88,9 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 • projektiprosessin dokumentointi (mm. muistiot eri palavereista)
 • projektiprosessin hallinta
 
+* **Lauri**
+  * *"Mielestäni projektimme oli suunniteltu tarpeeksi hyvin, jotta siitä voitiin lähteä kehittämään jotain oikeaa tuotosta. Tästä voidaan olla eri mieltä, mutta tämä on minun mielipiteeni. Suunnitelmaa päivitettiin tarvittaessa, muttei liikoja; myös vaatimusmäärittely koki muutoksia projektin edetessä. Sihteerinä tehtäväni oli hoitaa dokumenttien tuotot; niiden tuli olla ajoissa tehtynä sekä itseni että toisen dokumentoijan osalta."*
+
 #### 4.2.3. Vuorovaikutus
 • yhteydenpito sidosryhmiin (ketkä ovat sidosryhmiä?)
 • tiedonhankinta (toimeksiantajalta tiedon saaminen)
