@@ -238,6 +238,25 @@ The Engine operates outwards with HTML5 2d canvas drawing. The game uses HTML5 2
 ### 4.1.3 Interface functions
 The functions used for Engine functionality may be described within the source code. 
 
+
+### 4.2 Backend
+
+The backend is responsible for keeping track of users, such as
+processing login requests and creating new users. It also presents
+AJAX interfaces to fetch data from both databases used by the application.
+
+It uses Data Access Objects to interface with databases. Lib/dao/DrugDAO.php
+is used for fetching data from the drug database, and lib/dao/UserDAO.php
+is used for interfacing with the application database that is responsible
+for storing user data.
+
+All PHP files are documented meticulously with PHP-doc, and the generated
+PHP-doc documentation is included with the project in doc/php/.
+
+Furthermore, there is a description of each AJAX API in the public/api/ folder
+within the comments for each file.
+
+
 ## 5 Outside components and technical solutions
 The [W3.CSS](http://www.w3schools.com/w3css/) style definition is used for the interface of the login and register forms.
 
