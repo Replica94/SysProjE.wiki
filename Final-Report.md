@@ -57,7 +57,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 ### 4.2. Itsearviointi
 <Arvioikaa seuraavia:
 
-4.2.1.	Ryhmätyö
+#### 4.2.1.	Ryhmätyö
 • projektipäällikkyys (ei henkilöön kohdistuvaa, vaan yleisemmällä tasolla)
 • erilaisuuden hyödyntäminen
 • ongelmanratkaisu (ei pelkästään teknisten ongelmien ratkaisemista, viestintä ym.)
@@ -70,7 +70,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 • kriisit ja niistä selviäminen 
 • oman työn kriittinen kehittäminen
 
-4.2.2. Suunnitelmallisuus (projektityöskentely) 
+#### 4.2.2. Suunnitelmallisuus (projektityöskentely) 
 • suunnitelmat
 • mitä tehty?
 • mitä käytetty/valvottu (miten näkynyt projektin arjessa)?
@@ -83,7 +83,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 • projektiprosessin dokumentointi (mm. muistiot eri palavereista)
 • projektiprosessin hallinta
 
-4.2.3. Vuorovaikutus
+#### 4.2.3. Vuorovaikutus
 • yhteydenpito sidosryhmiin (ketkä ovat sidosryhmiä?)
 • tiedonhankinta (toimeksiantajalta tiedon saaminen)
 • haastattelut ja niiden valmistelu, toteutus ja tiedon jalostus
@@ -102,14 +102,14 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 • yhteydenpitovälineiden käyttö (mikä on järkevä väline eri tilanteisiin, palaverit kallista ajankäyttöä)
 • vuorovaikutuksen tuloksellisuus (Jory, sähköposti, muut)
 
-4.2.4. Asenne
+#### 4.2.4. Asenne
 • tehtävään 
 • oppimiseen 
 • ongelmiin
 • ote projektista sen eri vaiheissa
 • palautehakuisuus
 
-4.2.5. Tulos
+#### 4.2.5. Tulos
 Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuolisten hyödyksi
 • mitkä ovat projektin tulokset? 
 • kuinka hyviä tuotokset ovat?
@@ -117,10 +117,10 @@ Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuoliste
 • tulosten arvo organisaatiolle ja muille tahoille
 • jatkotoimenpiteet
 
-4.2.6. Potentiaalinen liiketoiminta
+#### 4.2.6. Potentiaalinen liiketoiminta
 Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmis harkitsemaan oman yrityksen perustamisesta ratkaisun edelleen kehittämiseksi ja myymiseksi?
 
-4.3. Arvosanaehdotukset
+#### 4.2.7. Arvosanaehdotukset
 <Voitte jakaa arvosanaehdotuksen ryhmän sisällä siten, että joku enemmän töitä tehnyt saisi paremman arvosanan>
 
 LÄHTEET
