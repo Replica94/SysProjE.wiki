@@ -135,7 +135,8 @@ NOTE: When deleting rows from the account table, it is necessary to first
 delete rows from auth_token and score that belong to the user
 that is to be deleted.
 
-```CREATE TABLE account
+```SQL
+CREATE TABLE account
 (
     id serial NOT NULL,
     username character varying(20),
@@ -155,7 +156,8 @@ that is to be deleted.
 The auth_token table holds tokens that are used to authorize the user
 with the *remember me*-functionality.
 
-```CREATE TABLE auth_token
+```SQL
+CREATE TABLE auth_token
 (
     id serial NOT NULL,
     userid serial NOT NULL,
@@ -179,7 +181,8 @@ with the *remember me*-functionality.
 
 The score table holds player scores.
 
-```CREATE TABLE score
+```SQL
+CREATE TABLE score
 (
     id serial NOT NULL,
     accountid serial NOT NULL,
