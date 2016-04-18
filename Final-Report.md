@@ -92,7 +92,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 | Ryhmäläinen | Kommentti |
 | --- | --- |
 | **Lauri** | Mielestäni projektimme oli suunniteltu tarpeeksi hyvin, jotta siitä voitiin lähteä kehittämään jotain oikeaa tuotosta. Tästä voidaan olla eri mieltä, mutta tämä on minun mielipiteeni. Suunnitelmaa päivitettiin tarvittaessa, muttei liikoja; myös vaatimusmäärittely koki muutoksia projektin edetessä. Sihteerinä tehtäväni oli hoitaa dokumenttien tuotot; niiden tuli olla ajoissa tehtynä sekä itseni että toisen dokumentoijan osalta. |
-| **Risto | Projekti seurasi suunnitelmaa hyvin, mutta resurssit loppuivat kesken. Työmäärän arviointi oli ehkä puutteellista. Lopputuote edusti kuitenkin visiotamme hyvin, muutamia ominaisuuksia jäi vain puuttumaan. |
+| **Risto** | Projekti seurasi suunnitelmaa hyvin, mutta resurssit loppuivat kesken. Työmäärän arviointi oli ehkä puutteellista. Lopputuote edusti kuitenkin visiotamme hyvin, muutamia ominaisuuksia jäi vain puuttumaan. |
 
 #### 4.2.3. Vuorovaikutus
 • yhteydenpito sidosryhmiin (ketkä ovat sidosryhmiä?)
@@ -115,7 +115,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
-| **Risto ** | Ryhmän sisäinen kommunikaatio toimi hyvin. Ryhmäläiset ilmaantuivat lähes poikkeuksetta luennoille ja projektitapaamisiin, ja jos joku oli hukassa niin WhatsAppilla sai kiinni helposti. Vuorovaikutus sidosryhmiin oli hieman  puutteellisempaa -- erityisesti yhteys asiakkaan olisi voinut toimia paremmin. |
+| **Risto** | Ryhmän sisäinen kommunikaatio toimi hyvin. Ryhmäläiset ilmaantuivat lähes poikkeuksetta luennoille ja projektitapaamisiin, ja jos joku oli hukassa niin WhatsAppilla sai kiinni helposti. Vuorovaikutus sidosryhmiin oli hieman  puutteellisempaa -- erityisesti yhteys asiakkaan olisi voinut toimia paremmin. |
 
 #### 4.2.4. Asenne
 • tehtävään 
