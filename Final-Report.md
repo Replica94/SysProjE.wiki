@@ -24,7 +24,7 @@
 ***
 
 
-1. JOHDANTO	
+## 1. JOHDANTO	
 Tämä loppuraportti on kirjoitettu keväällä 2016 tehdyn projektin pohjalta. Tämän projektin tarkoituksena oli tuottaa Jyväskylän ammattikorkeakoulun Hyvinvointiyksikön käyttöön eräänlainen lääkepeli, josta opiskelijat voisivat saada hyötyä opiskeluihinsa. Tuotteen tilaajana toimi Hyvinvointiyksikön Niilo Kuokkanen, projektin vastaavana henkilönä Marko "Narsuman" Rintamäki sekä projekti tiimin vastaavana henkilönä E-Teamin Eppu Heilimo. 
 
 Seuraava dokumentti tulee pitämään sisällään kaiken tiedon projektin etenemisestä, ryhmän toiminnasta sekä lopullisista valinnoista. Dokumentti on tarkoitettu itse E-Teamin käyttöön sekä kurssin vastaavien henkilöiden ja asiakkaan luettavaksi arvostelua varten.
