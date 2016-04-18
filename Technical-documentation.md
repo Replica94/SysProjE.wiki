@@ -114,26 +114,108 @@ Moduuleista erotellaan "valmisosat", eli muualta sellaisenaan tai muo-katen napa
 Tässä voidaan myös esittää nimeämiskäytäntöjä, viittauksia tyylioppai-siin yms. kaikkien moduulien toteutukseen liittyviä asioita.
 
 ### 3.3 Database architecture
-Tässä kohdassa kuvataan tiedostot ja tietokannat, mm. jako tiedostoi-hin ja/tai tietokantoihin, tiedostojen ja tietokantojen väliset liittymät, tiedostojen ja tietokantojen organisointi, käytettävät tietokantaohjel-mistot (jos on), suojaukset, toipuminen, varmistukset, huolto, ylläpito. 
-Tiedostoista ja tietokannoista esitetään rakenne (esim. taulut eli relaa-tiokuvaukset, mikäli toteutus tehdään relaatiotietokannalla). Suunnitte-ludokumentissa määrittelydokumentin tietosisältökuvaukset muunne-taan fyysisen tietokannan kuvauksiksi. Esimerkiksi relaatio¬tieto¬kantaa käytettäessä määrittelydokumentin tietosisältökuvauksessa mahdolli-sesti olevat periytymissuhteet ja monta-moneen –yhteydet puretaan. Lisäksi määritellään navigointia varten tarvittavat indeksit. Kuvauksen perusteella pitäisi pystyä kirjoittamaan tietokantaa luotaessa tarvittavat SQL-kielen create table- ja create index -lauseet. 
-Tietokantaratkaisusta ja tiedostoista kuvataan:
-  * ratkaisun yleiskuva, tietokannat, tiedostot ja niiden väliset liittymät
-  * tietokantaa käyttävät muut ohjelmistot tai järjestelmät
-  * tietokannan tukiohjelmisto (esim. varmistukset, toipuminen, testaus)
-  * tietokannoista ja tiedostoista
-  * tietokannan rakenne (luokkakaavio selityksineen)
-  * tiedoston tietueiden kenttien ja tietokannan taulujen sarakkeiden kuvaukset:
-  * kentän nimi tai tunniste
-  * kentän merkitys
-  * kentän pituus ja muoto
-  * sallitut arvot tyyppi
-  * käsittely- tai laskentasäännöt
-  * suhteet muihin tietoihin
-  * päivityskriteerit ja -tavat
-  * tilavaatimukset
-  * ylläpitonäkökohdat
-  * varmistusnäkökohdat
-  * suojausnäkökohdat.
+
+Medicutor uses two separate databases: one for application data, 
+such as account names and passwords and player highscores; and 
+another database for constant medicine data.
+
+#### 3.3.1 Application database
+
+The application database uses PostgreSQL hosted on Heroku.
+It contains login related data and player highscores. It holds
+three tables in total.
+
+[[https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/appdb.png|alt=DB diagram]]
+
+##### Account
+
+The account table holds account data (usernames and passwords).
+
+NOTE: When deleting rows from the account table, it is necessary to first 
+delete rows from auth_token and score that belong to the user
+that is to be deleted.
+
+`CREATE TABLE account
+(
+    id serial NOT NULL,
+    username character varying(20),
+    pwhash character varying(255),
+    CONSTRAINT account_pkey PRIMARY KEY (id),
+    CONSTRAINT account_username_key UNIQUE (username)
+);`
+
+| Field    | Description                                         |
+| -------- | --------------------------------------------------- |
+| id       | surrogate key                                       |
+| username | account username                                    |
+| pwhash   | user's password, as hashed by PHP's password_hash() |
+
+##### Auth token
+
+The auth_token table holds tokens that are used to authorize the user
+with the *remember me*-functionality.
+
+`CREATE TABLE auth_token
+(
+    id serial NOT NULL,
+    userid serial NOT NULL,
+    selector character varying(12) NOT NULL,
+    token character varying(64) NOT NULL,
+    expires timestamp without time zone NOT NULL,
+    CONSTRAINT auth_token_pkey PRIMARY KEY (id),
+    CONSTRAINT auth_token_userid_fkey FOREIGN KEY (userid)
+        REFERENCES account (id) 
+);`
+
+| Field    | Description                                         |
+| -------- | --------------------------------------------------- |
+| id       | surrogate key                                       |
+| userid   | owner of the token, references account.id           |
+| selector | used to select the token. stored in a cookie        |
+| token    | the token itself, used to validate the login        |
+| expires  | time when the token expires                         |
+
+##### Score
+
+The score table holds player scores.
+
+`CREATE TABLE score
+(
+    id serial NOT NULL,
+    accountid serial NOT NULL,
+    difficulty integer NOT NULL,
+    score integer NOT NULL,
+    added timestamp without time zone NOT NULL,
+    CONSTRAINT score_pkey PRIMARY KEY (id),
+    CONSTRAINT score_account_fkey FOREIGN KEY (accountid)
+        REFERENCES account (id)
+);`
+
+| Field      | Description                                                          |
+| ---------- | -------------------------------------------------------------------- |
+| id         | surrogate key                                                        |
+| accountid  | owner of the score, references account.id                            |
+| difficulty | difficulty that the score was achieved in, 1 = easy, 2 = medium, etc |
+| score      | the score as an integer                                              |
+| added      | date and time when the score was achieved                            |
+
+
+#### 3.3.2 Drug database
+
+The drug database is hosted on a VPS provided by Digital Ocean
+and uses MySQL. It contains medicine data that is queried from 
+the application and used to populate the game with real world
+data.
+
+The Drug database is shared by other teams working on the same
+project.
+
+[[https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/druq.png|alt=DB diagram]]
+
+The drug database data was imported from Fimea.
+See [Fimea's page](http://www.fimea.fi/laakehaut_ja_luettelot/perusrekisteri)
+for more detailed information about the database and its fields.
+
 	
 ### 3.4	Bug and exception procedures
 Virhe- ja poikkeusmenettelyt yleisellä (arkkitehtuuri) tasolla. Luvussa 4 kuvataan tarkemmin moduulitasolla. 
