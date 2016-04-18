@@ -64,28 +64,31 @@ Kunkin luvun sisältöä kuvataan enemmän kuin mitä pelkkä sisällysluet-telo
 Myös mahdolliset liitteet kuvaillaan tässä, esim. liitteet 1-4 sisältävät järjestelmän pääosien luokkakaaviot.
 
 ## 2 System overview
-Luvussa esitetään toteutettavan järjestelmän yleiskuvaus, johdatus asi-akkaan ympäristöön ja sovellusalueeseen.
 
 ### 2.1	Application domain
-Kuvataan ympäristö, johon tuote tai järjestelmä liittyy. Esimerkiksi TUT:n opintotoimiston salivarausjärjestelmä.
+
+Medicutor is a standalone game made for the school of health and social studies at JAMK. The game is deployed to the Heroku cloud platform from Github.
 
 ### 2.2	System and its environment
-Määritetään, mitä järjestelmä tässä ympäristössä tekee, ja käyttääkö kuvattu järjestelmä muita ohjelmia tai järjestelmiä, eli onko se jonkin suuremman järjestelmän osa.
+
+
+Medicutor is run through Heroku where it is deployed from Github. Users accessing the game connect to Heroku over HTTP.
 
 ### 2.3	Hardware environment
-Kuvataan laitteistoympäristö, jossa järjestelmä toimii. Esimerkiksi mitä oheislaitteita tarvitaan, mitä keskusyksiköltä odotetaan, mitä laitteiden ominaisuuksia ohjelma hyödyntää, mitkä laitteiston ominaisuudet ra-joittavat teknisiä ratkaisuja ja millaiset ovat liittymät muihin tietoko-neisiin.
+
+Medicutor does not have any special hardware requirements. A device with access to internet is all that is needed with the exception of mobile phones as the game will not work on them. Recommended screen resolution is 1080p. A mouse is also needed.
 
 ### 2.4	Software environment
-Esitetään järjestelmän ohjelmistoympäristö tarkkoine versioineen: käyt-töjärjestelmä, kääntäjä, muut apuvälineet, tietokantaohjelmisto, tieto-liikenneohjelmisto, www-selain, liittymät muihin ohjelmistoihin ja so-velluksiin sekä muut laitteistossa yhtä aikaa ajettavat ohjelmat. Tarvit-taessa voidaan selittää myös kehitys- ja testausympäristö. 
+
+Medicutor works on any operating system as long as it has a web browser that supports HTML5 and can run JavaScript. Medicutor has two databases: A Heroku Postgres database and a MySQL database on Digital Ocean.
 
 ### 2.5	Preconditions
-Mainitaan tärkeät reunaehdot. Ne ovat usein asiakkaalta vaatimuksia.  Niitä voivat olla esimerkiksi toteutuslaitteisto, ohjelmisto, lait tai ase-tukset, vasteajat, kriittisyys, oikeellisuus, turvallisuus ja ohjelmointikie-li.
-Tässä voidaan mainita myös ohje dokumentin sekä koodin komment-tien, muuttujien ja funktioiden yms. kielisyydestä.
+
+Preconditions for Medicutor can be found in the [requirement specification](https://github.com/Replica94/SysProjE/wiki/requirement-specification) document.
 
 ### 2.6	Contracts and standards
-Jos käytetään standardien ja/tai eri sopimusten mukaisia suunnittelu-menetelmiä, kuvaustapoja, dokumentointimalleja tms., niin ne maini-taan. Kuvataan myös mahdollisesti valmisosien käyttö ja niiden ni-meämissäännöt (tarvittaessa viittaus liitteeseen tai omaan dokument-tiinsa).
-Myös erilaiset direktiivit, viranomaismääräykset ja ohjeistot mainitaan, mikäli ne vaikuttavat suunnitteluun. Tässä ne voi mainita nimeltä ja kohdassa 1.5 esitetään koko lähde tarkasti.
-Otetaan kantaa myös projektin aineiston luottamuksellisuuteen mikäli siitä on aiheellista mainita. Luottamuksellisuuteen liittyviä asioita ovat esimerkiksi: jakelu, säilytys, vanhojen versioiden hävittäminen jne.
+
+All documentation reagarding the product are public.
 
 ## 3 Architecture description
 
