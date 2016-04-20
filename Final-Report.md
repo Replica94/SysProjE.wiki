@@ -47,16 +47,19 @@ Ryhmän päätökset olivat demokraattisia suunnitelman mukaan, vaikkakin viimei
 * Sprint 13-14: Kirjoitettiin tekninen dokumentaatio ja loppuraportti. Korjattiin ja lisättiin muutama ominaisuus, jotka nostettiin keskustelun aiheeksi testauksen aikana.
 
 ## 3. ONGELMAT JA NIIDEN RATKAISUT
-ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)
-### 3.1.1.Ongelmat suunnittelussa
+ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)   
+
+### 3.1.1. Ongelmat suunnittelussa
 * Vaikeuksia konkretisoida asiakkaan tarpeet.
   * Kommunikointi ei toiminut.
   * Kontaktipinta liian pieni.
   * Ratkaisu: Toteutettiin projekti sen tiedon pohjalta mitä lyhyissä tapaamisissa saatiin selville.   
-### 3.1.2.Ongelmat toteutuksessa
+
+### 3.1.2. Ongelmat toteutuksessa
 * Resurrsit loppuivat
-  * Ratkaisu: Toteutettiin pelistä demo-versio. Listattiin suunitellut ominaisuudet jatkokehitykseen. 
-### 3.1.3.Muut ongelmat tai toteutuneet riskit ja niiden käsittely
+  * Ratkaisu: Toteutettiin pelistä demo-versio. Listattiin suunitellut ominaisuudet jatkokehitykseen.    
+
+### 3.1.3. Muut ongelmat tai toteutuneet riskit ja niiden käsittely
 * Riski: Github windows -ohjelma poisti yhden ryhmänjäsenen päivässä toteuttaman koodin.
   * Ratkaisu: Kirjoitettiin uudelleen.
 * Ryhmänjäsen kipeänä.
