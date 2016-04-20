@@ -36,6 +36,12 @@ Projektin tavoite on luoda lääkkeentunnistus peli JAMKin hyvinvointiyksikölle
 
 ### 2.2. Projektin onnistuminen (suunnitelma vs. toteutuma)
 
+* Sprint 0, 1 ja 2: Ympäristön pystyttäminen ja opetteleminen. Osa sujui ongelmitta, sillä ohjaajat olivat laatineet listan mitä pitää tehdä. Ryhmän jäsenet hyväksyivät heille asetetut tehtävät. 
+
+* Sprint 3, 4 ja 5: Dokumentaatiota ja mockup suunnittelua. Ryhmän jäsenet laativat dokumentaatiot mukisematta ja saimme kaikki dokumentaatiot tehtyä ilman ongelmia. Mockupin aikana muutettiin hieman pelin ideaa. Kaikki sprinttien kohdat saatiin tehtyä määräaikaan mennessä. 
+
+* Sprint 6: Toteutuksen suunnittelua. Ryhmä alkoi pitää huolta omasta ajankäytöstään ja päätti itse asiat joita toteutetaan sprintin aikana. 
+
 Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
 • prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
 • projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
