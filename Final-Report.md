@@ -52,7 +52,7 @@ ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkais
 * Vaikeuksia konkretisoida asiakkaan tarpeet.
   * Kommunikointi ei toiminut.
   * Kontaktipinta liian pieni.
-    * Ratkaisu: Toteutettiin projekti sen tiedon pohjalta mitä lyhyissä tapaamisissa saatiin selville.
+  * Ratkaisu: Toteutettiin projekti sen tiedon pohjalta mitä lyhyissä tapaamisissa saatiin selville.
 ### 3.1.2.	Ongelmat toteutuksessa
 * Resurrsit loppuivat
   * Ratkaisu: Toteutettiin pelistä demo-versio. Listattiin suunitellut ominaisuudet jatkokehitykseen. 
