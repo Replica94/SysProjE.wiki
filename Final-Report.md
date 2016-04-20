@@ -115,8 +115,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 | **Lauri** | Mielestäni projektimme oli suunniteltu tarpeeksi hyvin, jotta siitä voitiin lähteä kehittämään jotain oikeaa tuotosta. Tästä voidaan olla eri mieltä, mutta tämä on minun mielipiteeni. Suunnitelmaa päivitettiin tarvittaessa, muttei liikoja; myös vaatimusmäärittely koki muutoksia projektin edetessä. Sihteerinä tehtäväni oli hoitaa dokumenttien tuotot; niiden tuli olla ajoissa tehtynä sekä itseni että toisen dokumentoijan osalta. Dokumenttien teko onnistui hyvin, ei valittamista. |
 | **Risto** | Projekti seurasi suunnitelmaa hyvin, mutta resurssit loppuivat kesken. Työmäärän arviointi oli ehkä puutteellista. Lopputuote edusti kuitenkin visiotamme hyvin, muutamia ominaisuuksia jäi vain puuttumaan. |
 | **Antti** | Projektin suunniteltu lopputulos saattoi olla liian kunnianhimoinen, ja lopullinen toteutus jäi hieman vajaaksi. Kaikki dokumentaatiot sun muut tulivat "ajallaan". |
-| **Santeri** | Projektin suunnitelu onnistui hyvin. Suunnitelmista pidettiin kiinni suurimmaksi osaksi. Resurssien käyttö kirjattiin ylös ja sitä seuratttiin tarkasti. Projektin loppupuolella huomattiin että resurssit loppuivat kesken, joka hieman
-söi lopputuotteesta ominaisuuksia. |
+| **Santeri** | Projektin suunnitelu onnistui hyvin. Suunnitelmista pidettiin kiinni suurimmaksi osaksi. Resurssien käyttö kirjattiin ylös ja sitä seuratttiin tarkasti. Projektin loppupuolella huomattiin että resurssit loppuivat kesken, joka hieman söi lopputuotteesta ominaisuuksia. |
 
 #### 4.2.3. Vuorovaikutus
 • yhteydenpito sidosryhmiin (ketkä ovat sidosryhmiä?)
