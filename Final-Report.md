@@ -144,6 +144,8 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 | --- | --- |
 | **Lauri** | Asenteeni tätä projektia kohtaan tämän kevään aikana on ollut positiivinen. Olen ollut avoin uusille asioille sekä ongelmille, joita oli odotettavissa jo alkumetreiltä asti. Mikään ei kuitenkaan ollut ylitsepääsemätöntä. |
 | **Risto** | Oli mielenkiintoista päästä tekemään "oikeaa" projektia monen hengen ryhmällä. Oli helppo pitää hyvä asenne hyvässä ryhmässä. Ote projektista pysyi hyvänä alusta loppuun asti. |
+| **Antti** | Ihan ok. Toteutuksen tekeminen oli bueno. Dokumentaatio ei niinkään. |
+
 
 #### 4.2.5. Tulos
 Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuolisten hyödyksi
@@ -157,7 +159,7 @@ Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuoliste
 | --- | --- |
 | **Lauri** | Projektin lopputulema antoi eräänlaisen mallin projektityöstä. Projektin tuotokset ovat varsin hyviä, olen tyytyväinen lopputuloksiin. Projekti antoi myös oppia monesta asiasta, kuten ryhmätyöskentelystä ja tarvittavista työkaluista. Kaiken kaikkiaan tulokset olivat hyviä. |
 | **Risto** | Projekti tuotti hyvän pohjan lääkepelille. Henkilökohtainen "tulokseni" on oppi eri työkaluista ja ryhmätyöstä. |
-
+| **Antti** | Lopputulos oli kelpo. Ainakin opin mitä ei kannata tehdä kun tekee lääkepeliä JavaScriptillä. |
 
 #### 4.2.6. Potentiaalinen liiketoiminta
 Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmis harkitsemaan oman yrityksen perustamisesta ratkaisun edelleen kehittämiseksi ja myymiseksi?
@@ -166,6 +168,7 @@ Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmi
 | --- | --- |
 | **Lauri** | Yrittäjyys ei ole kiinnostuksen kohde tässä vaiheessa. |
 | **Risto** | En ole kiinnostunut yrittäjyydestä. |
+| **Antti** | En usko että liiketoiminta olisi kannattavaa. |
 
 #### 4.2.7. Arvosanaehdotukset
 <Voitte jakaa arvosanaehdotuksen ryhmän sisällä siten, että joku enemmän töitä tehnyt saisi paremman arvosanan>
@@ -174,6 +177,7 @@ Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmi
 | --- | --- |
 | **Lauri** | Kaikki ryhmäläiset ansaitsevat kurssista arvosanan 5 |
 | **Risto** | kaikille 5 |
+| **Antti** | Joo |
 
 ## 5. LÄHTEET
 
