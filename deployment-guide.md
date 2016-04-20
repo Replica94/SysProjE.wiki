@@ -5,6 +5,7 @@
 * PHP 5.5+
 * A PostgreSQL server for the application database
 * Drug DB credentials
+* reCAPTCHA keys
 
 ## Deployment
 
