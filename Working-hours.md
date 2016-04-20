@@ -1,3 +1,6 @@
+***
+# Total hours: **503** (20.4.2016)
+***
 ## Eppu Heilimo
 | Date | Hours | Tasks |
 |:----:|:----:|:----:|
