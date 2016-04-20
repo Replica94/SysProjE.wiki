@@ -36,20 +36,26 @@ Projektin tavoite on luoda lääkkeentunnistus peli JAMKin hyvinvointiyksikölle
 
 ### 2.2. Projektin onnistuminen (suunnitelma vs. toteutuma)
 
+Projekti toteutui suunitelman mukaisesti, paitsi resurssien (ajan) loppuminen aiheutti ominaisuuksien karsimista. Ominaisuudet listattiin teknisen dokumentaation jatkokehityslistalle. Jokaisen sprintin päämäärät päätettiin maanantaisin ryhmän kokoontuessa. Joitakin Focus-ketjun työkaluja ei käytetty (Slack) tai niiden käyttäminen oli vähäistä (Trello). Käyttämättä jätetyt työkalut oli kuitenkin suuniteltua, käytimme itse valitsemia työkaluja (Watchapp).   
+
+Ryhmän päätöset olivat demokraattisia suunitelman mukaan, vaikkakin viimeinen sana oli ryhmän managerilla jos päätöstä ei saatu aikaiseksi kohtuulisessa ajassa. Suunitelman mukaisesti myös ryhmänjäsenten roolit pysyivät. Alkuperäisten roolien lisäksi ryhmänjäsenet tekivät asioita jotka vaativat enemmän aikaa. (Esimerkiksi suunnittelija koodasi, sihteeri loi graafisia elementtejä).  
+
 * Sprint 0, 1 ja 2: Ympäristön pystyttäminen ja opetteleminen. Osa sujui ongelmitta, sillä ohjaajat olivat laatineet listan mitä pitää tehdä. Ryhmän jäsenet hyväksyivät heille asetetut tehtävät. 
 
 * Sprint 3, 4 ja 5: Dokumentaatiota ja mockup suunnittelua. Ryhmän jäsenet laativat dokumentaatiot mukisematta ja saimme kaikki dokumentaatiot tehtyä ilman ongelmia. Mockupin aikana muutettiin hieman pelin ideaa. Kaikki sprinttien kohdat saatiin tehtyä määräaikaan mennessä. 
 
 * Sprint 6: Toteutuksen suunnittelua. Ryhmä alkoi pitää huolta omasta ajankäytöstään ja päätti itse asiat joita toteutetaan sprintin aikana. 
 
-* Sprint 7-8: Toteutettiin pelimoottoria ja pystytettiin tietokanta onnistuneesti. Kirjautuminen ja rekisteröityminen toteutettu. Päätettiin käyttää herokun omaa tietokantaa käyttäjätietojen tallentamiseen. Aloitettiin piirtämään lisää graafisia elementtejä. 
+* Sprint 7-8: Toteutettiin pelimoottoria ja pystytettiin tietokanta onnistuneesti. Kirjautuminen ja rekisteröityminen toteutettu. Päädyttiin käyttämään herokun omaa tietokantaa käyttäjätietojen tallentamiseen. Aloitettiin piirtämään lisää graafisia elementtejä. 
 
-* Sprint 9-10: 
+* Sprint 9-10: Toteutettiin pelin ominaisuuksia. Ryhdyttiin keskustelemaan mitä ominaisuuksia ei toteuteta sillä resurssit ei selvästi riittäneet. Päätyttiin että luodaan demo versio pelistä. Peliä täten voisi pelata vain helpoimmalla vaikeusasteella. Aloitettiin listaamaan jatkokehitysideoita. Käytettiin aikaa pelin näyttävyyteen lisäämällä animaatiota ja dialogia. 
+
+* Sprint 11-12: Rajallisen ajan takia saatettiin pelin demo versio siihen tilaan että sitä voidaan pelata ja demonstroida. Lisättiin tärkeimpiä ominaisuuksia jotka ovat pelin idean vuoksi pakollisia (lääkelaskut, high score). 
+
+* Sprint 13-14: Kirjoitettiin tekninen dokumentaatio ja loppuraportti. Korjattiin ja lisättiin muutama ominaisuus, jotka nostettiin keskustelun aiheeksi testauksen aikana. 
 
 Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
 • prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
-• projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
-• projektin ulkopuoliset resurssit: konsultaatiot, koulutus, katselmoinnit, testaukset jne.
 
 ## 3. ONGELMAT JA NIIDEN RATKAISUT
 ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)
