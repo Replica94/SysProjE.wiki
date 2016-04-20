@@ -82,7 +82,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 | --- | --- |
 | **Lauri** | Toimiessani projektiryhmän sihteerinä olen oppinut toimimaan projektipäällikön oikeana kätenä. Olen oppinut kirjoittamaan virallisia projektidokumentteja, joiden pohjia voi käyttää tulevaisuudessa. Ongelmanratkaisussa käytettiin kaikkien ryhmän jäsenten aivoja, jotta yhden henkilön ei tarvitsisi rasittaa itseään liialti. Ryhmätyö muutoin toimi hyvin; en ole löytänyt mitään valittamista organisoinnista, paitsi joidenkin asioiden informointiin liittyen oli ollut ongelmia. |
 | **Risto** | Motivaatiota lisäsi hyvä ryhmä, jonka kaikki jäsenet tekivät töitä kotonakin, ja jonka kanssa kommunikaatio toimi hyvin. Ryhmän jäsenet asettuivat rooleihinsa luonnollisesti. Ryhmäläiset eivät olleet missään vaiheessa kadoksissa. Isompia kriisejä ei ollut. |
-| **Antti** | Kaikki vaan toimi. 4/5 |
+| **Antti** | Kaikki vaan toimi. Paikoitellen. 4/5 |
 
 
 #### 4.2.2. Suunnitelmallisuus (projektityöskentely) 
@@ -102,6 +102,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 | --- | --- |
 | **Lauri** | Mielestäni projektimme oli suunniteltu tarpeeksi hyvin, jotta siitä voitiin lähteä kehittämään jotain oikeaa tuotosta. Tästä voidaan olla eri mieltä, mutta tämä on minun mielipiteeni. Suunnitelmaa päivitettiin tarvittaessa, muttei liikoja; myös vaatimusmäärittely koki muutoksia projektin edetessä. Sihteerinä tehtäväni oli hoitaa dokumenttien tuotot; niiden tuli olla ajoissa tehtynä sekä itseni että toisen dokumentoijan osalta. Dokumenttien teko onnistui hyvin, ei valittamista. |
 | **Risto** | Projekti seurasi suunnitelmaa hyvin, mutta resurssit loppuivat kesken. Työmäärän arviointi oli ehkä puutteellista. Lopputuote edusti kuitenkin visiotamme hyvin, muutamia ominaisuuksia jäi vain puuttumaan. |
+| **Antti** | Projektin suunniteltu lopputulos saattoi olla liian kunnianhimoinen, ja lopullinen toteutus jäi hieman vajaaksi. Kaikki dokumentaatiot sun muut tulivat "ajallaan". |
 
 #### 4.2.3. Vuorovaikutus
 • yhteydenpito sidosryhmiin (ketkä ovat sidosryhmiä?)
@@ -126,6 +127,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 | --- | --- |
 | **Lauri** | Mielestäni ryhmän sisäinen kommunikaatio toimi hyvin, kaikki hommat saatiin jaettua ilman suurempia vastalauseita. Kommunikointi HYVI-opiskelijoiden kanssa olisi voinut olla parempaa. Sama pätee myös asiakkaaseen; aikaisemman kontaktin saaminen asiakkaan kanssa olisi auttanut projektin aloittamisessa huomattavasti enemmän. Opiskelijoiden ja asiantuntijoiden apua olisi voinut kaivata aikaisemminkin, mutta onnistui se näinkin. Asiakastapaamisia olisi voinut olla useamminkin. |
 | **Risto** | Ryhmän sisäinen kommunikaatio toimi hyvin. Ryhmäläiset ilmaantuivat lähes poikkeuksetta luennoille ja projektitapaamisiin, ja jos joku oli hukassa niin WhatsAppilla sai kiinni helposti. Vuorovaikutus sidosryhmiin oli hieman  puutteellisempaa -- erityisesti yhteys asiakkaan olisi voinut toimia paremmin. |
+| **Antti** | Sisäinen kommunikaatio toimi suurimmaksi osaksi. Joskus ohjelman lähdekoodin dokumentaatio (tai sen puuttuminen) aiheutti pienoisia ongelmia. Ulkoinen kommunikaatio oli rajallinen. |
 
 #### 4.2.4. Asenne
 • tehtävään 
