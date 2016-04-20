@@ -31,9 +31,15 @@ Seuraava dokumentti tulee pitämään sisällään kaiken tiedon projektin etene
 
 ## 2. TEHTÄVÄ, TAVOITE, TULOKSET
 ### 2.1. Yhteenveto projektin toteumasta
-Koko projektin toteuma (projektisuunnitelman tavoitteisiin ja tehtäviin peilaten): mitä piti tehdä (eli kertokaa ensin lyhyesti projektin tavoite/tarkoitus), mitä tehtiin (liitteenä voi olla projektin tulosten yhteenveto), miten onnistuttiin
+Projektin tavoite on luoda lääkkeentunnistus peli JAMKin hyvinvointiyksikölle. Pelin tarkoitus on opettaa sairaanhoitaja opiskelijoille lääkeaineiden tunnistusta ja lääkelaskuja. Projekti toteutui hyvin resurssejen määrään nähden. E-Team lähti toteuttamaan kunnianhimoista peliä johon resurssit (100 tuntia per tiiminjäsen) eivät riittäneet. Jatkokehitys lista on tästä syystä pitkä. Resurssien käyttö oli tehokasta ja saimme aikaiseksi enemmän mitä puolessa välissä projektia ennustimme. Projektin lopputulos on pelin demo josta puuttuu tärkeitä ominaisuuksia. 
+
 
 ### 2.2. Projektin onnistuminen (suunnitelma vs. toteutuma)
+* Prosessin rakenne: Projekti alkoi suunittelulla jota tehtiin jo ympäristön pystyttämisen aikana (Sprint 0 ja 1).   
+Asiakkaan tapaamisen ja haastattelujen jälkeen ideoitiin erilaisia pelejä ja tartuttiin nopeasti yhteen ideaan.   
+Ideointi tapahtui keskustelemalla asiasta. Kaikki saivat kertoa omat ideansa joista yhdistettiin parhaat ja yhteensopivimmat. Peli ideaa lähdettiin illustroimaan mockup työkaluilla jonka aikana kirjoitettiin alku dokumentaatioita ja opeteltiin useita työkaluja. Työt jaettiin ryhmänjäsenten halujen mukaisesti ja managerin määräämänä.   
+Mockup-esityksen jälkeen lähdettiin toteuttamaan peliä 
+
 Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
 • prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
 • projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
