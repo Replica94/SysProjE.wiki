@@ -35,10 +35,6 @@ Projektin tavoite on luoda lääkkeentunnistus peli JAMKin hyvinvointiyksikölle
 
 
 ### 2.2. Projektin onnistuminen (suunnitelma vs. toteutuma)
-* Prosessin rakenne: Projekti alkoi suunittelulla jota tehtiin jo ympäristön pystyttämisen aikana (Sprint 0 ja 1).   
-Asiakkaan tapaamisen ja haastattelujen jälkeen ideoitiin erilaisia pelejä ja tartuttiin nopeasti yhteen ideaan.   
-Ideointi tapahtui keskustelemalla asiasta. Kaikki saivat kertoa omat ideansa joista yhdistettiin parhaat ja yhteensopivimmat. Peli ideaa lähdettiin illustroimaan mockup työkaluilla jonka aikana kirjoitettiin alku dokumentaatioita ja opeteltiin useita työkaluja. Työt jaettiin ryhmänjäsenten halujen mukaisesti ja managerin määräämänä.   
-Mockup-esityksen jälkeen lähdettiin toteuttamaan peliä 
 
 Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
 • prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
