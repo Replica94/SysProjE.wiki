@@ -49,7 +49,6 @@
 | **Hours total** | **109** |  |
 
 ## Risto Karjalainen
-
 | Date | Hours | Tasks |
 |:----:|:----:|:----:|
 | 11.1. | 2 | class |
@@ -104,7 +103,6 @@
 | **Hours total** | **102** |  |
 
 ## Lauri Korte
-
 | Date | Hours | Tasks |
 |:----:|:----:|:----:|
 | 11.1. | 2 | class |
@@ -151,7 +149,6 @@
 | **Hours total** | **100** |  |
 
 ## Antti Mäkelä
-
 | Date | Hours | Tasks |
 |:----:|:----:|:----:|
 | 11.1. | 2 | class |
@@ -199,7 +196,6 @@
 | **Hours total** | **103** |  |
 
 ## Santeri Taponen
-
 | Date | Hours | Tasks |
 |:----:|:----:|:----:|
 | 11.1. | 2 | class |
