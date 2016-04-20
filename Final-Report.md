@@ -42,6 +42,10 @@ Projektin tavoite on luoda lääkkeentunnistus peli JAMKin hyvinvointiyksikölle
 
 * Sprint 6: Toteutuksen suunnittelua. Ryhmä alkoi pitää huolta omasta ajankäytöstään ja päätti itse asiat joita toteutetaan sprintin aikana. 
 
+* Sprint 7-8: Toteutettiin pelimoottoria ja pystytettiin tietokanta onnistuneesti. Kirjautuminen ja rekisteröityminen toteutettu. Päätettiin käyttää herokun omaa tietokantaa käyttäjätietojen tallentamiseen. Aloitettiin piirtämään lisää graafisia elementtejä. 
+
+* Sprint 9-10: 
+
 Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
 • prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
 • projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
