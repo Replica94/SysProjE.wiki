@@ -155,6 +155,7 @@ Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuoliste
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
+| **Lauri** | Projektin lopputulema antoi eräänlaisen mallin projektityöstä. Projektin tuotokset ovat varsin hyviä, olen tyytyväinen lopputuloksiin. Projekti antoi myös oppia monesta asiasta, kuten ryhmätyöskentelystä ja tarvittavista työkaluista. Kaiken kaikkiaan tulokset olivat hyviä. |
 | **Risto** | Projekti tuotti hyvän pohjan lääkepelille. Henkilökohtainen "tulokseni" on oppi eri työkaluista ja ryhmätyöstä. |
 
 
