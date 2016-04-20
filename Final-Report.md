@@ -164,16 +164,16 @@ Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmi
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
-| **Risto** | En ole kiinnostunut yrittäjyydestä. |
 | **Lauri** | Yrittäjyys ei ole kiinnostuksen kohde tässä vaiheessa. |
+| **Risto** | En ole kiinnostunut yrittäjyydestä. |
 
 #### 4.2.7. Arvosanaehdotukset
 <Voitte jakaa arvosanaehdotuksen ryhmän sisällä siten, että joku enemmän töitä tehnyt saisi paremman arvosanan>
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
-| **Risto** | kaikille 5 |
 | **Lauri** | Kaikki ryhmäläiset ansaitsevat kurssista arvosanan 5 |
+| **Risto** | kaikille 5 |
 
 ## 5. LÄHTEET
 
