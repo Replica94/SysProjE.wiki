@@ -1,5 +1,4 @@
 ## Eppu Heilimo
-
 | Date | Hours | Tasks |
 |:----:|:----:|:----:|
 | 11.1. | 2 | class |
