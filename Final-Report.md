@@ -54,8 +54,6 @@ Ryhmän päätöset olivat demokraattisia suunitelman mukaan, vaikkakin viimeine
 
 * Sprint 13-14: Kirjoitettiin tekninen dokumentaatio ja loppuraportti. Korjattiin ja lisättiin muutama ominaisuus, jotka nostettiin keskustelun aiheeksi testauksen aikana. 
 
-Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
-• prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
 
 ## 3. ONGELMAT JA NIIDEN RATKAISUT
 ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)
