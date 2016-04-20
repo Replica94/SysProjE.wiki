@@ -16,6 +16,7 @@
 | **[Technical documentation](technical-documentation)** | Whole E-Team | | | |
 | [Technical implementation](technical-implementation) | Lauri | This documentation is **not** final | Constant update |
 | [User guide](user-guide) | Santeri | |  | |
+| [Deployment guide](deployment-guide) | Risto | | | |
 | [Memos](memos) | | | | |
 | **[Final report](final-report)** | **E-Team** | **Divide the report to smaller parts** | **Team members shall write about things they are assigned to** |
 
