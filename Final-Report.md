@@ -121,6 +121,7 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
+| **Lauri** | Mielestäni ryhmän sisäinen kommunikaatio toimi hyvin, kaikki hommat saatiin jaettua ilman suurempia vastalauseita. Kommunikointi HYVI-opiskelijoiden kanssa olisi voinut olla parempaa. Sama pätee myös asiakkaaseen; aikaisemman kontaktin saaminen asiakkaan kanssa olisi auttanut projektin aloittamisessa huomattavasti enemmän. Opiskelijoiden ja asiantuntijoiden apua olisi voinut kaivata aikaisemminkin, mutta onnistui se näinkin. Asiakastapaamisia olisi voinut olla useamminkin. |
 | **Risto** | Ryhmän sisäinen kommunikaatio toimi hyvin. Ryhmäläiset ilmaantuivat lähes poikkeuksetta luennoille ja projektitapaamisiin, ja jos joku oli hukassa niin WhatsAppilla sai kiinni helposti. Vuorovaikutus sidosryhmiin oli hieman  puutteellisempaa -- erityisesti yhteys asiakkaan olisi voinut toimia paremmin. |
 
 #### 4.2.4. Asenne
