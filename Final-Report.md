@@ -6,6 +6,7 @@
   * 2.2. Projektin onnistuminen (suunnitelma vs. toteutuma)
 * **3. ONGELMAT JA NIIDEN RATKAISUT**
     * 3.1.1. Ongelmat suunnittelussa
+    
     * 3.1.2. Ongelmat toteutuksessa
     * 3.1.3. Muut ongelmat tai toteutuneet riskit ja niiden käsittely
 * **4. YHTEENVETO**
@@ -48,8 +49,18 @@ Ryhmän päätökset olivat demokraattisia suunnitelman mukaan, vaikkakin viimei
 ## 3. ONGELMAT JA NIIDEN RATKAISUT
 ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)
 ### 3.1.1.	Ongelmat suunnittelussa
+* Vaikeuksia konkretisoida asiakkaan tarpeet.
+  * Kommunikointi ei toiminut.
+  * Kontaktipinta liian pieni.
+    * Ratkaisu: Toteutettiin projekti sen tiedon pohjalta mitä lyhyissä tapaamisissa saatiin selville.
 ### 3.1.2.	Ongelmat toteutuksessa
+* Resurrsit loppuivat
+  * Ratkaisu: Toteutettiin pelistä demo-versio. Listattiin suunitellut ominaisuudet jatkokehitykseen. 
 ### 3.1.3.	Muut ongelmat tai toteutuneet riskit ja niiden käsittely
+* Riski: Github windows -ohjelma poisti yhden ryhmänjäsenen päivässä toteuttaman koodin.
+  * Ratkaisu: Kirjoitettiin uudelleen.
+* Ryhmänjäsen kipeänä.
+  * Ratkaisu: Delegoitiin jäsenen työt muille ja annettiin jäsenelle töitä kotia.
 
 ## 4. YHTEENVETO
 ### 4.1. Keskeiset opit
