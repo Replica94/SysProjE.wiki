@@ -17,6 +17,8 @@ Make reCAPTCHA keys (Google)
 
 Change the data-sitekey in templates/register.php to match your own public reCAPTCHA key.
 
+Change the doorbell key to your own key in each template in templates/
+
 Set the following environment variables appropriately:
 
 * **APPDB_HOST** hostname of the application database (PostgreSQL)
@@ -30,8 +32,6 @@ Set the following environment variables appropriately:
 * **DRUGDB_PASSWORD** password for the drug database
 * **DRUGDB_DATABASE** name of the database to use in the drug DB
 * **CAPTCHA_SECRET_KEY** secret key for reCAPTCHA
-
-Change the doorbell key to your own key in each template in templates/
 
 Set public/ as webroot
 
