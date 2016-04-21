@@ -6,6 +6,7 @@
 * A PostgreSQL server for the application database
 * Drug DB credentials
 * reCAPTCHA keys
+* doorbell keys
 
 ## Deployment
 
