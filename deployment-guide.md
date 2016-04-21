@@ -17,7 +17,7 @@ Make reCAPTCHA keys (Google)
 
 Change the data-sitekey in templates/register.php to match your own public reCAPTCHA key.
 
-Change the doorbell key to your own key in each template in templates/
+Change the doorbell key to your own key in public/index.php and each of the templates in templates/ 
 
 Set the following environment variables appropriately:
 
