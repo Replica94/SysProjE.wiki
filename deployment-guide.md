@@ -31,6 +31,8 @@ Set the following environment variables appropriately:
 * **DRUGDB_DATABASE** name of the database to use in the drug DB
 * **CAPTCHA_SECRET_KEY** secret key for reCAPTCHA
 
+Change the doorbell key to your own key in each template in templates/
+
 Set public/ as webroot
 
 Medicutor should now be ready to run.
