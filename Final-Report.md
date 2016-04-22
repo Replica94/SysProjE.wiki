@@ -5,8 +5,7 @@
   * 2.1. Yhteenveto projektin toteumasta
   * 2.2. Projektin onnistuminen (suunnitelma vs. toteutuma)
 * **3. ONGELMAT JA NIIDEN RATKAISUT**
-    * 3.1.1. Ongelmat suunnittelussa
-    
+    * 3.1.1. Ongelmat suunnittelussa   
     * 3.1.2. Ongelmat toteutuksessa
     * 3.1.3. Muut ongelmat tai toteutuneet riskit ja niiden käsittely
 * **4. YHTEENVETO**
@@ -19,8 +18,6 @@
     * 4.2.5. Tulos
     * 4.2.6. Potentiaalinen liiketoiminta
     * 4.2.7. Arvosanaehdotukset
-* **5. LÄHTEET**
-* **6. LIITTEET**
 
 ***
 
@@ -192,7 +189,3 @@ Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmi
 | **Risto** | kaikille 5 |
 | **Antti** | Joo |
 | **Santeri** | Koko ryhmälle arvosanaksi 4-5 |
-
-## 5. LÄHTEET
-
-## 6. LIITTEET
