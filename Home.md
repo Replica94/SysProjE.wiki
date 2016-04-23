@@ -18,5 +18,5 @@
 | [User guide](user-guide) | Santeri | |  | |
 | [Deployment guide](deployment-guide) | Risto | | | |
 | [Memos](memos) | | | | |
-| **[Final report](final-report)** | **E-Team** |  | The PDF version is **[here](https://github.com/Replica94/SysProjE/blob/master/resources/final-report.pdf)** |
+| **[Final report](final-report)** | **E-Team** |  | **[The PDF version is here](https://github.com/Replica94/SysProjE/blob/master/resources/final-report.pdf)** |
 
