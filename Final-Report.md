@@ -89,8 +89,9 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
-| **Lauri** | Toimiessani projektiryhmän sihteerinä olen oppinut toimimaan projektipäällikön oikeana kätenä. Olen oppinut kirjoittamaan virallisia projektidokumentteja, joiden pohjia voi käyttää tulevaisuudessa. Ongelmanratkaisussa käytettiin kaikkien ryhmän jäsenten aivoja, jotta yhden henkilön ei tarvitsisi rasittaa itseään liialti. Ryhmätyö muutoin toimi hyvin; en ole löytänyt mitään valittamista organisoinnista, paitsi joidenkin asioiden informointiin liittyen oli ollut ongelmia. |
+| **Eppu** |  |
 | **Risto** | Motivaatiota lisäsi hyvä ryhmä, jonka kaikki jäsenet tekivät töitä kotonakin, ja jonka kanssa kommunikaatio toimi hyvin. Ryhmän jäsenet asettuivat rooleihinsa luonnollisesti. Ryhmäläiset eivät olleet missään vaiheessa kadoksissa. Isompia kriisejä ei ollut. |
+| **Lauri** | Toimiessani projektiryhmän sihteerinä olen oppinut toimimaan projektipäällikön oikeana kätenä. Olen oppinut kirjoittamaan virallisia projektidokumentteja, joiden pohjia voi käyttää tulevaisuudessa. Ongelmanratkaisussa käytettiin kaikkien ryhmän jäsenten aivoja, jotta yhden henkilön ei tarvitsisi rasittaa itseään liialti. Ryhmätyö muutoin toimi hyvin; en ole löytänyt mitään valittamista organisoinnista, paitsi joidenkin asioiden informointiin liittyen oli ollut ongelmia. |
 | **Antti** | Kaikki vaan toimi. Paikoitellen. 4/5 |
 | **Santeri** | Ryhmä toimi mielestäni todella hyvin. Kaikki tekivät töitä ja kommunikaatio pelasi. Kaikkien mielipide otettiin ongelmanratkaisussa huomioon. |
 
@@ -109,8 +110,9 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
-| **Lauri** | Mielestäni projektimme oli suunniteltu tarpeeksi hyvin, jotta siitä voitiin lähteä kehittämään jotain oikeaa tuotosta. Tästä voidaan olla eri mieltä, mutta tämä on minun mielipiteeni. Suunnitelmaa päivitettiin tarvittaessa, muttei liikoja; myös vaatimusmäärittely koki muutoksia projektin edetessä. Sihteerinä tehtäväni oli hoitaa dokumenttien tuotot; niiden tuli olla ajoissa tehtynä sekä itseni että toisen dokumentoijan osalta. Dokumenttien teko onnistui hyvin, ei valittamista. |
+| **Eppu** |  |
 | **Risto** | Projekti seurasi suunnitelmaa hyvin, mutta resurssit loppuivat kesken. Työmäärän arviointi oli ehkä puutteellista. Lopputuote edusti kuitenkin visiotamme hyvin, muutamia ominaisuuksia jäi vain puuttumaan. |
+| **Lauri** | Mielestäni projektimme oli suunniteltu tarpeeksi hyvin, jotta siitä voitiin lähteä kehittämään jotain oikeaa tuotosta. Tästä voidaan olla eri mieltä, mutta tämä on minun mielipiteeni. Suunnitelmaa päivitettiin tarvittaessa, muttei liikoja; myös vaatimusmäärittely koki muutoksia projektin edetessä. Sihteerinä tehtäväni oli hoitaa dokumenttien tuotot; niiden tuli olla ajoissa tehtynä sekä itseni että toisen dokumentoijan osalta. Dokumenttien teko onnistui hyvin, ei valittamista. |
 | **Antti** | Projektin suunniteltu lopputulos saattoi olla liian kunnianhimoinen, ja lopullinen toteutus jäi hieman vajaaksi. Kaikki dokumentaatiot sun muut tulivat "ajallaan". |
 | **Santeri** | Projektin suunnitelu onnistui hyvin. Suunnitelmista pidettiin kiinni suurimmaksi osaksi. Resurssien käyttö kirjattiin ylös ja sitä seuratttiin tarkasti. Projektin loppupuolella huomattiin että resurssit loppuivat kesken, joka hieman söi lopputuotteesta ominaisuuksia. |
 
@@ -135,8 +137,9 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
-| **Lauri** | Mielestäni ryhmän sisäinen kommunikaatio toimi hyvin, kaikki hommat saatiin jaettua ilman suurempia vastalauseita. Kommunikointi HYVI-opiskelijoiden kanssa olisi voinut olla parempaa. Sama pätee myös asiakkaaseen; aikaisemman kontaktin saaminen asiakkaan kanssa olisi auttanut projektin aloittamisessa huomattavasti enemmän. Opiskelijoiden ja asiantuntijoiden apua olisi voinut kaivata aikaisemminkin, mutta onnistui se näinkin. Asiakastapaamisia olisi voinut olla useamminkin. |
+| **Eppu** |  |
 | **Risto** | Ryhmän sisäinen kommunikaatio toimi hyvin. Ryhmäläiset ilmaantuivat lähes poikkeuksetta luennoille ja projektitapaamisiin, ja jos joku oli hukassa niin WhatsAppilla sai kiinni helposti. Vuorovaikutus sidosryhmiin oli hieman  puutteellisempaa -- erityisesti yhteys asiakkaan olisi voinut toimia paremmin. |
+| **Lauri** | Mielestäni ryhmän sisäinen kommunikaatio toimi hyvin, kaikki hommat saatiin jaettua ilman suurempia vastalauseita. Kommunikointi HYVI-opiskelijoiden kanssa olisi voinut olla parempaa. Sama pätee myös asiakkaaseen; aikaisemman kontaktin saaminen asiakkaan kanssa olisi auttanut projektin aloittamisessa huomattavasti enemmän. Opiskelijoiden ja asiantuntijoiden apua olisi voinut kaivata aikaisemminkin, mutta onnistui se näinkin. Asiakastapaamisia olisi voinut olla useamminkin. |
 | **Antti** | Sisäinen kommunikaatio toimi suurimmaksi osaksi. Joskus ohjelman lähdekoodin dokumentaatio (tai sen puuttuminen) aiheutti pienoisia ongelmia. Ulkoinen kommunikaatio oli rajallinen. |
 | **Santeri** | Ryhmän sisäinen kommunikaatio toimi todella hyvin. Asiakkaan kanssa kommunikaatio olisi voinut olla parempaa ja sitä olisi voinut olla enemmän. Ensimmäinen asiakastapaaminen olisi voinut aikaisemmin. |
 
@@ -149,8 +152,9 @@ Seuraavissa kohdissa on kerrottu jokaisen E-Teamin jäsenen henkilökohtaiset it
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
-| **Lauri** | Asenteeni tätä projektia kohtaan tämän kevään aikana on ollut positiivinen. Olen ollut avoin uusille asioille sekä ongelmille, joita oli odotettavissa jo alkumetreiltä asti. Mikään ei kuitenkaan ollut ylitsepääsemätöntä. |
+| **Eppu** |  |
 | **Risto** | Oli mielenkiintoista päästä tekemään "oikeaa" projektia monen hengen ryhmällä. Oli helppo pitää hyvä asenne hyvässä ryhmässä. Ote projektista pysyi hyvänä alusta loppuun asti. |
+| **Lauri** | Asenteeni tätä projektia kohtaan tämän kevään aikana on ollut positiivinen. Olen ollut avoin uusille asioille sekä ongelmille, joita oli odotettavissa jo alkumetreiltä asti. Mikään ei kuitenkaan ollut ylitsepääsemätöntä. |
 | **Antti** | Ihan ok. Toteutuksen tekeminen oli bueno. Dokumentaatio ei niinkään. |
 | **Santeri** | Projektin tekeminen oli melko mukavaa puuhaa. Dokumentaation tekeminen oli projektin vähiten mieluisa osa. Tehtävänanto oli myös mielenkiintoinen. |
 
@@ -165,8 +169,9 @@ Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuoliste
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
-| **Lauri** | Projektin lopputulema antoi eräänlaisen mallin projektityöstä. Projektin tuotokset ovat varsin hyviä, olen tyytyväinen lopputuloksiin. Projekti antoi myös oppia monesta asiasta, kuten ryhmätyöskentelystä ja tarvittavista työkaluista. Kaiken kaikkiaan tulokset olivat hyviä. |
+| **Eppu** |  |
 | **Risto** | Projekti tuotti hyvän pohjan lääkepelille. Henkilökohtainen "tulokseni" on oppi eri työkaluista ja ryhmätyöstä. |
+| **Lauri** | Projektin lopputulema antoi eräänlaisen mallin projektityöstä. Projektin tuotokset ovat varsin hyviä, olen tyytyväinen lopputuloksiin. Projekti antoi myös oppia monesta asiasta, kuten ryhmätyöskentelystä ja tarvittavista työkaluista. Kaiken kaikkiaan tulokset olivat hyviä. |
 | **Antti** | Lopputulos oli kelpo. Ainakin opin mitä ei kannata tehdä kun tekee lääkepeliä JavaScriptillä. |
 | **Santeri** | Projektin lopputuote jäi hieman vajaaksi suunnitellusta mutta on silti ihan hyvä pohja jatkokehitykselle. Projektin aikana oppi aika hyvin erinäisiä asioita projektiyöskentelystä. |
 
@@ -175,8 +180,9 @@ Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmi
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
-| **Lauri** | Yrittäjyys ei ole kiinnostuksen kohde tässä vaiheessa. |
+| **Eppu** |  |
 | **Risto** | En ole kiinnostunut yrittäjyydestä. |
+| **Lauri** | Yrittäjyys ei ole kiinnostuksen kohde tässä vaiheessa. |
 | **Antti** | En usko että liiketoiminta olisi kannattavaa. |
 | **Santeri** |Tämän idena pohjalta en lähtisi perustamaan yritystä. |
 
@@ -185,7 +191,8 @@ Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmi
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
-| **Lauri** | Kaikki ryhmäläiset ansaitsevat kurssista arvosanan 5 |
+| **Eppu** |  |
 | **Risto** | kaikille 5 |
+| **Lauri** | Kaikki ryhmäläiset ansaitsevat kurssista arvosanan 5 |
 | **Antti** | Joo |
 | **Santeri** | Koko ryhmälle arvosanaksi 4-5 |
