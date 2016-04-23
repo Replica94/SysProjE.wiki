@@ -1,5 +1,5 @@
 ***
-# Total hours: 503 *(20.4.2016)*
+# Total hours: 505 *(23.4.2016)*
 ***
 ## Eppu Heilimo
 | Date | Hours | Tasks |
@@ -149,7 +149,8 @@
 | 13.4. | 2 | Product presentation, final honing |
 | 18.4. | 4 | Final documentation |
 | 20.4. | 2 | Final documentation |
-| **Hours total** | **100** |  |
+| 23.4. | 2 | Final report modifying |
+| **Hours total** | **102** |  |
 
 ## Antti Mäkelä
 | Date | Hours | Tasks |
