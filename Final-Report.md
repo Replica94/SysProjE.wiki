@@ -191,7 +191,7 @@ Minkälaista liiketoimintaa ratkaisun ympärille voidaan luoda? Olisitteko valmi
 
 | Ryhmäläinen | Kommentti |
 | --- | --- |
-| **Eppu** | Helpot täydet pisteet joka ryhmänjäsenelle. Kaikki tekivät työnsä ja suhtautuivat kurssiin myönteisesti. Jotkut ryhmäläiset melkein ansaitsisivat enemmänkin kuin 5, harmi että se on katto. |
+| **Eppu** | Helpot täydet pisteet joka ryhmänjäsenelle. Kaikki tekivät työnsä ja suhtautuivat kurssiin myönteisesti. |
 | **Risto** | kaikille 5 |
 | **Lauri** | Kaikki ryhmäläiset ansaitsevat kurssista arvosanan 5 |
 | **Antti** | Joo |
